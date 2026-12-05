@@ -27,6 +27,8 @@ H(a,b,c) = ab XOR ac XOR bc
 
 **When should it promote?** In the follow-on test, the investigator could purchase one of three discoveries or abstain. It declined all 24 purchases. Every choice was locally correct, but learning to choose cost 624,094 ticks more than always abstaining. An audit of every four-input Boolean function explains why these particular promotions could never earn their cost. [013B experiment](../experiments/distinction_013b/README.md) · [Economic proof](../experiments/distinction_013b/THEOREM.md)
 
+**What if purchases really can pay?** In 013C, one byte instruction replaced two nibble lookups. Across 36 contracts the investigator bought six of eight profitable upgrades and refused all 28 losses. It saved 996,164 ticks against never buying, but a source-free optimizer was cheaper by 467,110. [Two-sided experiment and complete comparison](../experiments/distinction_013c/README.md)
+
 VCE is a research prototype for proof-carrying concept discovery and bounded self-improvement. Researchers supplied this search language and promotion mechanism. Independent-family CEI evaluation remains open. [Research guide](../RESEARCH.md) · [Reviewer guide](../REVIEWER_GUIDE.md)
 
 ## Earlier flagship · Program identities that improve search

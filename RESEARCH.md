@@ -8,6 +8,8 @@ A **witness** is a pair of states with identical starting measurements and diffe
 
 Run `python -m vce.flagship` to watch the investigator learn a majority test, promote it into its next language, and independently exclude the matched reset. In the follow-on study, all 24 promotion decisions were correct abstentions. A simpler policy made the same decisions for 624,094 fewer ticks. [013A capability](experiments/distinction_013a/README.md) · [013B economic test](experiments/distinction_013b/README.md)
 
+[013C · A two-sided break-even test](experiments/distinction_013c/README.md) precommitted 36 streaming contracts, including positive and negative cases at the same volume. The policy detected 6/8 profitable buys, rejected 28/28 losses and saved ticks against both fixed policies. The hand-written implementation and source-free optimizer both cost less. [Proof of opportunity](experiments/distinction_013c/THEOREM.md) · [Per-contract receipts](experiments/distinction_013c/evidence/assessment.json)
+
 ## Finding and repairing information loss
 
 | Milestone | Verified result |
