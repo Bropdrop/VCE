@@ -14,6 +14,8 @@ Run `python -m vce.flagship` to watch the investigator learn a majority test, pr
 
 [014A · Transfer of a verified source partition](experiments/distinction_014a/README.md) gave all source-aware constructors identical histories and reuse rights. Each used eight new labels per promised task. Compact learned programs tied direct interpolation in size, while the retained packed quotient beat both on cost. [Conditional guarantee](experiments/distinction_014a/THEOREM.md) · [Fleet invoices](experiments/distinction_014a/evidence/assessment.json)
 
+[014B · Buying, compiling or recovering structure](experiments/distinction_014b/README.md) compared six policies on matched fleets. Compilation improved the learned backend, direct packing was cheapest overall, and a constructor using only earlier target tables beat source purchase in one fleet. [Component and prefix invoices](experiments/distinction_014b/evidence/assessment.json)
+
 ## Finding and repairing information loss
 
 | Milestone | Verified result |
