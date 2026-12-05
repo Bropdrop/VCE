@@ -10,6 +10,8 @@ Run `python -m vce.flagship` to watch the investigator learn a majority test, pr
 
 [013C · A two-sided break-even test](experiments/distinction_013c/README.md) precommitted 36 streaming contracts, including positive and negative cases at the same volume. The policy detected 6/8 profitable buys, rejected 28/28 losses and saved ticks against both fixed policies. The hand-written implementation and source-free optimizer both cost less. [Proof of opportunity](experiments/distinction_013c/THEOREM.md) · [Per-contract receipts](experiments/distinction_013c/evidence/assessment.json)
 
+[013D · Retention versus reconstruction](experiments/distinction_013d/README.md) followed four fleets through churn, state renaming and host restarts. A central store paid for itself against 17 avoided rebuilds. Matched direct construction retained the same executable bytes for 128,953 fewer ticks; on-demand direct construction with a larger cache was cheapest overall. [Break-even conditions](experiments/distinction_013d/THEOREM.md)
+
 ## Finding and repairing information loss
 
 | Milestone | Verified result |
