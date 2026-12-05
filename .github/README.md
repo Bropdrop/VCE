@@ -58,6 +58,10 @@ Each experiment publishes its own assumptions, frozen protocol, claims, proof or
 - **Independent administrative deployment:** **NOT_RUN**. Development keys and local fixtures do not prove independent governance. [Authority contract](../experiments/distinction_012b/GOVERNANCE.md).
 - **Performance claims:** “ticks” are declared experimental work/accounting units, not measured money or hardware execution time. Negative results and implementation costs remain in scope.
 
+## Software reuse and citation
+
+VCE’s original software and associated documentation are available under the MIT License. Include the copyright and permission notices when redistributing copies or substantial portions. External dependencies retain their own terms. When citing an experiment, please credit the **Verified Concept Evolution project** and identify the Git commit and DISTINCTION milestone you used. [MIT License](../LICENSE) · [Citation](../CITATION.cff)
+
 ## Explore the research
 
 [Cite VCE](../CITATION.cff) · [Complete milestone index](../RESEARCH.md) · [Early New Language pilot](../README.md) · [Related research and attribution](../experiments/distinction_012b/SOURCES.md) · [Detailed overview through 012D](./MILESTONE_OVERVIEW_2026-12-05.md)
