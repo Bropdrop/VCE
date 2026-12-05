@@ -1,0 +1,10 @@
+{
+  "command": "python -m experiments.distinction_014b.replay",
+  "elapsed_seconds": 3.608,
+  "max_child_rss_kib": 21268,
+  "platform": "Linux x86_64",
+  "python": "3.12.14",
+  "scope": "One complete local replay, including cold subprocess workers, generation, two scientific audits, manifests and controls. Maximum child RSS is not simultaneous aggregate memory. Excluded from deterministic evidence.",
+  "system_cpu_seconds": 0.313,
+  "user_cpu_seconds": 3.288
+}
