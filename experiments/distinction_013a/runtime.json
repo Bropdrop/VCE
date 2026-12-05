@@ -1,0 +1,1 @@
+{"elapsed_seconds":3.265,"environment":"Linux","limitations":"One development host; processes sequential, cache and scheduling uncontrolled. Not a per-arm runtime comparison.","peak_rss_KiB":17464,"python":"3.12.14","scope":"one full replay including prior benchmark regression and negative controls","system_seconds":0.073736,"user_seconds":3.187664}

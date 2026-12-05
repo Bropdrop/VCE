@@ -1,0 +1,1 @@
+{"atoms":[0,1,2,3,4,5,6,7],"candidates":87,"format":"vce.xor-library/1","fuel":50000,"mode":"base","outputs":[[1,2,4],[3,5,6]],"panel":"fdc293eccb0726bba2d1efbf812e6fa12e143ff53df9a87827335160faa09341","parent":null,"parity_witness":[0,3],"promoted":null,"status":"CERTIFIED","terms":4,"width":3,"xor_work":214}

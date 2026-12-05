@@ -106,6 +106,9 @@ In 005D, **certified impossible** means exhaustive coverage excludes every expre
 
 [012E · Approximating optimizer costs](experiments/distinction_012e/README.md) compared learned, shuffled and source-free estimates with exact validation and the inherited solver. Source training cost 5,815,157 ticks. The fixed reference preserved the full 012D decision receipts. [Evidence and cost components](experiments/distinction_012e/evidence/comparison.json)
 
+[013A · Two-generation executable instruction learning](experiments/distinction_013a/README.md) promoted a certified three-input operation into the next search. Carry solved the four-term task in 3,967 candidates. An independent polynomial check excluded every reset expression. Sham and wider-budget controls also succeeded. The fixed optimizer was matched on 18 devices, while hand-written batching remained cheaper. [Use the investigator](vce/README.md) · [Bounded proof](experiments/distinction_013a/THEOREM.md)
+
+
 ## Replays and proposed work
 
 Run these from the repository root on Linux with Python 3.12 and GNU `sha256sum`. The milestone pages above give their individual reproduction commands and evidence.
