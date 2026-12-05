@@ -29,6 +29,8 @@ H(a,b,c) = ab XOR ac XOR bc
 
 **What if purchases really can pay?** In 013C, one byte instruction replaced two nibble lookups. Across 36 contracts the investigator bought six of eight profitable upgrades and refused all 28 losses. It saved 996,164 ticks against never buying, but a source-free optimizer was cheaper by 467,110. [Two-sided experiment and complete comparison](../experiments/distinction_013c/README.md)
 
+**Does keeping a discovery pay?** With equal purchases and host slots, retaining byte instructions avoided 17 verified rebuilds across four changing fleets and saved 174,396 ticks. Directly constructing and retaining the same instructions was cheaper by 128,953 ticks. [013D reuse experiment](../experiments/distinction_013d/README.md)
+
 VCE is a research prototype for proof-carrying concept discovery and bounded self-improvement. Researchers supplied this search language and promotion mechanism. Independent-family CEI evaluation remains open. [Research guide](../RESEARCH.md) · [Reviewer guide](../REVIEWER_GUIDE.md)
 
 ## Earlier flagship · Program identities that improve search
