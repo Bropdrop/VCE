@@ -41,6 +41,8 @@ H(a,b,c) = ab XOR ac XOR bc
 
 **Can the small program run inside the existing controller?** The embedded version matched all 522 deep-planner releases without shipping the planner or a separate decision runtime. It saved 1,282,862 ticks over the separate runtime. The published-history shortcut still cost 371,900 fewer ticks. [Run the standalone controller](../experiments/distinction_014e/README.md) · [Reproduce the result independently](../experiments/distinction_014e/OUTSIDE_REPRODUCTION.md)
 
+**Can a paid calculation teach the next fleet a shortcut?** Run `python -m experiments.distinction_014f.demo`. Eight verified intervals replaced 118 forecasts, including 25 at previously unseen host prices. Keeping the rules saved 49,527 ticks against resetting them. The cheapest direct controller still saved 1,715,105 ticks over carry. [014F receipts and verification](../experiments/distinction_014f/README.md) · [Outside reproduction requested for 014E](https://github.com/Bropdrop/VCE/issues/59)
+
 VCE is a research prototype for proof-carrying concept discovery and bounded self-improvement. Researchers supplied this search language and promotion mechanism. Independent-family CEI evaluation remains open. [Research guide](../RESEARCH.md) · [Reviewer guide](../REVIEWER_GUIDE.md)
 
 ## Earlier flagship · Program identities that improve search
