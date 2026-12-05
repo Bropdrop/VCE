@@ -45,6 +45,8 @@ H(a,b,c) = ab XOR ac XOR bc
 
 **Can the compiler leave after issuing a rule?** A disposable worker produced verified five-byte instructions and exited before service resumed. Seven launches served the fresh workload alongside 112 rule hits. Direct forecasting still saved 2,082,711 ticks after all charges. [Try the controller and inspect its lifetimes](../experiments/distinction_014g/README.md)
 
+**Can the router and worker loader leave too?** VCE compiled a fixed deep forecast into the controller's ordinary purchase decision. It kept the planner's actions and beat unchanged direct forecasting by 28,551 and 23,210 ticks on two workloads of 144 fleets each. Compiling the shallow forecast with the same tool was cheaper overall on both. [Runnable images, matched controls and full costs](../experiments/distinction_014h/README.md)
+
 VCE is a research prototype for proof-carrying concept discovery and bounded self-improvement. Researchers supplied this search language and promotion mechanism. Independent-family CEI evaluation remains open. [Research guide](../RESEARCH.md) · [Reviewer guide](../REVIEWER_GUIDE.md)
 
 ## Earlier flagship · Program identities that improve search

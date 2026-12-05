@@ -26,6 +26,8 @@ Run `python -m vce.flagship` to watch the investigator learn a majority test, pr
 
 [014G · Unloading a verified compiler](experiments/distinction_014g/README.md) retained only five-byte rules beyond the direct serving machinery. All eight workers on the locked streams and seven on the fresh streams exited and were reaped. Even with both backing rent and loading overhead waived, direct remained cheaper on each workload. [Fresh bills](experiments/distinction_014g/evidence/fresh_assessment.json) · [Fault controls](experiments/distinction_014g/evidence/controls.json)
 
+[014H · Remove runtime routing and worker loading](experiments/distinction_014h/README.md) compiled the fixed acquisition decision into the serving image. The deep policy cleared the earlier 729,956-tick deficit and beat unchanged direct forecasting on both workloads. The matched compiled shallow policy won on total cost. [Locked comparison](experiments/distinction_014h/evidence/014g_fresh_assessment.json) · [New allocation](experiments/distinction_014h/evidence/new_assessment.json)
+
 ## Finding and repairing information loss
 
 | Milestone | Verified result |
