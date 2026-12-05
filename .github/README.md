@@ -35,6 +35,8 @@ H(a,b,c) = ab XOR ac XOR bc
 
 **Does compiling the learned concept pay?** On 64 fresh readouts, compiling the symbolic program saved 333,136 ticks over interpreting it. Direct construction from the same history produced identical packed code for 339,310 fewer ticks. Learning the partition from early target tables was cheapest in one of four fleets. [014B matched comparison](../experiments/distinction_014b/README.md)
 
+**When should the system buy knowledge?** A planner could buy source panels, harvest completed work or defer. It beat both fixed strategies across 36 fleets, while the simpler direct decision-maker was 6,935 ticks cheaper overall. Changing a fourth observation changed whether the planner bought evidence for the fifth job. [014C prospective trial](../experiments/distinction_014c/README.md)
+
 VCE is a research prototype for proof-carrying concept discovery and bounded self-improvement. Researchers supplied this search language and promotion mechanism. Independent-family CEI evaluation remains open. [Research guide](../RESEARCH.md) · [Reviewer guide](../REVIEWER_GUIDE.md)
 
 ## Earlier flagship · Program identities that improve search

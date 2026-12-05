@@ -16,6 +16,8 @@ Run `python -m vce.flagship` to watch the investigator learn a majority test, pr
 
 [014B · Buying, compiling or recovering structure](experiments/distinction_014b/README.md) compared six policies on matched fleets. Compilation improved the learned backend, direct packing was cheapest overall, and a constructor using only earlier target tables beat source purchase in one fleet. [Component and prefix invoices](experiments/distinction_014b/evidence/assessment.json)
 
+[014C · Adaptive structural acquisition](experiments/distinction_014c/README.md) froze a market where advance buying won 20 fleets and target bootstrap won 16. The planner beat both aggregate fixed bills, incurred 210,045 ticks of regret against their fleetwise hindsight minimum and lost to direct by 6,935 ticks. [Counterfactual intervention](experiments/distinction_014c/evidence/controls.json) · [Invoices](experiments/distinction_014c/evidence/assessment.json)
+
 ## Finding and repairing information loss
 
 | Milestone | Verified result |
