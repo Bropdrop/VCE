@@ -24,6 +24,8 @@ Run `python -m vce.flagship` to watch the investigator learn a majority test, pr
 
 [014F · Retaining rules from paid reasoning](experiments/distinction_014f/README.md) tests a growing interval library on two frozen 72-fleet streams. The retained solver made 55 paid forecasts, the exact-price cache made 82 and resetting the library required 173. The matched retention gain survived its charges, while direct forecasting had the lowest total cost. [Correctness argument](experiments/distinction_014f/PROOF.md) · [Independent reproduction call](https://github.com/Bropdrop/VCE/issues/59)
 
+[014G · Unloading a verified compiler](experiments/distinction_014g/README.md) retained only five-byte rules beyond the direct serving machinery. All eight workers on the locked streams and seven on the fresh streams exited and were reaped. Even with both backing rent and loading overhead waived, direct remained cheaper on each workload. [Fresh bills](experiments/distinction_014g/evidence/fresh_assessment.json) · [Fault controls](experiments/distinction_014g/evidence/controls.json)
+
 ## Finding and repairing information loss
 
 | Milestone | Verified result |

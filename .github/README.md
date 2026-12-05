@@ -43,6 +43,8 @@ H(a,b,c) = ab XOR ac XOR bc
 
 **Can a paid calculation teach the next fleet a shortcut?** Run `python -m experiments.distinction_014f.demo`. Eight verified intervals replaced 118 forecasts, including 25 at previously unseen host prices. Keeping the rules saved 49,527 ticks against resetting them. The cheapest direct controller still saved 1,715,105 ticks over carry. [014F receipts and verification](../experiments/distinction_014f/README.md) · [Outside reproduction requested for 014E](https://github.com/Bropdrop/VCE/issues/59)
 
+**Can the compiler leave after issuing a rule?** A disposable worker produced verified five-byte instructions and exited before service resumed. Seven launches served the fresh workload alongside 112 rule hits. Direct forecasting still saved 2,082,711 ticks after all charges. [Try the controller and inspect its lifetimes](../experiments/distinction_014g/README.md)
+
 VCE is a research prototype for proof-carrying concept discovery and bounded self-improvement. Researchers supplied this search language and promotion mechanism. Independent-family CEI evaluation remains open. [Research guide](../RESEARCH.md) · [Reviewer guide](../REVIEWER_GUIDE.md)
 
 ## Earlier flagship · Program identities that improve search
