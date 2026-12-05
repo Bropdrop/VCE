@@ -37,6 +37,8 @@ H(a,b,c) = ab XOR ac XOR bc
 
 **When should the system buy knowledge?** A planner could buy source panels, harvest completed work or defer. It beat both fixed strategies across 36 fleets, while the simpler direct decision-maker was 6,935 ticks cheaper overall. Changing a fourth observation changed whether the planner bought evidence for the fifth job. [014C prospective trial](../experiments/distinction_014c/README.md)
 
+**When is thinking harder worth the call?** Run `python -m vce.deliberation decide --horizon 16 --price 90`. A generated 40-byte program decided when to load a deeper planner. It made seven calls on 54 fleets; a compiled alternative matched every deep-planner release with zero runtime calls. Both cost more than the simple controls. [Run the feature](../experiments/distinction_014d/README.md)
+
 VCE is a research prototype for proof-carrying concept discovery and bounded self-improvement. Researchers supplied this search language and promotion mechanism. Independent-family CEI evaluation remains open. [Research guide](../RESEARCH.md) · [Reviewer guide](../REVIEWER_GUIDE.md)
 
 ## Earlier flagship · Program identities that improve search
