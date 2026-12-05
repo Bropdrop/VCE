@@ -12,6 +12,8 @@ Run `python -m vce.flagship` to watch the investigator learn a majority test, pr
 
 [013D · Retention versus reconstruction](experiments/distinction_013d/README.md) followed four fleets through churn, state renaming and host restarts. A central store paid for itself against 17 avoided rebuilds. Matched direct construction retained the same executable bytes for 128,953 fewer ticks; on-demand direct construction with a larger cache was cheapest overall. [Break-even conditions](experiments/distinction_013d/THEOREM.md)
 
+[014A · Transfer of a verified source partition](experiments/distinction_014a/README.md) gave all source-aware constructors identical histories and reuse rights. Each used eight new labels per promised task. Compact learned programs tied direct interpolation in size, while the retained packed quotient beat both on cost. [Conditional guarantee](experiments/distinction_014a/THEOREM.md) · [Fleet invoices](experiments/distinction_014a/evidence/assessment.json)
+
 ## Finding and repairing information loss
 
 | Milestone | Verified result |

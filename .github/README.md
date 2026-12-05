@@ -31,6 +31,8 @@ H(a,b,c) = ab XOR ac XOR bc
 
 **Does keeping a discovery pay?** With equal purchases and host slots, retaining byte instructions avoided 17 verified rebuilds across four changing fleets and saved 174,396 ticks. Directly constructing and retaining the same instructions was cheaper by 128,953 ticks. [013D reuse experiment](../experiments/distinction_013d/README.md)
 
+**Can a concept reduce observations on a new task?** Across 64 unseen readouts, a certified source partition reduced each transfer to eight labels on a 256-input domain. Direct construction from the same history matched that reduction. Its retained packed representation had the lowest complete cost. [014A transfer experiment](../experiments/distinction_014a/README.md)
+
 VCE is a research prototype for proof-carrying concept discovery and bounded self-improvement. Researchers supplied this search language and promotion mechanism. Independent-family CEI evaluation remains open. [Research guide](../RESEARCH.md) · [Reviewer guide](../REVIEWER_GUIDE.md)
 
 ## Earlier flagship · Program identities that improve search

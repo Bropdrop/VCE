@@ -1,0 +1,10 @@
+{
+  "command": "python -m experiments.distinction_014a.replay",
+  "elapsed_seconds": 1.385,
+  "max_rss_kib": 14676,
+  "platform": "Linux x86_64",
+  "python": "3.12.14",
+  "scope": "one local complete replay including manifests, metering, negative controls and two independent audits; host observation excluded from deterministic evidence",
+  "system_cpu_seconds": 0.057,
+  "user_cpu_seconds": 1.324
+}
