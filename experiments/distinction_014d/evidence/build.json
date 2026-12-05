@@ -1,0 +1,1 @@
+{"invoice":{"build_and_check_image":54306,"call_bound_check":48462,"digest_read":40,"program_write":40,"registry_binding":32,"semantic_check":72600,"synthesis":39159},"max_call_work":80,"metered_calls":1067,"semantic_certificate":{"bytes":40,"cases":679,"instructions":9},"sha256":"b9b359dd6ee0a14e7e9436038203d76d115c60f33711ac60a5e4001266f7c2a2","total":214639}
