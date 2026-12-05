@@ -2,7 +2,7 @@
 from math import comb
 from vce.checker import check, polynomial
 from vce.contract import require
-from vce.engine import learn
+from vce.engine import compile_table, learn
 from experiments.distinction_013a.allocation import EVID, read
 
 
@@ -39,6 +39,9 @@ def demo():
     print("COMPARE | Same 16 observations, same inherited solver, same four-term cap")
     print("Carry   | middle bit = "+expression(carry,1,"abcd"))
     print(f"        | Complete counter certified after {carry['candidates']:,} expressions.")
+    compiled = compile_table(carry,(parent,carry["promoted"]))
+    require(compiled==check(q,carry,**args),"compiled instruction failed")
+    print(f"        | Run it on a=0, b=1, c=1, d=0: counter returns {compiled[6]}.")
     coeff = polynomial([y>>1&1 for _,y in q["observations"]],4)
     required = ["".join(c for i,c in enumerate("abcd") if mask>>i&1)
                 for mask in range(16) if coeff>>mask&1]

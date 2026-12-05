@@ -4,6 +4,10 @@ The DISTINCTION series follows a learner from detecting missing information and 
 
 A **witness** is a pair of states with identical starting measurements and different observed outcomes. A **repair** is a predictor checked beyond that pair. Proving that an operator is **necessary** requires excluding every predictor that could omit it under the same grammar and budget. The distinction matters: in 003A every fresh predictor was exact, yet neither investigator observed a witness.
 
+## Flagship demonstration
+
+Run `python -m vce.flagship` to watch the investigator learn a majority test, promote it into its next language, and independently exclude the matched reset. In the follow-on study, all 24 promotion decisions were correct abstentions. A simpler policy made the same decisions for 624,094 fewer ticks. [013A capability](experiments/distinction_013a/README.md) · [013B economic test](experiments/distinction_013b/README.md)
+
 ## Finding and repairing information loss
 
 | Milestone | Verified result |

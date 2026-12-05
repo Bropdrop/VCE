@@ -1,15 +1,35 @@
 # Verified Concept Evolution (VCE)
 
-**Proof-carrying concept discovery, bounded self-improvement, and governed AI research.**
+**Can a learner turn something it discovers into an instruction for its next search?** Run the project's flagship demonstration from the repository root with Python 3.12. It learns both programs again and checks the result before printing it.
 
-[![Verify DISTINCTION-012C](https://github.com/Bropdrop/VCE/actions/workflows/distinction-012c.yml/badge.svg)](https://github.com/Bropdrop/VCE/actions/workflows/distinction-012c.yml)
-[Research guide](../RESEARCH.md) · [Reproduce a flagship experiment](../experiments/distinction_012a/README.md) · [Reviewer guide](../REVIEWER_GUIDE.md)
+```bash
+python -m vce.flagship
+```
 
-**The question:** Can a learner recognize that its current concepts are inadequate, construct executable repairs from observations, prove what those repairs establish, and use verified discoveries to improve later problem-solving?
+## Watch a concept become an instruction
 
-VCE is an openly inspectable **research prototype**, not a generally capable concept-evolving intelligence. Its experiments use deliberately bounded computational languages and explicitly separated development evaluations. Mathematical proofs, independently implemented project checkers, failures and costs are published together.
+**Learn.** The investigator sees eight observations from three switches. Inputs `000` and `011` have the same parity but counts of 0 and 2. Searching for the high bit of the count, it learns a test for “at least two switches are on.” Here adjacent letters mean AND.
 
-## A concrete result: learning to improve its own search
+```text
+H(a,b,c) = ab XOR ac XOR bc
+```
+
+**Promote.** The checker verifies the definition on all eight inputs. The next search can call `H` on three wires of its choice. Both investigators keep the verified source program and receive the same 16 observations of four switches. Each output expression has four available terms.
+
+| Investigator | What happened on the middle bit of the new count |
+|---|---|
+| **Carry** can call the discovery | Found `ab XOR ac XOR ad XOR H(b,c,d)`. The complete counter passed after 3,967 candidate expressions. |
+| **Reset** keeps the discovery but cannot call it | Recovered the other two bits. The independent checker excluded all 2,517 allowed expressions for the middle bit. |
+
+**Why the exclusion matters.** Expanding the middle bit gives six distinct pair products. The Boolean polynomial in the original language is unique, so no four of its allowed terms can do the job. One learned call expresses three of those products together. Allowing six terms in the original language also works.
+
+**What it cost.** The learned meter matched the fixed optimizer on 18/18 development devices and all 144 reserved requests. It saved 155,444 tariff ticks against the fixed optimizer and cost 389,091 more than hand-written batching. The economic test failed. [013A proof and evidence](../experiments/distinction_013a/README.md) · [Train and deploy it yourself](../vce/README.md)
+
+**When should it promote?** In the follow-on test, the investigator could purchase one of three discoveries or abstain. It declined all 24 purchases. Every choice was locally correct, but learning to choose cost 624,094 ticks more than always abstaining. An audit of every four-input Boolean function explains why these particular promotions could never earn their cost. [013B experiment](../experiments/distinction_013b/README.md) · [Economic proof](../experiments/distinction_013b/THEOREM.md)
+
+VCE is a research prototype for proof-carrying concept discovery and bounded self-improvement. Researchers supplied this search language and promotion mechanism. Independent-family CEI evaluation remains open. [Research guide](../RESEARCH.md) · [Reviewer guide](../REVIEWER_GUIDE.md)
+
+## Earlier flagship · Program identities that improve search
 
 In **DISTINCTION-012A**, an investigator discovered that two action programs had identical effects on *every* starting state of one six-state apparatus:
 
@@ -43,6 +63,8 @@ Changing the proposal generator itself gave a different result. In **012C**, six
 Use a clean checkout and Python 3.12 on Linux with GNU `sha256sum`. Run these commands from the repository root.
 
 ```bash
+python -m vce replay
+python -m experiments.distinction_013b.replay
 python -m experiments.distinction_012a.replay
 python -m experiments.distinction_012c.replay
 python -m experiments.distinction_012d.replay
