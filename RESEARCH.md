@@ -18,6 +18,8 @@ Run `python -m vce.flagship` to watch the investigator learn a majority test, pr
 
 [014C · Adaptive structural acquisition](experiments/distinction_014c/README.md) froze a market where advance buying won 20 fleets and target bootstrap won 16. The planner beat both aggregate fixed bills, incurred 210,045 ticks of regret against their fleetwise hindsight minimum and lost to direct by 6,935 ticks. [Counterfactual intervention](experiments/distinction_014c/evidence/controls.json) · [Invoices](experiments/distinction_014c/evidence/assessment.json)
 
+[014D · Paying for another forecast](experiments/distinction_014d/README.md) ships a usable cost-sensitive dispatch program and an inline backend. All 522 releases per strategy were exact. The guard suppressed 59 calls on its own trajectories but lost the complete-cost test. [Public CLI](vce/deliberation.py) · [Build certificate](experiments/distinction_014d/evidence/build.json)
+
 ## Finding and repairing information loss
 
 | Milestone | Verified result |
