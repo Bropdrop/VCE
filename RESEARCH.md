@@ -20,6 +20,8 @@ Run `python -m vce.flagship` to watch the investigator learn a majority test, pr
 
 [014D · Paying for another forecast](experiments/distinction_014d/README.md) ships a usable cost-sensitive dispatch program and an inline backend. All 522 releases per strategy were exact. The guard suppressed 59 calls on its own trajectories but lost the complete-cost test. [Public CLI](vce/deliberation.py) · [Build certificate](experiments/distinction_014d/evidence/build.json)
 
+[014E · Embedding certified reasoning](experiments/distinction_014e/README.md) deploys the original 40-byte procedure inside the existing controller. The 16,365-byte image matched the deep planner with zero calls. The inexpensive published-history shortcut still won, including on recurring cost alone. [Outside reproduction packet](experiments/distinction_014e/OUTSIDE_REPRODUCTION.md) · [Matched invoices](experiments/distinction_014e/evidence/assessment.json)
+
 ## Finding and repairing information loss
 
 | Milestone | Verified result |

@@ -39,6 +39,8 @@ H(a,b,c) = ab XOR ac XOR bc
 
 **When is thinking harder worth the call?** Run `python -m vce.deliberation decide --horizon 16 --price 90`. A generated 40-byte program decided when to load a deeper planner. It made seven calls on 54 fleets; a compiled alternative matched every deep-planner release with zero runtime calls. Both cost more than the simple controls. [Run the feature](../experiments/distinction_014d/README.md)
 
+**Can the small program run inside the existing controller?** The embedded version matched all 522 deep-planner releases without shipping the planner or a separate decision runtime. It saved 1,282,862 ticks over the separate runtime. The published-history shortcut still cost 371,900 fewer ticks. [Run the standalone controller](../experiments/distinction_014e/README.md) · [Reproduce the result independently](../experiments/distinction_014e/OUTSIDE_REPRODUCTION.md)
+
 VCE is a research prototype for proof-carrying concept discovery and bounded self-improvement. Researchers supplied this search language and promotion mechanism. Independent-family CEI evaluation remains open. [Research guide](../RESEARCH.md) · [Reviewer guide](../REVIEWER_GUIDE.md)
 
 ## Earlier flagship · Program identities that improve search
