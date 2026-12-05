@@ -22,6 +22,8 @@ Run `python -m vce.flagship` to watch the investigator learn a majority test, pr
 
 [014E · Embedding certified reasoning](experiments/distinction_014e/README.md) deploys the original 40-byte procedure inside the existing controller. The 16,365-byte image matched the deep planner with zero calls. The inexpensive published-history shortcut still won, including on recurring cost alone. [Outside reproduction packet](experiments/distinction_014e/OUTSIDE_REPRODUCTION.md) · [Matched invoices](experiments/distinction_014e/evidence/assessment.json)
 
+[014F · Retaining rules from paid reasoning](experiments/distinction_014f/README.md) tests a growing interval library on two frozen 72-fleet streams. The retained solver made 55 paid forecasts, the exact-price cache made 82 and resetting the library required 173. The matched retention gain survived its charges, while direct forecasting had the lowest total cost. [Correctness argument](experiments/distinction_014f/PROOF.md) · [Independent reproduction call](https://github.com/Bropdrop/VCE/issues/59)
+
 ## Finding and repairing information loss
 
 | Milestone | Verified result |
