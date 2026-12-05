@@ -2,11 +2,13 @@
 from copy import deepcopy
 from hashlib import sha256
 from io import BytesIO
+from pathlib import Path
+from tempfile import TemporaryDirectory
 import subprocess
 import sys
 from zipfile import ZipFile
 from experiments.distinction_014c.verify import require
-from experiments.distinction_014g.study import qualify
+from experiments.distinction_014g.study import qualify, session
 from .certify import ENGINE, check_record, inspect_image
 from .study import G
 from .verify import confirm_report, one_host
@@ -60,4 +62,11 @@ def controls(folder, images, opening, runs, assessment):
     undercharged = deepcopy(assessment)
     undercharged["arms"]["native_deep"]["invoice"]["digest_read"] = 0
     reject("waived_authentication", "incomplete deployment bill", confirm_report, assessment, undercharged)
+    with TemporaryDirectory() as blank:
+        alone = Path(blank)/"controller.pyz"
+        alone.write_bytes(image)
+        result, _ = session(alone, meta["sha256"], host[:1], observe=False)
+        require(result["fleets"] == runs[0]["deep"]["fleets"][:1], "standalone decisions require an auxiliary")
+        require(set(Path(blank).iterdir()) == {alone}, "standalone controller wrote extra state")
+    outcomes["sole_archive"] = "served one complete fleet and sentinel with no backing file"
     return outcomes
