@@ -60,7 +60,11 @@ Each experiment publishes its own assumptions, frozen protocol, claims, proof or
 
 ## Software reuse and citation
 
-VCE’s original software and associated documentation are available under the MIT License. Include the copyright and permission notices when redistributing copies or substantial portions. External dependencies retain their own terms. When citing an experiment, please credit the **Verified Concept Evolution project** and identify the Git commit and DISTINCTION milestone you used. [MIT License](../LICENSE) · [Citation](../CITATION.cff)
+Copyright © 2026 Verified Concept Evolution contributors. VCE’s original software and associated documentation are licensed under the Apache License, Version 2.0. Section 3 grants a patent license for contributor-licensable claims necessarily infringed by a contribution alone or in combination with the work to which it was submitted. It also specifies when filing a patent infringement claim terminates the filer’s patent licenses for that work. [Apache License 2.0](../LICENSE)
+
+Copies previously distributed under MIT retain their MIT permissions. External dependencies retain their own terms. [Prior MIT license](https://github.com/Bropdrop/VCE/blob/c3ef44b7b8bc84873d741d3760421a4ca7ab5584/LICENSE)
+
+When citing an experiment, please credit the **Verified Concept Evolution project** and identify the Git commit and DISTINCTION milestone you used. [Citation](../CITATION.cff)
 
 ## Explore the research
 
