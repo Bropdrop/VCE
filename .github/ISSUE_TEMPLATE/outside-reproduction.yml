@@ -1,0 +1,33 @@
+name: Outside reproduction
+description: Report a clean-checkout reproduction, discrepancy, or blocker for a VCE experiment.
+title: "[Reproduction] "
+body:
+  - type: input
+    id: revision
+    attributes:
+      label: Milestone and exact commit
+      placeholder: DISTINCTION-014E, 40-character Git SHA
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: Outcome
+      options:
+        - Reproduced
+        - Discrepancy
+        - Blocked
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Command, environment and observed result
+      description: Paste the receipt or the first failing check, Python version and operating system. Omit credentials and private paths.
+    validations:
+      required: true
+  - type: textarea
+    id: independence
+    attributes:
+      label: Relationship to this experiment
+      description: Mention any involvement in its design or implementation. An unaffiliated report can use a public handle.
