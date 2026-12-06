@@ -1,0 +1,147 @@
+name: Verify WOLFPRINT-002
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      artifact: ${{ steps.store.outputs.artifact-id }}
+      origin: ${{ steps.stage.outputs.origin }}
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12.14'
+      - run: >-
+          python -m pip install --only-binary=:all: --require-hashes -r experiments/distinction_008c/requirements.txt
+      - id: stage
+        run: >-
+          python -m experiments.wolfprint_002.trial source --out handoff/source
+      - id: store
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: wolfprint-source-${{ github.run_attempt }}
+          path: handoff/source
+          if-no-files-found: error
+          retention-days: 30
+  witness:
+    needs: [source]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      artifact: ${{ steps.store.outputs.artifact-id }}
+      pin: ${{ steps.stage.outputs.pin }}
+      witness_key: ${{ steps.stage.outputs.witness_key }}
+    env:
+      ORIGIN: ${{ needs.source.outputs.origin }}
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12.14'
+      - run: >-
+          python -m pip install --only-binary=:all: --require-hashes -r experiments/distinction_008c/requirements.txt
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          artifact-ids: ${{ needs.source.outputs.artifact }}
+          path: handoff/source
+          merge-multiple: true
+      - id: stage
+        run: >-
+          python -m experiments.wolfprint_002.trial witness --out handoff/witness
+          --src handoff/source --origin "$ORIGIN"
+      - id: store
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: wolfprint-witness-${{ github.run_attempt }}
+          path: handoff/witness
+          if-no-files-found: error
+          retention-days: 30
+  destination:
+    needs: [source, witness]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      artifact: ${{ steps.store.outputs.artifact-id }}
+    env:
+      ORIGIN: ${{ needs.source.outputs.origin }}
+      PIN: ${{ needs.witness.outputs.pin }}
+      WITNESS_KEY: ${{ needs.witness.outputs.witness_key }}
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12.14'
+      - run: >-
+          python -m pip install --only-binary=:all: --require-hashes -r experiments/distinction_008c/requirements.txt
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          artifact-ids: ${{ needs.source.outputs.artifact }}
+          path: handoff/source
+          merge-multiple: true
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          artifact-ids: ${{ needs.witness.outputs.artifact }}
+          path: handoff/witness
+          merge-multiple: true
+      - id: stage
+        run: >-
+          python -m experiments.wolfprint_002.trial destination --out handoff/destination
+          --src handoff/source --origin "$ORIGIN"
+          --wit handoff/witness --pin "$PIN" --witness-key "$WITNESS_KEY"
+      - id: store
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: wolfprint-destination-${{ github.run_attempt }}
+          path: handoff/destination
+          if-no-files-found: error
+          retention-days: 30
+  audit:
+    needs: [source, witness, destination]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      ORIGIN: ${{ needs.source.outputs.origin }}
+      PIN: ${{ needs.witness.outputs.pin }}
+      WITNESS_KEY: ${{ needs.witness.outputs.witness_key }}
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12.14'
+      - run: >-
+          python -m pip install --only-binary=:all: --require-hashes -r experiments/distinction_008c/requirements.txt
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          artifact-ids: ${{ needs.source.outputs.artifact }}
+          path: handoff/source
+          merge-multiple: true
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          artifact-ids: ${{ needs.witness.outputs.artifact }}
+          path: handoff/witness
+          merge-multiple: true
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          artifact-ids: ${{ needs.destination.outputs.artifact }}
+          path: handoff/destination
+          merge-multiple: true
+      - run: python -m experiments.wolfprint_002.hosted handoff
+      - run: bash experiments/wolfprint_002/reproduce.sh
+      - id: store
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: wolfprint-audit-${{ github.run_attempt }}
+          path: handoff
+          if-no-files-found: error
+          retention-days: 30

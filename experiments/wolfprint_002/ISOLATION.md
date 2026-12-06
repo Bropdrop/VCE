@@ -1,0 +1,5 @@
+# Hosted isolation amendment
+
+The first local run passed with both workers and the service under one UID. A peer check on its own leaves file permissions as an assumption. Before the hosted isolation run, add a requirement that the issuer and resource use the ordinary runner identity and the two measured workers use the same separate unprivileged UID, without supplementary groups. Only the launcher needs privilege to drop UID and inspect the child executable. Supply the worker an empty environment, its own key pipe and its attestation socket. Restrict the service directory to its owner.
+
+A separate permission probe running as the worker UID must receive EACCES when opening either live SQLite file for reading or writing. Record this at both sites. Verify it in addition to the original tests. Source, witness and destination still require distinct hosted boots. A local replay without the hosted UID boundary reports its actual permissions. Preserve the original workflow parse failure and mark the initial shared-UID hosted workflow as a development run. No change to success thresholds for continuity, expiry, migration or rollback.

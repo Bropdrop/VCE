@@ -1,0 +1,63 @@
+{
+  "artifact": {
+    "digest": "sha256:ffd15fad8de9961ab8b5bff2c0d5101e6a897c2d50e6e56e60119e2112f4439c",
+    "id": 15994546519,
+    "name": "wolfprint-audit-1",
+    "size_in_bytes": 12465
+  },
+  "jobs": {
+    "audit": {
+      "completed_at": "2026-12-06T15:11:55Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/Bropdrop/VCE/actions/runs/47665162356/job/146132066157",
+      "id": 146132066157,
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000010321,
+      "started_at": "2026-12-06T15:11:36Z"
+    },
+    "destination": {
+      "completed_at": "2026-12-06T15:11:34Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/Bropdrop/VCE/actions/runs/47665162356/job/146131974730",
+      "id": 146131974730,
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000010320,
+      "started_at": "2026-12-06T15:11:19Z"
+    },
+    "source": {
+      "completed_at": "2026-12-06T15:10:00Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/Bropdrop/VCE/actions/runs/47665162356/job/146131356744",
+      "id": 146131356744,
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000010275,
+      "started_at": "2026-12-06T15:09:46Z"
+    },
+    "witness": {
+      "completed_at": "2026-12-06T15:11:17Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/Bropdrop/VCE/actions/runs/47665162356/job/146131555628",
+      "id": 146131555628,
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000010313,
+      "started_at": "2026-12-06T15:11:05Z"
+    }
+  },
+  "run": {
+    "conclusion": "success",
+    "event": "push",
+    "head_sha": "8a053dd9aebd583705b2cae12a01a80999127a15",
+    "html_url": "https://github.com/Bropdrop/VCE/actions/runs/47665162356",
+    "id": 47665162356,
+    "path": ".github/workflows/wolfprint-002.yml",
+    "run_attempt": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "pins": {
+    "origin": "0fb509423e96e90cc2478b3863280f8acd56976228fcdd9cb28d9cbb1193bbe0",
+    "pin": "7e38b05a5571884f9d4fb8fb9d00bc556b8dc9b3873dcddabbdd9057c60d5ccc",
+    "run": "Bropdrop/VCE/47665162356/1/8a053dd9aebd583705b2cae12a01a80999127a15",
+    "witness_key": "78012b44f5659da97733c878f78e7c17c6d7ee42bb199c769b6a5816b633fa26"
+  },
+  "results": {
+    "committed": 4,
+    "decisions": 12,
+    "denied": 8,
+    "distinct_boots": 3,
+    "publications": 2,
+    "recovery_denials": 3,
+    "rejected_controls": [
+      "sibling relabel",
+      "signed older cut substituted",
+      "invented effect",
+      "omitted rollback test"
+    ],
+    "witnessed_cuts": 2,
+    "workloads_launched": 4
+  }
+}
