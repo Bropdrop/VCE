@@ -32,6 +32,8 @@ Run `python -m vce.flagship` to watch the investigator learn a majority test, pr
 
 [014J · Behavioral checks under signed authorization](experiments/distinction_014j/README.md) compares a priced diagnostic with a direct output check. Calibration selected checking on both channels. It caught 13 of 25 wrong actions, withheld 23 useful ones and lost to the exact validator on total cost. [Paired outcomes](experiments/distinction_014j/evidence/paired.json)
 
+[014K · Certified controller retirement](experiments/distinction_014k/README.md) tests whether the verifier covers each public service contract. A horizon-two counterexample retained a fallback on the mixed leases. Both retirement and direct construction delivered all 104 fresh authorized answers. Direct was cheaper even with the earlier qualifications treated as sunk. [Receipts and per-lease bills](experiments/distinction_014k/evidence/report.json)
+
 ## Finding and repairing information loss
 
 | Milestone | Verified result |
