@@ -11,6 +11,10 @@
       "claim": "Two live endpoints shared a serialized WolfAlibi gate. A disconnected site lost publication availability. The connected site could complete a move."
     },
     {
+      "status": "OBSERVED_KERNEL_PARTITION",
+      "claim": "With both route listeners alive, a source-only kernel TCP filter rejected traffic. The destination could still recover, move and publish."
+    },
+    {
       "status": "OBSERVED",
       "claim": "A delayed notice allowed a prior publication. Revocation and a pending publication overlapped, serialized and committed in that order. In-flight and fresh packets after effective revocation were refused."
     },
@@ -46,11 +50,21 @@
     "archive_bytes": 259904,
     "experimental_model_calls": 0,
     "paid_inference_calls": 0,
-    "elapsed_time_and_memory": "unpriced; no economic comparison"
+    "elapsed_time_and_memory": "unpriced; no economic comparison",
+    "scope": "primary and uncertain trials"
   },
   "verification": {
     "upstream_regression_tests_passed": 53,
     "baseline_mutants_caught": 8,
     "evidence_controls_rejected": 6
+  },
+  "kernel_method_commit": "9013823",
+  "supplement_costs": {
+    "fresh_enrollments": 1,
+    "worker_launches": 4,
+    "signed_witness_requests": 15,
+    "durable_witness_advances": 3,
+    "publications": 2,
+    "archive_bytes": 74939
   }
 }

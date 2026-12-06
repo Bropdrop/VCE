@@ -16,6 +16,10 @@ The independently signed witness history during the overlap contained a new cut 
 
 The second scenario dropped the reply after the witness durably advanced. There were **zero committed native events** and one witness advance. Both sites blocked recovery and a retry was blocked. A matching older pair of local files in the main scenario also failed against the current witness. Automatic reconciliation of an uncertain advance remains unimplemented. [Lost-reply trial](evidence/uncertain/trial.json)
 
+## Kernel partition with the listeners still running
+
+A separate native trial put the two site-to-witness TCP paths in a fresh Linux network namespace with only loopback. Both TCP listeners kept the same socket inodes across installation and removal of a source-port filter. The filter counted one rejected 60-byte packet during the blocked source publication. Over the unaffected path the destination recovered, completed the handoff and published. After healing, the source could again verify the current head and its retired credential was refused. Two publications and one handoff committed. The kernel supplement brings the total to three fresh laboratory enrollments. It exercises transport isolation on one kernel. [Kernel protocol](KERNEL_PROTOCOL.md) · [Observed rule and counters](kernel_evidence/network.json) · [Supplement results](kernel_results.json)
+
 ## Why fencing holds under this contract
 
 One protected resource owns the only publication effect. Every effective owner change and publication takes a native SQLite write transaction. The transaction authenticates its local head, obtains a nonce-bound response for that head and checks the active epoch. A successful mutation additionally requires the witness to durably compare the previous sequence and hash and advance to the **actual staged native hash**. The resource checks the authenticated response before committing. A blocked witness read cannot authorize a publication. Conflicting writers cannot both use the same previous witness cut. The native transaction serializes a pending publication with an arriving revocation. A later transaction sees the revoked state or fails continuity. The witness advance and the native commit are separate durability points, as the lost-reply test demonstrates.
@@ -24,7 +28,7 @@ An isolated resource seeing the same local history cannot distinguish a revocati
 
 ## Reproduction and scope
 
-From VCE on Linux with a non-root operator, Python 3.12, a C compiler and OpenSSL headers:
+From VCE on Linux with a non-root operator, Python 3.12, a C compiler, OpenSSL headers, iproute2, iptables and permission to create a private user/network namespace:
 
 ```bash
 python -m pip install --only-binary=:all: --require-hashes -r experiments/distinction_008c/requirements.txt
@@ -33,4 +37,4 @@ bash experiments/wolfprint_003/reproduce.sh
 
 Pass a WolfAlibi checkout containing the pinned revision as an argument for an offline fresh-key replay. To audit the archive alone run `python -m experiments.wolfprint_003.replay --audit-only`. The independent checker recomputes grant and peer proofs, case coverage, race order, witness compare-and-swap histories, native SQLite rows, used operations and upstream checkpoint signatures. Six altered-evidence controls must fail. The trust digests in enrollment.json are pinned by the repository for the archived run. An outside trial must deliver its enrollment pins independently. [Verifier](verify.py) · [Evidence manifest](EVIDENCE.sha256)
 
-The simultaneous endpoints, two attestors and standalone witness communicate on one Linux host over local pipes, Unix sockets and cuttable TCP loopback paths. The archive records the actual same-UID local development run. CI repeats it using a separate unprivileged worker UID. These are application-path partitions. WolfPrint 002 separately established a staged handoff across different VM kernels. Neither result establishes simultaneous physical-host partition tolerance or independent organizational custody. No inference calls, behavioral safety guarantee or cost advantage is claimed.
+The simultaneous endpoints, two attestors and standalone witness communicate on one Linux host over local pipes, Unix sockets and cuttable TCP loopback paths. The archive records the actual same-UID local development run. CI repeats it using a separate unprivileged worker UID. The first trial cuts forwarding listeners. The supplement keeps them live and rejects TCP packets in the kernel. WolfPrint 002 separately established a staged handoff across different VM kernels. Neither result establishes simultaneous physical-host partition tolerance or independent organizational custody. No inference calls, behavioral safety guarantee or cost advantage is claimed.
