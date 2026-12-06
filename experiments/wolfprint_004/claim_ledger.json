@@ -1,0 +1,22 @@
+{
+  "milestone": "WOLFPRINT-004",
+  "protocol_commit": "4b48511f5583d0823054b65a43378b1a63368453",
+  "starting_main": "a69af0b08f8020d7c93ec6a0cec2586ff3212ed3",
+  "native_commit": "ed8644137929ad801d4edeb50ac318150869abbc",
+  "claims": {
+    "uncertain_publication": "VERIFIED for the single-writer, witnessed journal contract in SAFETY.md",
+    "archived_process_campaign": "47 calls and 10 terminal operations independently checked",
+    "reconciliation": "An undecided publication is cancelled. A decided publication can be retrieved with its original receipt.",
+    "availability": "Conditional on an exact recoverable cut, restored communication, durable stores and quiescence.",
+    "sealed_rollback": "BLOCKED for reads and reconciliation, both with and without a later reservation",
+    "revocation": "Prepared revocation fences admission until completion. Queued and freshly granted current-epoch publications failed after the terminal revocation.",
+    "model": "327 reachable states, 916 distinct labelled transitions in a bounded abstraction",
+    "independent_operator_custody": "NOT_RUN",
+    "distributed_consensus": "NOT_RUN",
+    "external_effect_delivery": "OUT_OF_SCOPE",
+    "compromised_trusted_authority": "OUT_OF_SCOPE",
+    "independent_family_CEI_evaluation": "NOT_RUN"
+  },
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0
+}

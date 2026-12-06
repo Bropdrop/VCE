@@ -1,0 +1,43 @@
+{
+  "archive": {
+    "cases": 47,
+    "outcomes": {
+      "CANCELLED": 4,
+      "MOVED": 1,
+      "PUBLISHED": 4,
+      "REVOKED": 1
+    },
+    "resource_kills": 3,
+    "terminal_decisions": 10,
+    "witness_kills": 2,
+    "witness_messages": 97,
+    "worker_uid_separated": false
+  },
+  "model": {
+    "labelled_transitions": 916,
+    "recoverable": 178,
+    "refused_old_prefix": 149,
+    "states": 327,
+    "transitions": {
+      "deliver-finish": 156,
+      "deliver-resolve": 124,
+      "install": 76,
+      "local-rollback": 389,
+      "reserve": 19,
+      "send-finish": 76,
+      "send-resolve": 76
+    }
+  },
+  "rejected_controls": [
+    "different enrollment root",
+    "omitted rollback case",
+    "cancelled publication relabeled",
+    "duplicate terminal record",
+    "changed protected output",
+    "substituted private checkpoint",
+    "different delayed request",
+    "lost reply erased",
+    "stale response replaced by an unrelated receipt",
+    "coordinated rollback of both native archive files"
+  ]
+}
