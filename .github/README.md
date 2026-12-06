@@ -47,6 +47,8 @@ H(a,b,c) = ab XOR ac XOR bc
 
 **Can the router and worker loader leave too?** VCE compiled a fixed deep forecast into the controller's ordinary purchase decision. It kept the planner's actions and beat unchanged direct forecasting by 28,551 and 23,210 ticks on two workloads of 144 fleets each. Compiling the shallow forecast with the same tool was cheaper overall on both. [Runnable images, matched controls and full costs](../experiments/distinction_014h/README.md)
 
+**Can VCE decide when to replace its own compiled reasoning?** A chooser updating from completed invoices saved 288,026 ticks against its frozen-history control. Always compiling deep saved another 37,576. The issuer rejected stale authorizations, and actual deployments confirmed the earlier two- and three-cohort crossovers. [Version-aware compilation and replay](../experiments/distinction_014i/README.md)
+
 VCE is a research prototype for proof-carrying concept discovery and bounded self-improvement. Researchers supplied this search language and promotion mechanism. Independent-family CEI evaluation remains open. [Research guide](../RESEARCH.md) · [Reviewer guide](../REVIEWER_GUIDE.md)
 
 ## Earlier flagship · Program identities that improve search

@@ -28,6 +28,8 @@ Run `python -m vce.flagship` to watch the investigator learn a majority test, pr
 
 [014H · Remove runtime routing and worker loading](experiments/distinction_014h/README.md) compiled the fixed acquisition decision into the serving image. The deep policy cleared the earlier 729,956-tick deficit and beat unchanged direct forecasting on both workloads. The matched compiled shallow policy won on total cost. [Locked comparison](experiments/distinction_014h/evidence/014g_fresh_assessment.json) · [New allocation](experiments/distinction_014h/evidence/new_assessment.json)
 
+[014I · Version-aware reasoning compilation](experiments/distinction_014i/README.md) tests economic choices to compile, replace, renew and retire a single deployed policy. Actual repeats confirmed both 014H crossovers. Using completed receipts beat the frozen chooser but lost to fixed deep under separate local authorization. [Full invoices](experiments/distinction_014i/evidence/report.json) · [Authority controls](experiments/distinction_014i/evidence/controls.json)
+
 ## Finding and repairing information loss
 
 | Milestone | Verified result |
