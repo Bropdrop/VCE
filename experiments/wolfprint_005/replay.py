@@ -2,16 +2,15 @@
 import argparse
 import base64
 import json
-import os
 from pathlib import Path
 import secrets
-import shutil
 import sqlite3
 import subprocess
 import sys
 import tempfile
 
 from cryptography.exceptions import InvalidSignature
+from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
 from .verify import verify
 from .wire import key_at, read, save, signed
 
@@ -49,7 +48,8 @@ def controls(mail,pins,root):
             labels.append(name)
         else:
             raise RuntimeError("accepted "+name)
-    reject("substituted witness root",dict(pins,witness=pins["destination"]))
+    wrong=Ed25519PrivateKey.generate().public_key().public_bytes_raw().hex()
+    reject("substituted witness root",dict(pins,witness=wrong))
     path=mail/"destination-audit.json"
     original=path.read_bytes()
     for name in ("unverified effect total","omitted old history","self-asserted independent custody"):
