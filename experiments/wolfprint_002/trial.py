@@ -38,12 +38,18 @@ def machine(run):
 
 
 @contextmanager
-def launcher(run):
-    with tempfile.TemporaryDirectory() as tmp:
+def launcher(run, folder):
+    with tempfile.TemporaryDirectory(dir="/tmp") as tmp:
+        os.chmod(tmp, 0o711)
         binary = str(Path(tmp) / "worker")
         subprocess.run(["cc", "-O2", "-Wall", "-Wextra", "-Werror", str(HERE / "worker.c"),
                         "-lcrypto", "-o", binary], check=True)
-        with subprocess.Popen([sys.executable, "-m", "experiments.wolfprint_002.attest", binary, machine(run)],
+        service_uid = os.getuid()
+        hosted = run != "local-reproduction"
+        command = (["sudo", "-n", "--"] if hosted else []) + [
+            sys.executable, "-m", "experiments.wolfprint_002.attest", binary, machine(run),
+            str(folder.resolve()), str(service_uid), "isolated" if hosted else "local"]
+        with subprocess.Popen(command,
                               stdin=subprocess.PIPE, stdout=subprocess.PIPE, text=True,
                               env={"PATH": os.defpath, "PYTHONDONTWRITEBYTECODE": "1"}) as child:
             try:
@@ -60,7 +66,9 @@ def launcher(run):
 
 def run_stage(role, folder, run, tip, origin=None):
     issuer, resource_key = keygen(), keygen()
-    with launcher(run) as (registration, respond):
+    resource_dir = folder / "live"
+    resource_dir.chmod(0o700)
+    with launcher(run, resource_dir) as (registration, respond):
         trust = dict(registration, issuer=pub(issuer), resource=pub(resource_key))
         resource = Resource(folder / "live", run, role, trust, resource_key, tip,
                             origin["trust"]["issuer"] if origin else None)

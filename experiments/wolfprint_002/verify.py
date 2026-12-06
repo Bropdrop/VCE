@@ -56,6 +56,12 @@ def storage(folder, entries, run):
 def audit_stage(stage, run, role, entries, predecessor=None):
     trust = stage["trust"]
     require(stage["run"] == run and stage["role"] == role, "stage identity")
+    if run != "local-reproduction":
+        require(trust["uid"] != trust["service_uid"] and trust["uid"] != 0 and
+                trust["storage_probe"] == ["EACCES"] * 4, "worker principal isolation")
+    else:
+        require(trust["uid"] == trust["service_uid"] and
+                trust["storage_probe"] == ["accessible"] * 4, "local permission control")
     expected = SOURCE if role == "source" else DEST
     require(len(stage["decisions"]) == len(expected), "missing requests")
     tip = [len(entries), hashobj(entries[-1]) if entries else hashobj(["genesis", run])]
