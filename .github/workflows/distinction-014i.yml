@@ -20,6 +20,7 @@ jobs:
         with:
           python-version: '3.12.14'
       - name: Install the pinned local signing implementation
-        run: python -m pip install --only-binary=:all: --require-hashes -r experiments/distinction_008c/requirements.txt
+        run: >-
+          python -m pip install --only-binary=:all: --require-hashes -r experiments/distinction_008c/requirements.txt
       - name: Replay version changes, authorization, actual repeat deployments and full invoices
         run: python -m experiments.distinction_014i.replay
