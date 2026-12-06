@@ -132,9 +132,9 @@ class Fixture:
         return {"kind": "publish", "packet": dict(grant=grant, request=request, observation=obs,
                                                   proof=obs["data"]["proof"])}
 
-    def order(self, op, epoch):
+    def order(self, op, epoch, **context):
         return {"kind": "admin", "packet": signed(self.owner, "order", dict(
-            policy=hashed(self.policy), op=op, epoch=epoch))}
+            policy=hashed(self.policy), op=op, epoch=epoch, **context))}
 
     def submit(self, site, message):
         return call(self.endpoints[site], message)
@@ -174,7 +174,7 @@ def primary(f, output):
     f.case("both-cut-source", src, {"kind":"recover"})
     f.case("both-cut-destination", dst, {"kind":"recover"})
     f.links[dst].connect()
-    f.case("move", dst, f.order("move", 1))
+    f.case("move", dst, f.order("move", 1, in_flight=hashed(pending)))
     f.case("new-site-while-partitioned", dst, f.request(dst, 2))
     f.links[src].connect()
     f.case("delayed-source", src, pending)
@@ -189,9 +189,9 @@ def primary(f, output):
             f.cases.append(dict(label="race-"+SITES[i], site=SITES[i], message=packets[i], result=result))
     f.case("replayed-operation", dst, packets[1])
 
-    revoke = f.order("revoke", 2)
-    f.case("notice-in-transit", dst, f.request(dst, 2, held_order=hashed(revoke["packet"])))
     prepared = f.request(dst, 2)
+    revoke = f.order("revoke", 2, in_flight=hashed(prepared))
+    f.case("notice-in-transit", dst, f.request(dst, 2, held_order=hashed(revoke["packet"])))
     # Pause only the reply to an already-durable witness advance. The native transaction stays open.
     arrived, release = threading.Event(), threading.Event()
     f.links[dst].hold_advance = (arrived, release)

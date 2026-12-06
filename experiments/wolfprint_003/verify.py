@@ -166,6 +166,9 @@ def inspect(path, name, expected_pin):
         need(packet("source-publish")["grant"]==packet("sibling")["grant"],"identical grant control")
         need(packet("notice-in-transit")["request"]["held_order"]==digest(packet("effective-revoke")),
              "previous commitment to delayed notice")
+        for fence, queued in (("move","delayed-source"), ("effective-revoke","in-flight-after-revoke")):
+            need(packet(fence)["data"]["in_flight"] == digest(lookup[queued]["message"]),
+                 "owner commitment to in-flight packet")
         need(packet("race-destination")==packet("replayed-operation"),"exact replay")
         need(packet("permitted-but-unwanted")["request"]["value"]=="H","behavior boundary")
         # The parallel requests can linearize in either order. The initial witness read identifies it.
