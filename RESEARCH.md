@@ -34,6 +34,8 @@ Run `python -m vce.flagship` to watch the investigator learn a majority test, pr
 
 [014K · Certified controller retirement](experiments/distinction_014k/README.md) tests whether the verifier covers each public service contract. A horizon-two counterexample retained a fallback on the mixed leases. Both retirement and direct construction delivered all 104 fresh authorized answers. Direct was cheaper even with the earlier qualifications treated as sunk. [Receipts and per-lease bills](experiments/distinction_014k/evidence/report.json)
 
+[WOLFPRINT-001 · Persistent identity across evolution](experiments/wolfprint_001/README.md) uses WolfAlibi’s signed journal and resource admission with two qualified 014K builds. Three synthetic registered instances produced nine verifiable protected receipts. Identical builds and identical first actions still carried distinct instance credentials. [Lineage and changes](experiments/wolfprint_001/HISTORY.md)
+
 ## Finding and repairing information loss
 
 | Milestone | Verified result |
