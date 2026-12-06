@@ -7,7 +7,7 @@ from pathlib import Path
 import shutil
 import tempfile
 from cryptography.exceptions import InvalidSignature
-from .verify import verify
+from .verify import verify, inspect, kernel_filter
 
 HERE = Path(__file__).resolve().parent
 
@@ -76,8 +76,15 @@ def main():
     p.add_argument("--audit-only", action="store_true")
     args=p.parse_args()
     expected, failures = audit()
+    expected_kernel = json.loads((HERE/"kernel_results.json").read_bytes())
+    archive = HERE/"kernel_evidence"
+    kernel_pin = json.loads((HERE/"kernel_enrollment.json").read_bytes())
+    if (inspect(archive, "kernel", kernel_pin) != expected_kernel["trial"] or
+            kernel_filter(archive/"network.json") != expected_kernel["transport"]):
+        raise ValueError("archived kernel supplement")
     if not args.audit_only:
         from .trial import generate
+        from .kernel_trial import generate_kernel
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             generate(root/"evidence", root/"enrollment.json")
@@ -88,6 +95,11 @@ def main():
                 raise ValueError("fresh trial or expected UID separation")
             if controls(root/"evidence", pins)!=failures:
                 raise ValueError("fresh evidence controls")
+            generate_kernel(root/"kernel", root/"kernel_pin.json")
+            result = inspect(root/"kernel","kernel",json.loads((root/"kernel_pin.json").read_bytes()))
+            if classify({"kernel":result}) != classify({"kernel":expected_kernel["trial"]}) or result["worker_uid_separated"]!=isolated:
+                raise ValueError("fresh native results under kernel cut")
+            print("Fresh kernel cut:",kernel_filter(root/"kernel/network.json"))
             print("Fresh native trial verified. Separate worker UID:", isolated)
     print(json.dumps({"verified":expected,"controls":failures}, sort_keys=True))
 

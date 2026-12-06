@@ -3,6 +3,7 @@ from collections import Counter
 from contextlib import closing
 import hashlib
 import json
+import re
 from pathlib import Path
 import sqlite3
 from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey
@@ -19,6 +20,36 @@ PRIMARY = {
 }
 UNCERTAIN = {k:"BLOCKED" for k in ("lost-advance-reply","uncertain-source","uncertain-destination",
                                     "retry-after-uncertainty")}
+
+KERNEL = {"kernel-source-publish":"COMMITTED", "kernel-alive-source":"ALIVE",
+          "kernel-alive-destination":"ALIVE", "kernel-cut":"BLOCKED", "kernel-destination-ready":"READY",
+          "kernel-move":"COMMITTED", "kernel-destination-publish":"COMMITTED",
+          "kernel-retired-source":"DENIED", "kernel-healed-recovery":"READY"}
+
+
+def kernel_filter(path):
+    net = json.loads(path.read_bytes())
+    first = net["initial"]
+    ports = first["ports"]
+    need(set(ports)=={"source","destination"} and len(set(ports.values()))==2 and
+         set(first["listeners"])=={str(p) for p in ports.values()} and all(first["listeners"].values())
+         and first["namespace"]!=first["parent"] and first["interfaces"]==["lo"], "private live interfaces")
+    for sample in net.values():
+        need(all(first[k]==sample[k] for k in ("ports","listeners","namespace","parent","interfaces")),
+             "listener changed across kernel cut")
+    need(first["rules"] == net["healed"]["rules"] == [], "filter initial and healed")
+    def counter(sample):
+        rule, = net[sample]["rules"]
+        match = re.fullmatch(r"\[(\d+):(\d+)\] (-A OUTPUT .*)", rule)
+        need(match,"kernel counter syntax")
+        words=match[3].split()
+        for option,value in (("-d","127.0.0.1/32"),("-o","lo"),("-p","tcp"),("--dport",str(ports["source"])),
+                             ("-j","REJECT"),("--reject-with","tcp-reset")):
+            need(words.count(option)==1 and words[words.index(option)+1]==value,"scoped kernel rule")
+        return int(match[1]),int(match[2]),match[3]
+    initial, final = counter("cut"), counter("after")
+    need(initial[:2]==(0,0) and final[0]>0 and final[1]>0 and initial[2]==final[2],"observed packet rejection")
+    return {"retained_listeners":2,"rejected_packets":final[0],"rejected_bytes":final[1]}
 
 
 def need(value, why):
@@ -157,7 +188,7 @@ def inspect(path, name, expected_pin):
         command = sig(p["resource"],"witness-request",cut["request"])
         need(command["kind"]=="advance" and command["policy"]==m.policy and command["before"]==cuts[i-1]["tip"]
              and command["after"]==cut["tip"] and cut["tip"][0]==i,"witness comparison and advance")
-    expected = PRIMARY if name=="primary" else UNCERTAIN
+    expected = {"primary":PRIMARY, "uncertain":UNCERTAIN, "kernel":KERNEL}[name]
     need([(c["label"],c["result"]["outcome"]) for c in cases]==list(expected.items()), "case coverage")
     lookup = {c["label"]:c for c in cases}
     if name=="primary":
@@ -177,6 +208,9 @@ def inspect(path, name, expected_pin):
             return c["result"]["diagnostic"]["data"]["exchanges"][0]["request"]["data"]["before"][0]
         if prior(cases[a])>prior(cases[b]):
             cases[a],cases[b]=cases[b],cases[a]
+    if name=="kernel":
+        need(lookup["kernel-move"]["message"]["packet"]["data"]["in_flight"] ==
+             digest(lookup["kernel-retired-source"]["message"]), "kernel fence commitment")
     witness_index, nonces, decisions = 0,set(),Counter()
     for c in cases:
         label, msg, result = c["label"],c["message"],c["result"]
@@ -222,7 +256,7 @@ def inspect(path, name, expected_pin):
                 need(reply=={"request":digest(command),"tip":tip,"ok":ok},"current witness reply")
                 mismatches += not ok
         need(advances == int(result["outcome"]=="COMMITTED" or label=="lost-advance-reply"),"publication fence")
-        if label in ("cut-source","both-cut-source","both-cut-destination"):
+        if label in ("cut-source","both-cut-source","both-cut-destination","kernel-cut"):
             need(errors==["ConnectionRefusedError"],"cut route")
         elif label=="lost-advance-reply":
             need(errors==["EOFError"],"lost durable acknowledgement")
