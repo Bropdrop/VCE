@@ -1,0 +1,82 @@
+name: Run one WolfPrint participant
+description: Keep one private key and journal on one hosted Linux instance
+inputs:
+  role:
+    description: Participant role
+    required: true
+  peer:
+    description: Name of other role
+    required: true
+outputs:
+  public_key:
+    description: Local enrollment public key
+    value: ${{ steps.enroll.outputs.public_key }}
+  artifact:
+    description: Signed public evidence artifact ID
+    value: ${{ steps.export.outputs.artifact-id }}
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+      with:
+        python-version: '3.12.14'
+    - shell: bash
+      run: >-
+        python -m pip install --only-binary=:all: --require-hashes -r experiments/distinction_008c/requirements.txt
+    - id: enroll
+      shell: bash
+      env:
+        ROLE: ${{ inputs.role }}
+      run: |
+        set -euo pipefail
+        key=$(python -m experiments.wolfprint_005.campaign enroll --role "$ROLE" --run "$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" --private "$RUNNER_TEMP/private" --mail handoff)
+        echo "public_key=$key" >> "$GITHUB_OUTPUT"
+    - uses: ./.github/actions/wolfprint-005-exchange
+      with:
+        send: ${{ inputs.role }}-enrollment
+        receive: ${{ inputs.peer }}-enrollment
+    - shell: bash
+      env:
+        ROLE: ${{ inputs.role }}
+        PEER: ${{ inputs.peer }}
+      run: |
+        key=$(jq -er '.data.public' "handoff/$PEER-enrollment.json")
+        (python -m experiments.wolfprint_005.campaign run --role "$ROLE" --run "$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" --private "$RUNNER_TEMP/private" --mail handoff --peer-key "$key" || touch participant.failed) >participant.log 2>&1 </dev/null &
+    - uses: ./.github/actions/wolfprint-005-exchange
+      with:
+        send: ${{ inputs.role == 'destination' && 'd1' || '' }}
+        receive: ${{ inputs.role == 'witness' && 'd1' || '' }}
+    - uses: ./.github/actions/wolfprint-005-exchange
+      with:
+        send: ${{ inputs.role == 'witness' && 'w1' || '' }}
+        receive: ${{ inputs.role == 'destination' && 'w1' || '' }}
+    - uses: ./.github/actions/wolfprint-005-exchange
+      with:
+        send: ${{ inputs.role == 'destination' && 'd2' || '' }}
+        receive: ${{ inputs.role == 'witness' && 'd2' || '' }}
+    - uses: ./.github/actions/wolfprint-005-exchange
+      with:
+        send: ${{ inputs.role == 'witness' && 'w2' || '' }}
+        receive: ${{ inputs.role == 'destination' && 'w2' || '' }}
+    - uses: ./.github/actions/wolfprint-005-exchange
+      with:
+        send: ${{ inputs.role == 'destination' && 'd3' || '' }}
+        receive: ${{ inputs.role == 'witness' && 'd3' || '' }}
+    - uses: ./.github/actions/wolfprint-005-exchange
+      with:
+        send: ${{ inputs.role == 'witness' && 'w3' || '' }}
+        receive: ${{ inputs.role == 'destination' && 'w3' || '' }}
+    - shell: bash
+      env:
+        ROLE: ${{ inputs.role }}
+      run: python -m experiments.wolfprint_005.courier await-local "$ROLE-audit"
+    - id: export
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+      with:
+        name: wp005-${{ inputs.role }}-audit-${{ github.run_attempt }}
+        path: handoff/${{ inputs.role }}-audit.json
+        if-no-files-found: error
+        retention-days: 7
+    - if: failure()
+      shell: bash
+      run: test ! -f participant.log || cat participant.log

@@ -1,0 +1,71 @@
+{
+  "artifact": {
+    "digest": "sha256:4d6d7fb1cfeb06fcf5343c4130d5cccf2a32d886134751741c4f5e9c08a26316",
+    "id": 16000134085,
+    "name": "wp005-verified-1",
+    "size_in_bytes": 14576
+  },
+  "enrollment_artifacts": {
+    "destination-enrollment": {
+      "digest": "sha256:3119906c05c55eb983c0553c775bf10962851c66d4be13e4ac85fe78b741577e",
+      "id": 16000208908,
+      "name": "wp005-destination-enrollment-1",
+      "size_in_bytes": 399
+    },
+    "witness-enrollment": {
+      "digest": "sha256:63243b94caa7228cfebfbf544eeede8dfa0bea6776929430be6c3372a18e9387",
+      "id": 15999744572,
+      "name": "wp005-witness-enrollment-1",
+      "size_in_bytes": 389
+    }
+  },
+  "jobs": {
+    "audit": {
+      "completed_at": "2026-12-06T17:39:19Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/Bropdrop/VCE/actions/runs/47680022531/job/146179842360",
+      "id": 146179842360,
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000011237,
+      "started_at": "2026-12-06T17:39:03Z"
+    },
+    "destination": {
+      "completed_at": "2026-12-06T17:39:01Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/Bropdrop/VCE/actions/runs/47680022531/job/146178657999",
+      "id": 146178657999,
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000011221,
+      "started_at": "2026-12-06T17:38:22Z"
+    },
+    "witness": {
+      "completed_at": "2026-12-06T17:39:01Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/Bropdrop/VCE/actions/runs/47680022531/job/146178657695",
+      "id": 146178657695,
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000011148,
+      "started_at": "2026-12-06T17:35:43Z"
+    }
+  },
+  "pins": {
+    "destination": "ecb8cf1561e6f3857c062a22661848b89a3d7eb9571d07511ef73c472a1eb74b",
+    "run": "47680022531-1",
+    "witness": "fdf5599344e9fd97eca86620b425f997fdcebd4eac492a4b0728e672e05800f1"
+  },
+  "run": {
+    "conclusion": "success",
+    "event": "push",
+    "head_sha": "084bee121269f237aa537fd7f00790b27ed371d3",
+    "html_url": "https://github.com/Bropdrop/VCE/actions/runs/47680022531",
+    "id": 47680022531,
+    "path": ".github/workflows/wolfprint-005.yml",
+    "run_attempt": 1
+  }
+}

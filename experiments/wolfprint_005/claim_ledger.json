@@ -1,0 +1,52 @@
+{
+  "milestone": "WOLFPRINT-005",
+  "status": "DEVELOPMENT_REHEARSAL_VERIFIED",
+  "independent_operator_trial": "NOT_RUN",
+  "reason": "No independently administered witness or destination has been enrolled or audited.",
+  "starting_main": "01c50be89f4b34e4d33e50a478f8c7c305a1c27b",
+  "preexisting_files_preserved": 1961,
+  "protocol_commit": "7904273202b76e6a3272b06282d6e0bb9836eee7",
+  "hosted_source": "084bee121269f237aa537fd7f00790b27ed371d3",
+  "hosted_workflow": 47680022531,
+  "hosted": {
+    "control_plane": "one GitHub repository",
+    "participant_kernel_count": 2,
+    "participant_count": 2,
+    "additional_audit_jobs": 1,
+    "witness_decisions": 13,
+    "committed_inventory_decrements": 1,
+    "initial_balance": 7,
+    "final_balance": 6,
+    "durable_destination_fences": 1,
+    "withheld_receipt": "recovered from committed child",
+    "rolled_back_parent_before_settlement": "UNCERTAIN",
+    "rolled_back_parent_after_settlement": "STALE_CUT",
+    "fresh_grant_after_fence": "REVOKED"
+  },
+  "other_checks": {
+    "local_evidence_controls": 4,
+    "local_boundary_tests": 3,
+    "prior_004_full_replay": "PASS"
+  },
+  "qualifications": {
+    "distributed_consensus": "NOT_RUN",
+    "physical_host_placement": "UNKNOWN",
+    "live_004_admission_to_005_inventory": "NOT_RUN",
+    "other_external_effects": "NOT_RUN",
+    "independent_family_CEI_evaluation": "NOT_RUN"
+  },
+  "unsuccessful_hosted_attempts": [
+    {
+      "run": 47679776295,
+      "stage": "workflow validation before any job",
+      "result": "YAML parser rejected an unquoted install command"
+    },
+    {
+      "run": 47679865201,
+      "stage": "workflow validation before any job",
+      "result": "Continuation was parsed as a separate step"
+    }
+  ],
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0
+}
