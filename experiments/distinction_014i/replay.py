@@ -57,6 +57,9 @@ def main():
             check(registry==read(EVID/"registry.json"),"qualification drift")
             for name in ("openings.json","commitments.json"):
                 shutil.copyfile(EVID/name,folder/name)
+            from experiments.distinction_014f.supplier import workloads
+            for opening in read(folder/"openings.json"):
+                check(workloads(opening["seed"])==opening["hosts"],"allocated host drift")
             run(folder)
             check((folder/"transcripts.json").read_bytes()==(EVID/"transcripts.json").read_bytes(),"trial drift")
             check({p.name for p in folder.glob("*.xz")}=={p.name for p in EVID.glob("*.xz")},"trace set")
