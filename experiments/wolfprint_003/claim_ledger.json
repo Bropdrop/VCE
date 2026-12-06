@@ -1,0 +1,56 @@
+{
+  "baseline": "1b9f105db4a758d4282ac9c961e6a289cf287f0b",
+  "prior_files": 1904,
+  "protocol_commit": "75ecae6",
+  "experiment_code_commit": "813ec6e",
+  "native_revision": "b0a57b95ab041ae891f6b9be3d2c1aeb2dfb6142",
+  "native_review": "https://github.com/Bropdrop/WolfAlibi/pull/54",
+  "claims": [
+    {
+      "status": "OBSERVED",
+      "claim": "Two live endpoints shared a serialized WolfAlibi gate. A disconnected site lost publication availability. The connected site could complete a move."
+    },
+    {
+      "status": "OBSERVED",
+      "claim": "A delayed notice allowed a prior publication. Revocation and a pending publication overlapped, serialized and committed in that order. In-flight and fresh packets after effective revocation were refused."
+    },
+    {
+      "status": "OBSERVED",
+      "claim": "A copied credential at a sibling failed the enrolled-peer comparison. An enrolled process could publish the undesirable but in-scope fixture H."
+    },
+    {
+      "status": "OBSERVED",
+      "claim": "An old two-file native cut failed recovery and an unacknowledged durable witness advance blocked later admissions."
+    },
+    {
+      "status": "CONDITIONAL",
+      "claim": "With a trusted serialized resource, non-rollback witness, trusted issuer and attestors, every protected publication requires a matching current cut and active epoch."
+    },
+    {
+      "status": "NOT_RUN",
+      "claim": "Independently administered attestation and witness authorities and independent-family CEI evaluation."
+    },
+    {
+      "status": "NOT_TESTED",
+      "claim": "Simultaneous hosts in distinct administrative domains, independent writable replicas, hardware integrity and resistance to a compromised trusted attestor."
+    }
+  ],
+  "costs": {
+    "fresh_enrollments": 2,
+    "worker_launches": 8,
+    "signed_witness_requests": 56,
+    "durable_witness_advances": 9,
+    "primary_publications": 6,
+    "uncertain_publications": 0,
+    "archive_files": 8,
+    "archive_bytes": 259904,
+    "experimental_model_calls": 0,
+    "paid_inference_calls": 0,
+    "elapsed_time_and_memory": "unpriced; no economic comparison"
+  },
+  "verification": {
+    "upstream_regression_tests_passed": 53,
+    "baseline_mutants_caught": 8,
+    "evidence_controls_rejected": 6
+  }
+}

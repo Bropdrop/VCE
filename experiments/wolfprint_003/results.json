@@ -1,0 +1,36 @@
+{
+  "archived": {
+    "primary": {
+      "committed_events": 8,
+      "decisions": {
+        "ALIVE": 2,
+        "BLOCKED": 4,
+        "COMMITTED": 8,
+        "DENIED": 8,
+        "READY": 2
+      },
+      "publications": 6,
+      "signed_witness_requests": 49,
+      "witness_advances": 8,
+      "worker_uid_separated": false
+    },
+    "uncertain": {
+      "committed_events": 0,
+      "decisions": {
+        "BLOCKED": 4
+      },
+      "publications": 0,
+      "signed_witness_requests": 7,
+      "witness_advances": 1,
+      "worker_uid_separated": false
+    }
+  },
+  "rejected_controls": [
+    "wrong enrollment pin",
+    "missing rollback test",
+    "sibling relabeled as enrolled",
+    "false early revocation acknowledgement",
+    "omitted durable witness advance",
+    "coordinated archive rollback"
+  ]
+}
