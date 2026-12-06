@@ -43,7 +43,11 @@ def main():
     verify_preservation(ROOT,HERE,"FEATURE.sha256")
     verify_preservation(HERE,HERE,"SOURCE.sha256")
     check(verify_preservation(HERE,HERE,"EVIDENCE.sha256")=={"evidence/"+p.name for p in EVID.iterdir()},"file scope")
+    from .demand import execute as rebuild_on_demand, verify as verify_on_demand
     original=evaluate(EVID)
+    demand=read(EVID/"demand.json")
+    verify_on_demand(demand,read(EVID/"demand_signatures.json"),read(EVID/"registry.json"),
+                     read(EVID/"transcripts.json")["arms"]["update"])
     check(wire(original)==(EVID/"report.json").read_bytes(),"original report")
     if not args.audit_only:
         with TemporaryDirectory() as tmp:
@@ -60,6 +64,8 @@ def main():
                 check(src.read_bytes()==(EVID/src.name).read_bytes(),"host trace drift")
             check(evaluate(folder)==original,"fresh signing replay")
             check(controls(folder,registry)==read(EVID/"controls.json"),"refusal drift")
+            rebuilt,_,_=rebuild_on_demand(folder)
+            check(rebuilt==demand,"on-demand build drift")
     ledger=claims(original)
     check(ledger==read(HERE/"claim_ledger.json"),"claim drift")
     print(wire(ledger).decode(),end="")
