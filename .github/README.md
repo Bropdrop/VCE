@@ -53,6 +53,8 @@ H(a,b,c) = ab XOR ac XOR bc
 
 **Can the verifier replace the controller?** VCE retired the old program on two fresh leases and used it as a fallback on two others. It delivered all 104 authorized answers. Building the readout directly did the same work for 13,291,466 fewer ticks. [014K deployment and full-cost comparison](../experiments/distinction_014k/README.md)
 
+**Whose action was it after an update?** WolfPrint followed three registered synthetic instances through restart, key rotation, code revision, migration and descent. The checker verified nine protected publications and 14 refusals through a pinned WolfAlibi resource profile. [Follow the verified trail](../experiments/wolfprint_001/HISTORY.md) · [Reproduce the trial](../experiments/wolfprint_001/README.md)
+
 VCE is a research prototype for proof-carrying concept discovery and bounded self-improvement. Researchers supplied this search language and promotion mechanism. Independent-family CEI evaluation remains open. [Research guide](../RESEARCH.md) · [Reviewer guide](../REVIEWER_GUIDE.md)
 
 ## Earlier flagship · Program identities that improve search

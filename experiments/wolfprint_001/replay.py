@@ -30,7 +30,7 @@ def challenge(trust,terminal,bundle):
             return str(error)
         raise ValueError("checker accepted "+name)
     outcomes = {}
-    for label in ("altered-output","deleted-interior","truncated-tail","substituted-grant","native-head"):
+    for label in ("altered-output","deleted-interior","truncated-tail","substituted-grant","replayed-receipt","native-head"):
         fixture = deepcopy(bundle)
         events = fixture["events"]
         if label=="altered-output":
@@ -42,6 +42,9 @@ def challenge(trust,terminal,bundle):
         elif label=="truncated-tail":
             events.pop()
             reason = "terminal commitment"
+        elif label=="replayed-receipt":
+            events[3] = deepcopy(events[2])
+            reason = "journal sequence"
         elif label=="substituted-grant":
             events[3]["record"]["proofs"]["owner"] = events[2]["record"]["proofs"]["owner"]
             reason = "record signature"
