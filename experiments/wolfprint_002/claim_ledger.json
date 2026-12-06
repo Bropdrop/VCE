@@ -1,0 +1,86 @@
+{
+  "milestone": "WOLFPRINT-002",
+  "archived_trial_revision": "8a053dd9aebd583705b2cae12a01a80999127a15",
+  "starting_main": "4b67ceac5162077f1b2766435c0d5e7080944cf3",
+  "previous_files_preserved": 1874,
+  "results": {
+    "committed": 4,
+    "decisions": 12,
+    "denied": 8,
+    "distinct_boots": 3,
+    "publications": 2,
+    "recovery_denials": 3,
+    "rejected_controls": [
+      "sibling relabel",
+      "signed older cut substituted",
+      "invented effect",
+      "omitted rollback test"
+    ],
+    "witnessed_cuts": 2,
+    "workloads_launched": 4
+  },
+  "claims": [
+    {
+      "status": "OBSERVED_BOTH_SITES",
+      "claim": "Two independently verified possession proofs under one scoped grant led to different resource decisions. The kernel peer matched the enrolled PID only for the accepted request."
+    },
+    {
+      "status": "OBSERVED_AT_HANDOFF",
+      "claim": "A locally consistent older database pair failed recovery against the current external cut. The authentic earlier signed checkpoint failed its independently supplied pin. The missing checkpoint blocked recovery."
+    },
+    {
+      "status": "OBSERVED_CROSS_VM",
+      "claim": "One registered application instance transferred through an approved fence. Its destination used a fresh holder, issuer, attestor and resource key. GitHub reported distinct runner allocations. The retired grant was refused."
+    },
+    {
+      "status": "ASSUMED",
+      "claim": "The kernel, measured fixture launch, trusted clock, role keys, GitHub workflow provenance and independent delivery of current pins are trusted. The source is fenced throughout the single-writer handoff."
+    },
+    {
+      "status": "NOT_RUN",
+      "claim": "Physical or hardware-rooted identity, independent organizational custody, partition-tolerant distributed fencing and independent-family CEI transfer."
+    }
+  ],
+  "work": {
+    "kernel_measured_workers": 4,
+    "attested_fresh_requests": 10,
+    "live_permission_opens_at_worker_uid": 8,
+    "source_denial_reasons": [
+      "workload",
+      "spent challenge",
+      "scope",
+      "audience",
+      "expired",
+      "state"
+    ],
+    "destination_denial_reasons": [
+      "retired epoch",
+      "workload"
+    ],
+    "grant_ttl_seconds": 60,
+    "public_evidence_members": 11,
+    "public_evidence_bytes": 78170,
+    "audit_zip_bytes": 12465,
+    "job_seconds_including_setup_and_transfer": {
+      "audit": 19,
+      "destination": 15,
+      "source": 14,
+      "witness": 12
+    },
+    "memory": "unmeasured",
+    "paid_inference_calls": 0,
+    "experimental_model_calls": 0
+  },
+  "prior_attempts": [
+    {
+      "run": 47664806871,
+      "outcome": "YAML_PARSE_FAILURE",
+      "jobs_started": 0
+    },
+    {
+      "run": 47664932740,
+      "outcome": "PASSED_DEVELOPMENT_SHARED_UID",
+      "scope": "Preceded separate worker UID and permission probes."
+    }
+  ]
+}

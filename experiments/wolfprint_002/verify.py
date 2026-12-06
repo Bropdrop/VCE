@@ -96,6 +96,12 @@ def audit_stage(stage, run, role, entries, predecessor=None):
             require(req["previous"] == tip and len(bytes.fromhex(req["nonce"])) == 32
                     and req["nonce"] not in nonces, "challenge freshness")
             nonces.add(req["nonce"])
+        if verdict == "state":
+            require(role == "source" and entries[-1]["data"]["effect"] == "sealed:destination"
+                    and req["action"] == "publish", "post-fence publication control")
+        if verdict == "retired epoch":
+            require(entries[-1]["data"]["effect"] == "sealed:destination"
+                    and req["action"] == "publish", "generation advance")
         if verdict == "allowed":
             operation, effect = [
                 ("publish", "published:B"), ("handoff", "sealed:destination"),

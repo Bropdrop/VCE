@@ -137,7 +137,7 @@ jobs:
           path: handoff/destination
           merge-multiple: true
       - run: python -m experiments.wolfprint_002.hosted handoff
-      - run: python -m experiments.wolfprint_002.reproduce
+      - run: bash experiments/wolfprint_002/reproduce.sh
       - id: store
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
