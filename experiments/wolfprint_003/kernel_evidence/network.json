@@ -1,0 +1,70 @@
+{
+  "after": {
+    "interfaces": [
+      "lo"
+    ],
+    "listeners": {
+      "40753": 282166,
+      "45493": 282165
+    },
+    "namespace": "net:[4026532286]",
+    "parent": "net:[4026531833]",
+    "ports": {
+      "destination": 40753,
+      "source": 45493
+    },
+    "rules": [
+      "[1:60] -A OUTPUT -d 127.0.0.1/32 -o lo -p tcp -m tcp --dport 45493 -j REJECT --reject-with tcp-reset"
+    ]
+  },
+  "cut": {
+    "interfaces": [
+      "lo"
+    ],
+    "listeners": {
+      "40753": 282166,
+      "45493": 282165
+    },
+    "namespace": "net:[4026532286]",
+    "parent": "net:[4026531833]",
+    "ports": {
+      "destination": 40753,
+      "source": 45493
+    },
+    "rules": [
+      "[0:0] -A OUTPUT -d 127.0.0.1/32 -o lo -p tcp -m tcp --dport 45493 -j REJECT --reject-with tcp-reset"
+    ]
+  },
+  "healed": {
+    "interfaces": [
+      "lo"
+    ],
+    "listeners": {
+      "40753": 282166,
+      "45493": 282165
+    },
+    "namespace": "net:[4026532286]",
+    "parent": "net:[4026531833]",
+    "ports": {
+      "destination": 40753,
+      "source": 45493
+    },
+    "rules": []
+  },
+  "initial": {
+    "interfaces": [
+      "lo"
+    ],
+    "listeners": {
+      "40753": 282166,
+      "45493": 282165
+    },
+    "namespace": "net:[4026532286]",
+    "parent": "net:[4026531833]",
+    "ports": {
+      "destination": 40753,
+      "source": 45493
+    },
+    "rules": []
+  }
+}

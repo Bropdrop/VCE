@@ -1,0 +1,24 @@
+name: Verify WOLFPRINT-003
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  native-gate-live-partition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12.14'
+      - run: >-
+          python -m pip install --only-binary=:all: --require-hashes -r experiments/distinction_008c/requirements.txt
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0
+        with:
+          repository: Bropdrop/WolfAlibi
+          ref: b0a57b95ab041ae891f6b9be3d2c1aeb2dfb6142
+          path: upstream/wolfalibi
+          persist-credentials: false
+      - run: bash experiments/wolfprint_003/reproduce.sh upstream/wolfalibi

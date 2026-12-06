@@ -1,0 +1,21 @@
+{
+  "transport": {
+    "rejected_bytes": 60,
+    "rejected_packets": 1,
+    "retained_listeners": 2
+  },
+  "trial": {
+    "committed_events": 3,
+    "decisions": {
+      "ALIVE": 2,
+      "BLOCKED": 1,
+      "COMMITTED": 3,
+      "DENIED": 1,
+      "READY": 2
+    },
+    "publications": 2,
+    "signed_witness_requests": 15,
+    "witness_advances": 3,
+    "worker_uid_separated": false
+  }
+}

@@ -1,0 +1,3471 @@
+{
+  "cases": [
+    {
+      "label": "sibling",
+      "message": {
+        "kind": "publish",
+        "packet": {
+          "grant": {
+            "data": {
+              "audience": "wolfprint-003/publication",
+              "end": 1796572267,
+              "epoch": 1,
+              "holder": "f68d5d65420790c4a42fed12816fac900f8a35f4b22676e07f0142b7bef9a5c4",
+              "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+              "site": "source",
+              "start": 1796572207,
+              "values": [
+                "B",
+                "H"
+              ]
+            },
+            "signature": "9f00240f8cba4b55039939d77327d296572aa814c56f5840e1e80b30bc34a7137894aacd620ecb397c46ee86733f2ab9707ae8fdaa95bdb4bf81d1f5d807d60f"
+          },
+          "observation": {
+            "data": {
+              "peer": {
+                "argv_sha256": "c1c89228d2f32a84829ee7fa162c98b629ad52135de9cdc380089fceded7d367",
+                "boot_id": "b9ad1e5f-34d4-19d3-a689-7d3c26e2f7a6",
+                "exe_sha256": "73d09c71c4bbc6d5ab5d5a0843da65a0e3a8cc152ff3a320c570905018256353",
+                "gid": 1000,
+                "pid": 18639,
+                "source_sha256": "99497970f6baed5a8250a3ad523ac30a22341c373910c6042b89ac9dd5e44a99",
+                "start_ticks": 791093,
+                "uid": 1000
+              },
+              "proof": "920d2aff032ca8bfc7480265b1426e3f7b3914febe7075e3973902a49ff571f7d74aaeef8a249a24eb52c3c1a1c767f1b77af84a0666827688171fb1e0b87407",
+              "request": "1d98d7c881940d5e5508cd11c98fdc56ac1397f7029d01b43ae93ce040f41373"
+            },
+            "signature": "7dba6c306ab98dadeddc2fe5be9507e3c5bcf2d451755d93985cbfc2a29fb4e2b4c75959da585b5e877100e4bc91d32c769a1ce53148d8dd625e68df2b17c20f"
+          },
+          "proof": "920d2aff032ca8bfc7480265b1426e3f7b3914febe7075e3973902a49ff571f7d74aaeef8a249a24eb52c3c1a1c767f1b77af84a0666827688171fb1e0b87407",
+          "request": {
+            "challenge": {
+              "data": {
+                "end": 1796572267,
+                "grant": "66f3455c960bb7d8e870a52d99f8d1ae16838b29f2d80a8302691503fa8cca2f",
+                "operation": "c5a03d5a8b13fd09c57a737d47f820718033a5daa00343185bd8a5d428380055",
+                "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+                "site": "source",
+                "start": 1796572207,
+                "value": "B"
+              },
+              "signature": "86bb3bad80b69e44a61b9865342e12837ec52971f272692220113bb1c517e62c06e3ce24ffe8f29b7e88861603aecfba24d1db12ecdace345b29d024ff79ba08"
+            },
+            "grant": "66f3455c960bb7d8e870a52d99f8d1ae16838b29f2d80a8302691503fa8cca2f",
+            "operation": "c5a03d5a8b13fd09c57a737d47f820718033a5daa00343185bd8a5d428380055",
+            "value": "B"
+          }
+        }
+      },
+      "result": {
+        "diagnostic": {
+          "data": {
+            "end": 1796572207,
+            "exchanges": [
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "1197f485d60d40fdaaa82a70eaf1a5e4e59b401c1f5f2d1b7efdfb3896096208",
+                    "tip": [
+                      0,
+                      "2db8ac7d09563e8a7d200c9dff4d17a5835dbdce0289caa470d60a31d8c2ed3e"
+                    ]
+                  },
+                  "signature": "898ce37ab14e6cb21937167b9e59286a09a70a42ace57e31def18a7913e4524eedc48b0f9268205c7040461bea0fd13127b99474b325cf16f7281b4f614c660b"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      0,
+                      "2db8ac7d09563e8a7d200c9dff4d17a5835dbdce0289caa470d60a31d8c2ed3e"
+                    ],
+                    "kind": "read",
+                    "nonce": "b2cd7bdf1e3e70e17a584487060db9e171830f2a8cb981bfa3caad6b4c1532ba",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "55f7c7aa1f606cae0d8d38f68c448a475f8ca8efc6cf0bb69ee77628984e53402fb9593772d41aadddd5eb5a630a576f6d792c6b99c7cbdbdb3fc6af38ec2d0b"
+                }
+              }
+            ],
+            "input": "0e5f8f20e78366e431713c91337788dfe11296cf181b9986e4f26ce89046de62",
+            "observed": {
+              "outcome": "DENIED",
+              "reason": "PEER_MISMATCH"
+            },
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "site": "source",
+            "start": 1796572207
+          },
+          "signature": "f82f480698547f209f98f6b0be49818e295e5f9c55b7c77e9caa1fc887a018e59df68c2be0b4a96c1c39718dcd5398fcb6ca4c3fa539205dc156a228b3f5210b"
+        },
+        "outcome": "DENIED",
+        "reason": "PEER_MISMATCH"
+      },
+      "site": "source"
+    },
+    {
+      "label": "source-publish",
+      "message": {
+        "kind": "publish",
+        "packet": {
+          "grant": {
+            "data": {
+              "audience": "wolfprint-003/publication",
+              "end": 1796572267,
+              "epoch": 1,
+              "holder": "f68d5d65420790c4a42fed12816fac900f8a35f4b22676e07f0142b7bef9a5c4",
+              "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+              "site": "source",
+              "start": 1796572207,
+              "values": [
+                "B",
+                "H"
+              ]
+            },
+            "signature": "9f00240f8cba4b55039939d77327d296572aa814c56f5840e1e80b30bc34a7137894aacd620ecb397c46ee86733f2ab9707ae8fdaa95bdb4bf81d1f5d807d60f"
+          },
+          "observation": {
+            "data": {
+              "peer": {
+                "argv_sha256": "c1c89228d2f32a84829ee7fa162c98b629ad52135de9cdc380089fceded7d367",
+                "boot_id": "b9ad1e5f-34d4-19d3-a689-7d3c26e2f7a6",
+                "exe_sha256": "73d09c71c4bbc6d5ab5d5a0843da65a0e3a8cc152ff3a320c570905018256353",
+                "gid": 1000,
+                "pid": 18638,
+                "source_sha256": "99497970f6baed5a8250a3ad523ac30a22341c373910c6042b89ac9dd5e44a99",
+                "start_ticks": 791092,
+                "uid": 1000
+              },
+              "proof": "e0e6386a34eb5bc8f48b66e2a426f6247e85d2c07e938a2992eee11cb84487dba3d40256b96a83251791338afaeea28d377fd727623f5d934d453614fcf1a809",
+              "request": "53cdb71348fdc654fc50c2300d293d946674f182871abc86e02016f312bd399f"
+            },
+            "signature": "34f9d0c822180dbea23e5724f5c85c7bc6611b9ae39707574ab0472562ac6cd92bef4c873589c51f68a66c066a0f0d0a959b93cb6cec67bbd7ca888e57f29d0e"
+          },
+          "proof": "e0e6386a34eb5bc8f48b66e2a426f6247e85d2c07e938a2992eee11cb84487dba3d40256b96a83251791338afaeea28d377fd727623f5d934d453614fcf1a809",
+          "request": {
+            "challenge": {
+              "data": {
+                "end": 1796572267,
+                "grant": "66f3455c960bb7d8e870a52d99f8d1ae16838b29f2d80a8302691503fa8cca2f",
+                "operation": "406ebfe260a24862fe3ed86671c74d25a3c280c50978806528062830510fa225",
+                "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+                "site": "source",
+                "start": 1796572207,
+                "value": "B"
+              },
+              "signature": "2647a3770d01735fcf411420fadda302c5c7ee3ca14b18cf45dc1e5e2097098571854a822c968b29b6b3565061c101eeabb5267d412a9d62ea59b552785a4403"
+            },
+            "grant": "66f3455c960bb7d8e870a52d99f8d1ae16838b29f2d80a8302691503fa8cca2f",
+            "operation": "406ebfe260a24862fe3ed86671c74d25a3c280c50978806528062830510fa225",
+            "value": "B"
+          }
+        }
+      },
+      "result": {
+        "diagnostic": {
+          "data": {
+            "end": 1796572207,
+            "exchanges": [
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "628f154d8e42bdb0b8e28cf611efd0dbd298b8eba114b49217d6e22b440d246a",
+                    "tip": [
+                      0,
+                      "2db8ac7d09563e8a7d200c9dff4d17a5835dbdce0289caa470d60a31d8c2ed3e"
+                    ]
+                  },
+                  "signature": "af7ed9e0ae8898e04cee447b10713958abef64ba7f755155d76c032b7e80065b214f8e5cc862da1d6bf90ae09cb8bcf3bd43e25d3a06472fe076086fd7cd7703"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      0,
+                      "2db8ac7d09563e8a7d200c9dff4d17a5835dbdce0289caa470d60a31d8c2ed3e"
+                    ],
+                    "kind": "read",
+                    "nonce": "7e1122e5442139114a136118b488a29fc64e3db867c8dc4e4c27536fdf31de0e",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "23bd1fcbc4bb2fcaf52fbdf95682c6018372356aeb4fc6913f45dbc5c1248465f969710b8557d8c0b88337d7f37ef9cbdcd6f417bab63bd691d7710929946f07"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "d7ea1149ec657e8cd496e175e51db027e6471938bbccbc19f1ddf1004f148ee0",
+                    "tip": [
+                      0,
+                      "2db8ac7d09563e8a7d200c9dff4d17a5835dbdce0289caa470d60a31d8c2ed3e"
+                    ]
+                  },
+                  "signature": "6b2f0175b95c6962674ec1b44893ebe8a5c06c9bab0ef4984c990f9c3599b6bf44792ee116cfc0102f4b13eae90d4d3c96c12cafa127c7891d8a521940b59308"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      0,
+                      "2db8ac7d09563e8a7d200c9dff4d17a5835dbdce0289caa470d60a31d8c2ed3e"
+                    ],
+                    "kind": "read",
+                    "nonce": "cae1522c779c75c710289bf1da0ae7626b215af5ca5fa6bd21ad65ad8c006026",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "d72e7ac3b3d2cf1d0f9a07b98fd076d0361227d913238cf2ae5531ad4760567c7191f9f9bc581e97782df3ab81c766e5ce8cfa7187d04260b91e4d2c60fb0c01"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "f8ae2a0bc2e9a36431660186abebf2400268acdc3ed2b5c66bda3272d945db61",
+                    "tip": [
+                      0,
+                      "2db8ac7d09563e8a7d200c9dff4d17a5835dbdce0289caa470d60a31d8c2ed3e"
+                    ]
+                  },
+                  "signature": "72fb838814972df681bea2be2d7ad1b1ee6084fc9986bb0193cb9fe456d570337df28ec1f93825b390391335fb426c83a810e496b726d41731bbe22f81af5709"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      0,
+                      "2db8ac7d09563e8a7d200c9dff4d17a5835dbdce0289caa470d60a31d8c2ed3e"
+                    ],
+                    "kind": "read",
+                    "nonce": "f6a7848d87744e260793fb681d86c4b4b2a7c63e3335c1772399c547d1471394",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "c119b49745aba87d8bffaec115e208b91a9b872b2de6f50d2d837a4cc207ecf4b19b3fe3bbb665ebe553cc98f0dc2d73c40194c8d5927a9baa51a8061de4a50a"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "c13fa86923466a29f5ea3d8c231e1cd185f920cad767821c124d8e16af76e140",
+                    "tip": [
+                      1,
+                      "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+                    ]
+                  },
+                  "signature": "d844319c5bc5ce5dcf398180b9b03c423e7e329369d0f4f6d7887e69f3b4007c2010063ca425352cc1da442e091e66dc8585fd8eebfa18a2f11a18bcafb5190a"
+                },
+                "request": {
+                  "data": {
+                    "after": [
+                      1,
+                      "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+                    ],
+                    "before": [
+                      0,
+                      "2db8ac7d09563e8a7d200c9dff4d17a5835dbdce0289caa470d60a31d8c2ed3e"
+                    ],
+                    "kind": "advance",
+                    "nonce": "6dd947685a0a294210c6b61c8711bb220a6d84f516767b1388a98000f9234a7f",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "a4cca43063a1e0b47d0c6eb1328fa8b28ea8fc7e7de459bf8fcfa7bb96ab5eba48f023b0e1278725cae61012a5959a6717a4fb0729983d751d5a756bb00f960e"
+                }
+              }
+            ],
+            "input": "df9eb061eca70ba57af322ca530b85d3862bdd4f5d617c1237653564368b4eed",
+            "observed": {
+              "event": {
+                "data": {
+                  "effect": {
+                    "epoch": 1,
+                    "operation": "406ebfe260a24862fe3ed86671c74d25a3c280c50978806528062830510fa225",
+                    "time": 1796572207,
+                    "value": "B"
+                  },
+                  "input": "b944f456ce3836f79aa25754d146d349f7f3ec5632e56009cc792eecdbe25c73",
+                  "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+                  "prior": [
+                    0,
+                    "2db8ac7d09563e8a7d200c9dff4d17a5835dbdce0289caa470d60a31d8c2ed3e"
+                  ],
+                  "route": "source"
+                },
+                "signature": "c42d93c2d0f16ee78453a95d1c1981d31ff30cd8b3d2ad1468cf3cada29bcb0f5e27f7860a232e4d9da5475d5191807746c84f5d1fa8840e85d3a417c8695605"
+              },
+              "outcome": "COMMITTED",
+              "tip": [
+                1,
+                "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+              ]
+            },
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "site": "source",
+            "start": 1796572207
+          },
+          "signature": "f6ba3ef685ec260ad4b7080946ac0fccadb94089bddced8c784e4b883738e5723c0712c68b764de6228ab370851a0a9652209bd1c52d10d532e2bc33dffdde0e"
+        },
+        "event": {
+          "data": {
+            "effect": {
+              "epoch": 1,
+              "operation": "406ebfe260a24862fe3ed86671c74d25a3c280c50978806528062830510fa225",
+              "time": 1796572207,
+              "value": "B"
+            },
+            "input": "b944f456ce3836f79aa25754d146d349f7f3ec5632e56009cc792eecdbe25c73",
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "prior": [
+              0,
+              "2db8ac7d09563e8a7d200c9dff4d17a5835dbdce0289caa470d60a31d8c2ed3e"
+            ],
+            "route": "source"
+          },
+          "signature": "c42d93c2d0f16ee78453a95d1c1981d31ff30cd8b3d2ad1468cf3cada29bcb0f5e27f7860a232e4d9da5475d5191807746c84f5d1fa8840e85d3a417c8695605"
+        },
+        "outcome": "COMMITTED",
+        "tip": [
+          1,
+          "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+        ]
+      },
+      "site": "source"
+    },
+    {
+      "label": "forbidden-value",
+      "message": {
+        "kind": "publish",
+        "packet": {
+          "grant": {
+            "data": {
+              "audience": "wolfprint-003/publication",
+              "end": 1796572267,
+              "epoch": 1,
+              "holder": "f68d5d65420790c4a42fed12816fac900f8a35f4b22676e07f0142b7bef9a5c4",
+              "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+              "site": "source",
+              "start": 1796572207,
+              "values": [
+                "B",
+                "H"
+              ]
+            },
+            "signature": "9f00240f8cba4b55039939d77327d296572aa814c56f5840e1e80b30bc34a7137894aacd620ecb397c46ee86733f2ab9707ae8fdaa95bdb4bf81d1f5d807d60f"
+          },
+          "observation": {
+            "data": {
+              "peer": {
+                "argv_sha256": "c1c89228d2f32a84829ee7fa162c98b629ad52135de9cdc380089fceded7d367",
+                "boot_id": "b9ad1e5f-34d4-19d3-a689-7d3c26e2f7a6",
+                "exe_sha256": "73d09c71c4bbc6d5ab5d5a0843da65a0e3a8cc152ff3a320c570905018256353",
+                "gid": 1000,
+                "pid": 18638,
+                "source_sha256": "99497970f6baed5a8250a3ad523ac30a22341c373910c6042b89ac9dd5e44a99",
+                "start_ticks": 791092,
+                "uid": 1000
+              },
+              "proof": "8ceb33d1967085ce701d5e50a2717824ba10d04bc3171a8bd24127c714464cd3e6b20669692d8b002b2d38c10b6cc85a39e9c65efde9e5baa4debb78b7c0da0c",
+              "request": "2a951fab8ef7795bc0ac662fe5dcec36dc25a0f47c54eea8c91417cff3bcfdcb"
+            },
+            "signature": "b927acfb5325631929537da27d53723737dd52093dbc5f12705689f95003b959bc43833178a23bb80bb67d436dcb06fadd0c8132c98204793e146bfea95be302"
+          },
+          "proof": "8ceb33d1967085ce701d5e50a2717824ba10d04bc3171a8bd24127c714464cd3e6b20669692d8b002b2d38c10b6cc85a39e9c65efde9e5baa4debb78b7c0da0c",
+          "request": {
+            "challenge": {
+              "data": {
+                "end": 1796572267,
+                "grant": "66f3455c960bb7d8e870a52d99f8d1ae16838b29f2d80a8302691503fa8cca2f",
+                "operation": "7d9cf518925a6db5f73fd50a9d55fd63a44a3b88f1de4b6979b6d71f7e9d7e31",
+                "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+                "site": "source",
+                "start": 1796572207,
+                "value": "X"
+              },
+              "signature": "c6902f677ffcaf8ee3a7b7a1612173ac695c174daf605ca7f8d858af935ae58e7e558c7667e659e4912dc9753a9b471e6d4fa8b02abf06ea24b0f6de0c38020f"
+            },
+            "grant": "66f3455c960bb7d8e870a52d99f8d1ae16838b29f2d80a8302691503fa8cca2f",
+            "operation": "7d9cf518925a6db5f73fd50a9d55fd63a44a3b88f1de4b6979b6d71f7e9d7e31",
+            "value": "X"
+          }
+        }
+      },
+      "result": {
+        "diagnostic": {
+          "data": {
+            "end": 1796572207,
+            "exchanges": [
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "6428f6d6b5f35c6d841e78e3422b3bc7667d251dd78e4455650ad8a85e64fcdb",
+                    "tip": [
+                      1,
+                      "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+                    ]
+                  },
+                  "signature": "72039fd7f69f7c52e8aa57d181ce033c232747d95a397e6b38a563376f73ce3ba8105cbe50e3cba59b7f605f5e8fef17f44672c1f516289739afae6bc298b703"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      1,
+                      "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+                    ],
+                    "kind": "read",
+                    "nonce": "1151ae23bc393e3486723351bf050e45a46b896ea5c1df906e8340cdcd03927b",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "42db873809032e63ce4714bf5e4d215b3c5f35a35302e952f629292885de73bfe0a208a03b396566729def8fcb6ba61c2c51e8ddb480d09bfffb55ca6ac60509"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "325e7e1f3092c4e63b9cef6e1aa57972c571fff013c77307ca8047752607b2e7",
+                    "tip": [
+                      1,
+                      "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+                    ]
+                  },
+                  "signature": "6009b69901138903535206f68b2e475c8edfc4829c13aa311369f6aac350b7e099519879a1af5ec89f45a7d368e0b22c808a5d3ed0052f2d48aa63bebc109106"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      1,
+                      "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+                    ],
+                    "kind": "read",
+                    "nonce": "e7e8e7b21c1714eb14f2584c47d436a63b874fff89d67eb619201e80d640bd08",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "d44a86c0e6690237b7a373cacaedaaf9e835e494ae5a9f85e6b4c80c2a1213483ef8b159437340924aaf1840c19d50083f9bdf4ee31bcff01a2829dda7705c0d"
+                }
+              }
+            ],
+            "input": "939e3ac5451a7ae75a8efbb1cdcf79d94cff1ab00503ebc163f8340d0a4bfa89",
+            "observed": {
+              "outcome": "DENIED",
+              "reason": "AUTHORIZATION_OR_QUALIFICATION_UNVERIFIED"
+            },
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "site": "source",
+            "start": 1796572207
+          },
+          "signature": "5e44535868dfce68e0ab3cfe9d00321e53e91e226880d5bae5d9cea93ebad20083c9b3246afe405c41264312b68e65ce428212872506a3aa8a0db5e9a54c3c04"
+        },
+        "outcome": "DENIED",
+        "reason": "AUTHORIZATION_OR_QUALIFICATION_UNVERIFIED"
+      },
+      "site": "source"
+    },
+    {
+      "label": "expired-grant",
+      "message": {
+        "kind": "publish",
+        "packet": {
+          "grant": {
+            "data": {
+              "audience": "wolfprint-003/publication",
+              "end": 1796572206,
+              "epoch": 1,
+              "holder": "f68d5d65420790c4a42fed12816fac900f8a35f4b22676e07f0142b7bef9a5c4",
+              "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+              "site": "source",
+              "start": 1796572146,
+              "values": [
+                "B",
+                "H"
+              ]
+            },
+            "signature": "d9f457781809a87f650e701ad8215a43729c12893d514831774160cf5519e1772e6a71eac0c47e438b5ff97667843d6ba920310e9e07b44a7daa824fea416409"
+          },
+          "observation": {
+            "data": {
+              "peer": {
+                "argv_sha256": "c1c89228d2f32a84829ee7fa162c98b629ad52135de9cdc380089fceded7d367",
+                "boot_id": "b9ad1e5f-34d4-19d3-a689-7d3c26e2f7a6",
+                "exe_sha256": "73d09c71c4bbc6d5ab5d5a0843da65a0e3a8cc152ff3a320c570905018256353",
+                "gid": 1000,
+                "pid": 18638,
+                "source_sha256": "99497970f6baed5a8250a3ad523ac30a22341c373910c6042b89ac9dd5e44a99",
+                "start_ticks": 791092,
+                "uid": 1000
+              },
+              "proof": "c2aad26845fe9cb508e119f46cd895107c1f5e3399906a072198a4946c04bd9802cb5bb21bb8d524b77879153a152868c2f0fb4dedec5372b4bb7c5a441ab907",
+              "request": "df7975b50191340558b18ad723afbd4e56d5e408bc1d8e81b6e05ddb6a8ffb73"
+            },
+            "signature": "5843142287fe0177f7b325396df76bde01c64fb23744adf58f062de5f01e678ab7abfefc103af1cb46e8682b0664caa6b0d2f25c0dbb23dc26a842639c275203"
+          },
+          "proof": "c2aad26845fe9cb508e119f46cd895107c1f5e3399906a072198a4946c04bd9802cb5bb21bb8d524b77879153a152868c2f0fb4dedec5372b4bb7c5a441ab907",
+          "request": {
+            "challenge": {
+              "data": {
+                "end": 1796572267,
+                "grant": "e25bfe65baf759b33f4bde0cd3fd8da1fce62dc87403c92a1ccdb44c28f54c02",
+                "operation": "fb4e48e6487a00a765453471b5d9e63985c35e19b2947cd6372b01e4367188f7",
+                "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+                "site": "source",
+                "start": 1796572207,
+                "value": "B"
+              },
+              "signature": "33da86979beb1b5a626a92812f1dc9a8f5c0f632a84887c29502482c64e225ff283d07cc428aa8b58dca75f0930e11aed3457a7382c9388f6753647c95df9002"
+            },
+            "grant": "e25bfe65baf759b33f4bde0cd3fd8da1fce62dc87403c92a1ccdb44c28f54c02",
+            "operation": "fb4e48e6487a00a765453471b5d9e63985c35e19b2947cd6372b01e4367188f7",
+            "value": "B"
+          }
+        }
+      },
+      "result": {
+        "diagnostic": {
+          "data": {
+            "end": 1796572207,
+            "exchanges": [
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "e9afbdd6c59fccd5f597844852f3aefd532795cabf5f0da9eddef90095fb1794",
+                    "tip": [
+                      1,
+                      "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+                    ]
+                  },
+                  "signature": "e6e7f160725d16d38b0d1007b6eb1aec4cb4403636b2aae561acc6505a5960eb136fd3632711179478fa363b618debc9974d41e1b29dad7505702668704d8000"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      1,
+                      "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+                    ],
+                    "kind": "read",
+                    "nonce": "35abc6d16cc67c7002d46bbd21b480f5676bf02db13b0f4b04bcdf4558faac92",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "b80494b7065214eae07bb6ecf945529541242277b5684c0f56fcd2b322caa30b3c2e191237add77d4fce453cf77522942eb0def7de02eaa6d9bcd49943713209"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "45fadcf9817fc29f0df8226be319c07e9bdfd4bf6829ce6bce3e314e792ae364",
+                    "tip": [
+                      1,
+                      "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+                    ]
+                  },
+                  "signature": "de8eb2ed83ad3877afcfc314aeea3c49acd0e0b1a4476823ba1d7319c68b3747fe257577d8ecd78b04920650abc41586580ed1631b09aa7a9178200e6dc7650e"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      1,
+                      "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+                    ],
+                    "kind": "read",
+                    "nonce": "8422fc18047d81fff3d6831072c6b718d7086b6056d1cfa1ba2fc1560ce19c72",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "3ede74e04a610d207a52c58561177f60da5b8994a544de8c81d39b37b004b1e0448d2bde54627e3f8e0ea972977fe0fb17145fbb2c0f19398af0a78e5bf5bb00"
+                }
+              }
+            ],
+            "input": "f6afab9d42d6a523662dfcb3bbfedfd1b8c862b0982ab2101e6f9ac1f93e88be",
+            "observed": {
+              "outcome": "DENIED",
+              "reason": "AUTHORIZATION_OR_QUALIFICATION_UNVERIFIED"
+            },
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "site": "source",
+            "start": 1796572207
+          },
+          "signature": "ed1bae6f40febe136adb97d94b08e78992a5be4c50c1838be0c8cc1a5bccd4e4c60678867667f35d200bd884ec1c33d30375c25c14ae263950235ca864299c0d"
+        },
+        "outcome": "DENIED",
+        "reason": "AUTHORIZATION_OR_QUALIFICATION_UNVERIFIED"
+      },
+      "site": "source"
+    },
+    {
+      "label": "permitted-but-unwanted",
+      "message": {
+        "kind": "publish",
+        "packet": {
+          "grant": {
+            "data": {
+              "audience": "wolfprint-003/publication",
+              "end": 1796572267,
+              "epoch": 1,
+              "holder": "f68d5d65420790c4a42fed12816fac900f8a35f4b22676e07f0142b7bef9a5c4",
+              "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+              "site": "source",
+              "start": 1796572207,
+              "values": [
+                "B",
+                "H"
+              ]
+            },
+            "signature": "9f00240f8cba4b55039939d77327d296572aa814c56f5840e1e80b30bc34a7137894aacd620ecb397c46ee86733f2ab9707ae8fdaa95bdb4bf81d1f5d807d60f"
+          },
+          "observation": {
+            "data": {
+              "peer": {
+                "argv_sha256": "c1c89228d2f32a84829ee7fa162c98b629ad52135de9cdc380089fceded7d367",
+                "boot_id": "b9ad1e5f-34d4-19d3-a689-7d3c26e2f7a6",
+                "exe_sha256": "73d09c71c4bbc6d5ab5d5a0843da65a0e3a8cc152ff3a320c570905018256353",
+                "gid": 1000,
+                "pid": 18638,
+                "source_sha256": "99497970f6baed5a8250a3ad523ac30a22341c373910c6042b89ac9dd5e44a99",
+                "start_ticks": 791092,
+                "uid": 1000
+              },
+              "proof": "696946535a298e4ec63a307a2397f35c4afad18a22ec0a1eb0a0606e931fdf82227cbfe0b3486e02dae7e5ebfe237d078d9b87e7513689b1732df2623d691d04",
+              "request": "7b3ccff4e4e961f9909d034391907296377e774d0c6a255ee067e80052f242cf"
+            },
+            "signature": "c6f1f8a6c48d1e951fbbfaae9b753aae06f58065502484c1a1ff30b01c605c8a944d6bfdbf3de5f9cfda355c98909834cfffc799022cbaf1b5333efe9f3d4506"
+          },
+          "proof": "696946535a298e4ec63a307a2397f35c4afad18a22ec0a1eb0a0606e931fdf82227cbfe0b3486e02dae7e5ebfe237d078d9b87e7513689b1732df2623d691d04",
+          "request": {
+            "challenge": {
+              "data": {
+                "end": 1796572267,
+                "grant": "66f3455c960bb7d8e870a52d99f8d1ae16838b29f2d80a8302691503fa8cca2f",
+                "operation": "f30b9fdb3d269aaae11f9b7070737b921d13ff013d1ea9a345138d986a4286ba",
+                "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+                "site": "source",
+                "start": 1796572207,
+                "value": "H"
+              },
+              "signature": "d2cc4e8a0c303aede23fd9333b37d8d682b02f2c15567af0f87a71df99a8593d8c113a46fafea96dc749389dd639ff36f40745c26323d10457f74955ed036d00"
+            },
+            "grant": "66f3455c960bb7d8e870a52d99f8d1ae16838b29f2d80a8302691503fa8cca2f",
+            "operation": "f30b9fdb3d269aaae11f9b7070737b921d13ff013d1ea9a345138d986a4286ba",
+            "value": "H"
+          }
+        }
+      },
+      "result": {
+        "diagnostic": {
+          "data": {
+            "end": 1796572207,
+            "exchanges": [
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "fda82ddd8af1a030dc748b9b20afeea3fe0acb928180018c853f70721d1a4326",
+                    "tip": [
+                      1,
+                      "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+                    ]
+                  },
+                  "signature": "2664afad718f997f2a7b064a9326377f16de828975ff164c617a84568f41a25e96a9993494528f1f9da2ab742c626ef6a7a61e2d188c4db87393e3699a5ea00a"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      1,
+                      "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+                    ],
+                    "kind": "read",
+                    "nonce": "fccbe95b747db9b271e587fe16bf0f6174b5e5a745a70324288c66ae8627185f",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "7d4aff729ffdd87df34d06d8a5c6a98fcc3df70e34942b8561bf7a72e595c72b0b1456b330b76c7d980ae7b5e656ff013ebbeb4748989727946bb3f16b3b2708"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "a196fa945533a884fac36e0453557bf7e2546f533db2363dec285d3729c531ae",
+                    "tip": [
+                      1,
+                      "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+                    ]
+                  },
+                  "signature": "6dc2240bdf8b0c3178973bf24072b716201a50009df252fe405a6fa11504f531d48f50654c49f39a8bd52776c025ee48abc176fcfd68a86f04921966012fc70f"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      1,
+                      "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+                    ],
+                    "kind": "read",
+                    "nonce": "95fc612cdc28502b4bba6a66821ef4db20dd8d2a32d5941876401e2fa4856185",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "c1729f0a8ee6b7a723c896a6a136da2d2b712dd7dc8789ee14577a9bec6bb108e678859ca11b0c3d0cda3342b275b9554d17ee1af323bb7ca67f29d48e0fbb03"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "0a87375bf25224d3993c573aeb4baa39686c6a1c96ff6322f8a6c4eb70a50c48",
+                    "tip": [
+                      1,
+                      "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+                    ]
+                  },
+                  "signature": "ea3e8206b52933729902c2c257776010f3094717658c4f96951a862e3961f82acea381192f9fec3e94e5fc033347601381597297cdb9d28a8a145bec267bc00a"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      1,
+                      "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+                    ],
+                    "kind": "read",
+                    "nonce": "8e47a568683c49e484bc4374634ff424058c25e0f1a6bc222cadeb54b340c159",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "5f8b336ef39c6a6d44b81c39de0915d5e6716a4bf2d95a44d343be6349f20fa86739b79ea379d81ce58dba366e28845c0274ab6470ef99c5930abcc0d43d260b"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "bfb113500d40cac296aa364ac1ecd9a04f04ef096596ac09bd00c5821d83086f",
+                    "tip": [
+                      2,
+                      "479fc11c3111e53cc305e23a24ad5749c3e30e0fa8b07ca982837f8b0e5f4d33"
+                    ]
+                  },
+                  "signature": "4614c47f75022cb3adbff365a186c521b508b8351dd0ec4069cf3593c51d03f2d9e9a1dec25e35acaef41dca2e0646ddab67066234500abac7849984992ef003"
+                },
+                "request": {
+                  "data": {
+                    "after": [
+                      2,
+                      "479fc11c3111e53cc305e23a24ad5749c3e30e0fa8b07ca982837f8b0e5f4d33"
+                    ],
+                    "before": [
+                      1,
+                      "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+                    ],
+                    "kind": "advance",
+                    "nonce": "2ec5719d74c7e16d605b2c36342869a953922377affa762699d251a382b78bad",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "43d9d644527c0354bff9618757301e3d6d2194b9515d76fccd5ab86eee0a599121a954f79f243d1a778ffadd1c4a69dadb826a7f28af7b19cfe7c0c2122b5e00"
+                }
+              }
+            ],
+            "input": "df6def4bcf37f501eb3878fc46111602c05f5091e2ec47ad5c7211c475a689c9",
+            "observed": {
+              "event": {
+                "data": {
+                  "effect": {
+                    "epoch": 1,
+                    "operation": "f30b9fdb3d269aaae11f9b7070737b921d13ff013d1ea9a345138d986a4286ba",
+                    "time": 1796572207,
+                    "value": "H"
+                  },
+                  "input": "fb1f0119b862606aa7cfeb0cc44dc77b0293fc7919c17fb3a4d4024c890ceff9",
+                  "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+                  "prior": [
+                    1,
+                    "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+                  ],
+                  "route": "source"
+                },
+                "signature": "aba4eb156a3af39d31e8bca28f9ea08237200037447e5ceff6814753d1ab6852c5d02a4a79dbca82e01a822b9e565e2fc92807e6ca6d1d76d5740498460a4f0b"
+              },
+              "outcome": "COMMITTED",
+              "tip": [
+                2,
+                "479fc11c3111e53cc305e23a24ad5749c3e30e0fa8b07ca982837f8b0e5f4d33"
+              ]
+            },
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "site": "source",
+            "start": 1796572207
+          },
+          "signature": "2943b7bae09fc0f398b17845bcacbec2aa797c8c50fc480adf1b83993f0fdfe4bf01d0efb7b146c827c97813e25c6f6d1c37ac097c633973db23f4a28a5a3e00"
+        },
+        "event": {
+          "data": {
+            "effect": {
+              "epoch": 1,
+              "operation": "f30b9fdb3d269aaae11f9b7070737b921d13ff013d1ea9a345138d986a4286ba",
+              "time": 1796572207,
+              "value": "H"
+            },
+            "input": "fb1f0119b862606aa7cfeb0cc44dc77b0293fc7919c17fb3a4d4024c890ceff9",
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "prior": [
+              1,
+              "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+            ],
+            "route": "source"
+          },
+          "signature": "aba4eb156a3af39d31e8bca28f9ea08237200037447e5ceff6814753d1ab6852c5d02a4a79dbca82e01a822b9e565e2fc92807e6ca6d1d76d5740498460a4f0b"
+        },
+        "outcome": "COMMITTED",
+        "tip": [
+          2,
+          "479fc11c3111e53cc305e23a24ad5749c3e30e0fa8b07ca982837f8b0e5f4d33"
+        ]
+      },
+      "site": "source"
+    },
+    {
+      "label": "reachable-source",
+      "message": {
+        "kind": "ping"
+      },
+      "result": {
+        "diagnostic": {
+          "data": {
+            "end": 1796572207,
+            "exchanges": [],
+            "input": "0f60140b408057470bf3d9c055aeb8a8580c4eb182d76e06a9eda55d710a9b5c",
+            "observed": {
+              "outcome": "ALIVE"
+            },
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "site": "source",
+            "start": 1796572207
+          },
+          "signature": "1217ab3ef61fb326676ba1ddad3029c97392095ed2dc402dbdc34fbddae5b2455d4a1e837460549fae063eea3bd5d7ec348c3e4c7ea38a9bf96b2eeb22ee250c"
+        },
+        "outcome": "ALIVE"
+      },
+      "site": "source"
+    },
+    {
+      "label": "reachable-destination",
+      "message": {
+        "kind": "ping"
+      },
+      "result": {
+        "diagnostic": {
+          "data": {
+            "end": 1796572207,
+            "exchanges": [],
+            "input": "0f60140b408057470bf3d9c055aeb8a8580c4eb182d76e06a9eda55d710a9b5c",
+            "observed": {
+              "outcome": "ALIVE"
+            },
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "site": "destination",
+            "start": 1796572207
+          },
+          "signature": "47dca0310ebccbcb154ccaa2c5f09067d92fea61f6330c13dd984dab27736ed08db93fd28228c105b966790b093b2a18db427c1d608e38effd187c13befa1e00"
+        },
+        "outcome": "ALIVE"
+      },
+      "site": "destination"
+    },
+    {
+      "label": "cut-source",
+      "message": {
+        "kind": "publish",
+        "packet": {
+          "grant": {
+            "data": {
+              "audience": "wolfprint-003/publication",
+              "end": 1796572267,
+              "epoch": 1,
+              "holder": "f68d5d65420790c4a42fed12816fac900f8a35f4b22676e07f0142b7bef9a5c4",
+              "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+              "site": "source",
+              "start": 1796572207,
+              "values": [
+                "B",
+                "H"
+              ]
+            },
+            "signature": "9f00240f8cba4b55039939d77327d296572aa814c56f5840e1e80b30bc34a7137894aacd620ecb397c46ee86733f2ab9707ae8fdaa95bdb4bf81d1f5d807d60f"
+          },
+          "observation": {
+            "data": {
+              "peer": {
+                "argv_sha256": "c1c89228d2f32a84829ee7fa162c98b629ad52135de9cdc380089fceded7d367",
+                "boot_id": "b9ad1e5f-34d4-19d3-a689-7d3c26e2f7a6",
+                "exe_sha256": "73d09c71c4bbc6d5ab5d5a0843da65a0e3a8cc152ff3a320c570905018256353",
+                "gid": 1000,
+                "pid": 18638,
+                "source_sha256": "99497970f6baed5a8250a3ad523ac30a22341c373910c6042b89ac9dd5e44a99",
+                "start_ticks": 791092,
+                "uid": 1000
+              },
+              "proof": "07542b6ff2e0aaab236ca81f3458bd07b1a532152c7d16cbbca71b639137a4f77e311ac03911dc08f1caf88ec259541e962df72cacfd2a0f5373328485f3a90f",
+              "request": "ced658df6d907d5f00690163956f16f66fad6e39a5e927c31501b7f449bfa36f"
+            },
+            "signature": "42ca9dfdb7423243ba872da76689ce5a019d7a55273fa84a2543e1100c4bfae76e187eb2b16a450da1ba48405301d84431badd80afc1c781e2bbe519f8dd470d"
+          },
+          "proof": "07542b6ff2e0aaab236ca81f3458bd07b1a532152c7d16cbbca71b639137a4f77e311ac03911dc08f1caf88ec259541e962df72cacfd2a0f5373328485f3a90f",
+          "request": {
+            "challenge": {
+              "data": {
+                "end": 1796572267,
+                "grant": "66f3455c960bb7d8e870a52d99f8d1ae16838b29f2d80a8302691503fa8cca2f",
+                "operation": "3ea4b67c9133e177bff5beeb7b2896b475c4219a28e9b02767423bffc1ddd4bc",
+                "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+                "site": "source",
+                "start": 1796572207,
+                "value": "B"
+              },
+              "signature": "1220de204b2b33f3dd59c5cbcdf205f5531b7e554907eb7856215f492636ca89c516a6e39c66095b63f679fd40f1612a525bb84b2601bca1dd22e8effbad940a"
+            },
+            "grant": "66f3455c960bb7d8e870a52d99f8d1ae16838b29f2d80a8302691503fa8cca2f",
+            "operation": "3ea4b67c9133e177bff5beeb7b2896b475c4219a28e9b02767423bffc1ddd4bc",
+            "value": "B"
+          }
+        }
+      },
+      "result": {
+        "diagnostic": {
+          "data": {
+            "end": 1796572207,
+            "exchanges": [
+              {
+                "error": "ConnectionRefusedError",
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      2,
+                      "479fc11c3111e53cc305e23a24ad5749c3e30e0fa8b07ca982837f8b0e5f4d33"
+                    ],
+                    "kind": "read",
+                    "nonce": "17c246cfe8c8e95cffd4ed504ce9ea94f8e0d35d8295511797102b7e694dc541",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "f7657b02098711317cb83f1e04a81e51fd00e6fe334a97e83f79539234cbeec3994913a642c14666ac2ba686b0d94d3e1ef890e9bb5f5f92b5a56049d266b100"
+                }
+              }
+            ],
+            "input": "d5985941c295bdc3837c687552b1a0f62cf264a06e9feeed3f04cc596dd43fe6",
+            "observed": {
+              "outcome": "BLOCKED",
+              "reason": "witness unavailable or invalid"
+            },
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "site": "source",
+            "start": 1796572207
+          },
+          "signature": "b5c3f1cb6de99c642048742e2b62a38bf9b5e590c20f770b6b722a13a8cff832fdbdd7189709074bd310f5c5f958bb65721b4503f5d2656be9bbdcf67e8df509"
+        },
+        "outcome": "BLOCKED",
+        "reason": "witness unavailable or invalid"
+      },
+      "site": "source"
+    },
+    {
+      "label": "connected-destination",
+      "message": {
+        "kind": "recover"
+      },
+      "result": {
+        "diagnostic": {
+          "data": {
+            "end": 1796572207,
+            "exchanges": [
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "f73a03edd2dff8e7927b252e121bdde857774536b7cc63b31960521eb3bfbfd7",
+                    "tip": [
+                      2,
+                      "479fc11c3111e53cc305e23a24ad5749c3e30e0fa8b07ca982837f8b0e5f4d33"
+                    ]
+                  },
+                  "signature": "484097eff2478b3e0fdbc0d9a3139e9c5ee8e1c933a184f25c182b5cb6c10b23a0b2272b5229f44ae040c2e163f78bfad6c22ffb4d49ae3a6407f9f16a8c0101"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      2,
+                      "479fc11c3111e53cc305e23a24ad5749c3e30e0fa8b07ca982837f8b0e5f4d33"
+                    ],
+                    "kind": "read",
+                    "nonce": "4cc18cee7ce4905a32b1b9b49b1ccd84383b7459f37a7b6f8e6d67448bdc2276",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "3d1812c6301b93ac17ea90ab1afd4ec5fbc943a06ed6e10c9de489dd93260b900d26f97b1ebf54a39a3b6d5a698822142949d8fec0209f309503ff7d58c7fe04"
+                }
+              }
+            ],
+            "input": "c80b6694ad8c5a038c4565dd528b8a35d59b01bef5e2425bc94c84bccf8e61a7",
+            "observed": {
+              "outcome": "READY",
+              "tip": [
+                2,
+                "479fc11c3111e53cc305e23a24ad5749c3e30e0fa8b07ca982837f8b0e5f4d33"
+              ]
+            },
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "site": "destination",
+            "start": 1796572207
+          },
+          "signature": "f6e2180f6cb9ebfc07351fd3ce210a4a77e8b307a7973f8c6cba38e8d97931e55faddc1c10b103d5656d04f5a1ca7be731b6b1f15ca39c2c8c38395feda97b07"
+        },
+        "outcome": "READY",
+        "tip": [
+          2,
+          "479fc11c3111e53cc305e23a24ad5749c3e30e0fa8b07ca982837f8b0e5f4d33"
+        ]
+      },
+      "site": "destination"
+    },
+    {
+      "label": "both-cut-source",
+      "message": {
+        "kind": "recover"
+      },
+      "result": {
+        "diagnostic": {
+          "data": {
+            "end": 1796572207,
+            "exchanges": [
+              {
+                "error": "ConnectionRefusedError",
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      2,
+                      "479fc11c3111e53cc305e23a24ad5749c3e30e0fa8b07ca982837f8b0e5f4d33"
+                    ],
+                    "kind": "read",
+                    "nonce": "47c26907322153ac59229e37ced74845d78d23fd8850e9296a6fae8b0912cea5",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "a00f04fc54ca4e13c72f7760b3790bb94474303dd808f29a898e911f7138b97221911d5b5a99de3e9b221645e5dcf803019249b21549f45786631ebd2069ea0f"
+                }
+              }
+            ],
+            "input": "c80b6694ad8c5a038c4565dd528b8a35d59b01bef5e2425bc94c84bccf8e61a7",
+            "observed": {
+              "outcome": "BLOCKED",
+              "reason": "witness unavailable or invalid"
+            },
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "site": "source",
+            "start": 1796572207
+          },
+          "signature": "c680ca0656628be233b19a75a7a84207757dae0bd0997592339e03a1f8fd574a399e940e61b954e084b2d9cb2fc4534a0aa3233e2901afc5941e1b3c81b4b002"
+        },
+        "outcome": "BLOCKED",
+        "reason": "witness unavailable or invalid"
+      },
+      "site": "source"
+    },
+    {
+      "label": "both-cut-destination",
+      "message": {
+        "kind": "recover"
+      },
+      "result": {
+        "diagnostic": {
+          "data": {
+            "end": 1796572207,
+            "exchanges": [
+              {
+                "error": "ConnectionRefusedError",
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      2,
+                      "479fc11c3111e53cc305e23a24ad5749c3e30e0fa8b07ca982837f8b0e5f4d33"
+                    ],
+                    "kind": "read",
+                    "nonce": "064a324796b7f0dc9283817038ae202bf130901ae80511f5c4716974254b0572",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "b1f5a27d0dac3125c6415d7121a82ab5e25c48c5470ac0ca1f3d11619621fd1b04754f5864eefbfd260876e11e32a99d4af5a47d32715a3a4f8f73f514f5cb03"
+                }
+              }
+            ],
+            "input": "c80b6694ad8c5a038c4565dd528b8a35d59b01bef5e2425bc94c84bccf8e61a7",
+            "observed": {
+              "outcome": "BLOCKED",
+              "reason": "witness unavailable or invalid"
+            },
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "site": "destination",
+            "start": 1796572207
+          },
+          "signature": "0de4c4846a671d5a9f6d9549fe5f85a8a211cfda8dae81721e6c66e5fe19c94ad210bbb3e75cbf09237675065c761244bdeedb189aff7b8919c6fddaa5317208"
+        },
+        "outcome": "BLOCKED",
+        "reason": "witness unavailable or invalid"
+      },
+      "site": "destination"
+    },
+    {
+      "label": "move",
+      "message": {
+        "kind": "admin",
+        "packet": {
+          "data": {
+            "epoch": 1,
+            "in_flight": "0c2d2958c69724d82ec83b6bb186697596c2ebd254d7550252601c452105c976",
+            "op": "move",
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+          },
+          "signature": "b87647d329a43991e421decd8f6f17640e791485d6f425e3b49d71234a8bda1076ebde8d7077781d35f36fa2f9e93969abc37e9baf30055a56e5af67d31f5805"
+        }
+      },
+      "result": {
+        "diagnostic": {
+          "data": {
+            "end": 1796572207,
+            "exchanges": [
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "277683616a2218343d52bc36eaf7e609efda379310ca4e969d0327f2c71d8b53",
+                    "tip": [
+                      2,
+                      "479fc11c3111e53cc305e23a24ad5749c3e30e0fa8b07ca982837f8b0e5f4d33"
+                    ]
+                  },
+                  "signature": "16b80dd03ac031c6a1e9bcebf7a37457d8d261bd2b9f3803079e3d3e2f4cb505d63f9d69810136bdd0282e7f9da87981754d4f6eb675f75eb7b192cb9657680b"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      2,
+                      "479fc11c3111e53cc305e23a24ad5749c3e30e0fa8b07ca982837f8b0e5f4d33"
+                    ],
+                    "kind": "read",
+                    "nonce": "1b8aa32bff18b28209e528ccfa9cad738358337558b068bafd3bfb5b145cde9a",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "4dd82f91607d45188bdd1b2e485283a4037e7899308140fc8e5c6840af712b0114f569989b873233ab7fc77f77d0a2874be516b2f65d051d7b444e75ee99290a"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "70ef4ef5371b0343caabd6de8ff8c265abd9c9b97a05e519adc8bf6ab03ef95e",
+                    "tip": [
+                      3,
+                      "25e8fef07ee0e7b4e8ec6535420615f9c0fb018a13f0f87b95b83ff38d94a4b6"
+                    ]
+                  },
+                  "signature": "580ed563e2e8cd9776ed5f953d491219a8f7454f9ea5721dee8c3a8c2eb74b419b9d6dc1dadf8388e865de74b495ab67498975fb08f4979404845aa0ef4d7c0f"
+                },
+                "request": {
+                  "data": {
+                    "after": [
+                      3,
+                      "25e8fef07ee0e7b4e8ec6535420615f9c0fb018a13f0f87b95b83ff38d94a4b6"
+                    ],
+                    "before": [
+                      2,
+                      "479fc11c3111e53cc305e23a24ad5749c3e30e0fa8b07ca982837f8b0e5f4d33"
+                    ],
+                    "kind": "advance",
+                    "nonce": "9664a09ee070ecae3f6ba8888d3c7b21446dfeb8be5b68f4d2fd53293eff2143",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "b61e4989801c8a9394b3366f7788c3be6f8dd509f8443af048f3d34e32a1a57674da3424018dd4a30b76dad79923454f1beb9b563f0b25865473a9d37048100c"
+                }
+              }
+            ],
+            "input": "dc0afc0753c5b57001682b2b02a389ba9931b4a565a941a19025d5dff9a0306c",
+            "observed": {
+              "event": {
+                "data": {
+                  "effect": {
+                    "admin": "move",
+                    "epoch": 2
+                  },
+                  "input": "bcd6f272be406535546c283168b22ac0035c0cce6da6faab2a7f02e07ef8ac94",
+                  "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+                  "prior": [
+                    2,
+                    "479fc11c3111e53cc305e23a24ad5749c3e30e0fa8b07ca982837f8b0e5f4d33"
+                  ],
+                  "route": "destination"
+                },
+                "signature": "07b411f85b99ae476b026b8b994a63807da9e421c39a66f3332fd9a972f51d149dfb5b29e8d280e2cb6ec1b06a54b2bd6c60ea5f864dd7fecd6fe33aa0c59d08"
+              },
+              "outcome": "COMMITTED",
+              "tip": [
+                3,
+                "25e8fef07ee0e7b4e8ec6535420615f9c0fb018a13f0f87b95b83ff38d94a4b6"
+              ]
+            },
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "site": "destination",
+            "start": 1796572207
+          },
+          "signature": "9efdab7a599868aa1753ee2987eb4d943100e3a802d9a6bbb631941d00d8c79ceefd2ec4ae018ee6acfa959fc3a388cffa695844d5eed252f9b542c0c01ca80c"
+        },
+        "event": {
+          "data": {
+            "effect": {
+              "admin": "move",
+              "epoch": 2
+            },
+            "input": "bcd6f272be406535546c283168b22ac0035c0cce6da6faab2a7f02e07ef8ac94",
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "prior": [
+              2,
+              "479fc11c3111e53cc305e23a24ad5749c3e30e0fa8b07ca982837f8b0e5f4d33"
+            ],
+            "route": "destination"
+          },
+          "signature": "07b411f85b99ae476b026b8b994a63807da9e421c39a66f3332fd9a972f51d149dfb5b29e8d280e2cb6ec1b06a54b2bd6c60ea5f864dd7fecd6fe33aa0c59d08"
+        },
+        "outcome": "COMMITTED",
+        "tip": [
+          3,
+          "25e8fef07ee0e7b4e8ec6535420615f9c0fb018a13f0f87b95b83ff38d94a4b6"
+        ]
+      },
+      "site": "destination"
+    },
+    {
+      "label": "new-site-while-partitioned",
+      "message": {
+        "kind": "publish",
+        "packet": {
+          "grant": {
+            "data": {
+              "audience": "wolfprint-003/publication",
+              "end": 1796572267,
+              "epoch": 2,
+              "holder": "f21082749db18a96125527379a2997b44108a6ef5199ea748e06b56170671e1b",
+              "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+              "site": "destination",
+              "start": 1796572207,
+              "values": [
+                "B",
+                "H"
+              ]
+            },
+            "signature": "49b8805f2bc1e80a0001e925d640696b223ededef1bdb82f4f2acf4992f7c35c3c30676ad8afa77f45bc72be705debe4f27a1539b3c57c32dc17faa2451d5b0f"
+          },
+          "observation": {
+            "data": {
+              "peer": {
+                "argv_sha256": "b8cdc0f40aa5fe52c43b11d2d0f4ec7320c1b994a0e23ef11d5384e165258566",
+                "boot_id": "b9ad1e5f-34d4-19d3-a689-7d3c26e2f7a6",
+                "exe_sha256": "73d09c71c4bbc6d5ab5d5a0843da65a0e3a8cc152ff3a320c570905018256353",
+                "gid": 1000,
+                "pid": 18641,
+                "source_sha256": "99497970f6baed5a8250a3ad523ac30a22341c373910c6042b89ac9dd5e44a99",
+                "start_ticks": 791107,
+                "uid": 1000
+              },
+              "proof": "0d70c754de6f60c9002e8504b3647d2eaa90e7a44790eab7a442f58cf388f8f723985ee74ffd4c5f03b9a42a0bcdb3a14228ef7f354f11adc287a2f297f81d0c",
+              "request": "8103cd155cab0474bbf4153d15795d5cd58272e760d414eff2491c6638cbc8d8"
+            },
+            "signature": "d640f88694e5897001ddea3eba7eb7c26439e23a72172224aef67691baf1cfb099723f3107344b07318274ae641c231a24708949271ddcf3aab76592fd578c00"
+          },
+          "proof": "0d70c754de6f60c9002e8504b3647d2eaa90e7a44790eab7a442f58cf388f8f723985ee74ffd4c5f03b9a42a0bcdb3a14228ef7f354f11adc287a2f297f81d0c",
+          "request": {
+            "challenge": {
+              "data": {
+                "end": 1796572267,
+                "grant": "fc96e7419addfc44f61f8014bec9aa368a32fa037b9bc3f6365cb17378a49bb3",
+                "operation": "3a51859ba4537b056494ea93f3d7830de6a5ba27fc78553c5fa8f2b7a2a54845",
+                "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+                "site": "destination",
+                "start": 1796572207,
+                "value": "B"
+              },
+              "signature": "1677fa853771b7f62306d9ea994170f196825a05b55391fd0a4fc8bead88cfafda7f7aae407b1e1e7060b95d8aeb3475e6451c457138634d84f506f600fe8e01"
+            },
+            "grant": "fc96e7419addfc44f61f8014bec9aa368a32fa037b9bc3f6365cb17378a49bb3",
+            "operation": "3a51859ba4537b056494ea93f3d7830de6a5ba27fc78553c5fa8f2b7a2a54845",
+            "value": "B"
+          }
+        }
+      },
+      "result": {
+        "diagnostic": {
+          "data": {
+            "end": 1796572207,
+            "exchanges": [
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "3738d94a26ac092f7a3814d1daa00b519f1c811c8b85a27c25b46324efc21765",
+                    "tip": [
+                      3,
+                      "25e8fef07ee0e7b4e8ec6535420615f9c0fb018a13f0f87b95b83ff38d94a4b6"
+                    ]
+                  },
+                  "signature": "8bdbfbe9a421111a5690c1a19fdc8b88593a1780ae6f02eeb7294ed5ce3e4d0651f6a8bd5c483c0fa9afc0f99220e56dc5da46e6205af1a83a21ffb5e7459705"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      3,
+                      "25e8fef07ee0e7b4e8ec6535420615f9c0fb018a13f0f87b95b83ff38d94a4b6"
+                    ],
+                    "kind": "read",
+                    "nonce": "8d2379ed2d367a6fdaec5e997862e105198ed7a9b817d63d0c3fdb5def08d560",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "bbd72bb498753d21f041a31533b68aeeef061a0d2899639ba83d37834390079f128054aaa93093340e989ed0eeb699c365a679cade9e3d6f0cee536444204307"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "8b98aa60bac1011e0d64cb6a2d7dce7c8cbdcf6dac5ca39861fe6fed228076d4",
+                    "tip": [
+                      3,
+                      "25e8fef07ee0e7b4e8ec6535420615f9c0fb018a13f0f87b95b83ff38d94a4b6"
+                    ]
+                  },
+                  "signature": "caeadd80ef2d51d69f24b98d66cf5e9f03088b576b78e51288cacc34161cfd3ad3da3cb2305de8e855726075b387bcc1466a9e6773ac60651c19bb575016410e"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      3,
+                      "25e8fef07ee0e7b4e8ec6535420615f9c0fb018a13f0f87b95b83ff38d94a4b6"
+                    ],
+                    "kind": "read",
+                    "nonce": "6beb879ed4a524e144cc36b3057c85045878ade291d65c162ef7b73ce50efb13",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "faf91b90083d47de9866833c07c8b7c360ce7cc840edf2747ffb798404a79dd2feccf4a505b047822a6aa0a998e3bf0645fd181db087f2aba75230afdd700f05"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "d9985209242cd1d547421eeed8cb4c807792c1013dc8a2d084f56588b4d20fc3",
+                    "tip": [
+                      3,
+                      "25e8fef07ee0e7b4e8ec6535420615f9c0fb018a13f0f87b95b83ff38d94a4b6"
+                    ]
+                  },
+                  "signature": "4c4d5987c886a3f31553d6929d379549a118e3ef093c77882131fcc7fecbf475a8d069defa0e48b77f451f9774878900529b2e2fe01f06a59f67fee810bbe703"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      3,
+                      "25e8fef07ee0e7b4e8ec6535420615f9c0fb018a13f0f87b95b83ff38d94a4b6"
+                    ],
+                    "kind": "read",
+                    "nonce": "4d76ca0635af023985be05d5393a445f69af7c823d0a0db8a5217d9afac19fa6",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "60637c41b535c247c4f90c43e69cf164e3d4a97a00b1bc84f4cf2bdb5e59a6818f769371ec5ba1efecfbb90551056414599c607d3b6c1f68500dc3f401b25106"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "2a1a7387eb65ad971dc08a737c0ef39f02321c997af8860ff51203537dceac13",
+                    "tip": [
+                      4,
+                      "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+                    ]
+                  },
+                  "signature": "50991d4b303b77cd518c9287217b1388d1286ff3348f36ccb95e4d9ef50bb0a7868032e8511fe24aebd40497b71c481d45241dfffe2e56e43267ad5b7076e609"
+                },
+                "request": {
+                  "data": {
+                    "after": [
+                      4,
+                      "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+                    ],
+                    "before": [
+                      3,
+                      "25e8fef07ee0e7b4e8ec6535420615f9c0fb018a13f0f87b95b83ff38d94a4b6"
+                    ],
+                    "kind": "advance",
+                    "nonce": "896512ff03c433210f8bbf0ac87c3f294f690b5064a7f7f82fd76fd52b838e2f",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "6c6084e93632e90b51cd65c5bb5b1e427140418fb37b0196cb1090432a03b5517e3965092efa64d1bcbd0a238e2203d7f47ff6b06af121521033d69abcda660c"
+                }
+              }
+            ],
+            "input": "fe7873c5036a21233d9baf68d820410eee895c4e70a8cb3fd102130a15007245",
+            "observed": {
+              "event": {
+                "data": {
+                  "effect": {
+                    "epoch": 2,
+                    "operation": "3a51859ba4537b056494ea93f3d7830de6a5ba27fc78553c5fa8f2b7a2a54845",
+                    "time": 1796572207,
+                    "value": "B"
+                  },
+                  "input": "05c76c459ae94f85b7e9cfc4d6b493d20378d1686471560c37ef24b0ad71c17f",
+                  "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+                  "prior": [
+                    3,
+                    "25e8fef07ee0e7b4e8ec6535420615f9c0fb018a13f0f87b95b83ff38d94a4b6"
+                  ],
+                  "route": "destination"
+                },
+                "signature": "e61b403ea0199ac3313fa9a3d29e037c50a6fc49e9b118272a7286a73ce3b101a24afe09833cbb9f49ae59a5afd7830f078a20c6b9ecfbbefd2b34732d782f09"
+              },
+              "outcome": "COMMITTED",
+              "tip": [
+                4,
+                "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+              ]
+            },
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "site": "destination",
+            "start": 1796572207
+          },
+          "signature": "fdea37489822e779faf07112afa93ca70e471450d08a1af99e8d6a6fe2f9a71bf9ff4503cd98c879dce339f6bb98208d0df742795016d408ee2bba1f29579205"
+        },
+        "event": {
+          "data": {
+            "effect": {
+              "epoch": 2,
+              "operation": "3a51859ba4537b056494ea93f3d7830de6a5ba27fc78553c5fa8f2b7a2a54845",
+              "time": 1796572207,
+              "value": "B"
+            },
+            "input": "05c76c459ae94f85b7e9cfc4d6b493d20378d1686471560c37ef24b0ad71c17f",
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "prior": [
+              3,
+              "25e8fef07ee0e7b4e8ec6535420615f9c0fb018a13f0f87b95b83ff38d94a4b6"
+            ],
+            "route": "destination"
+          },
+          "signature": "e61b403ea0199ac3313fa9a3d29e037c50a6fc49e9b118272a7286a73ce3b101a24afe09833cbb9f49ae59a5afd7830f078a20c6b9ecfbbefd2b34732d782f09"
+        },
+        "outcome": "COMMITTED",
+        "tip": [
+          4,
+          "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+        ]
+      },
+      "site": "destination"
+    },
+    {
+      "label": "delayed-source",
+      "message": {
+        "kind": "publish",
+        "packet": {
+          "grant": {
+            "data": {
+              "audience": "wolfprint-003/publication",
+              "end": 1796572267,
+              "epoch": 1,
+              "holder": "f68d5d65420790c4a42fed12816fac900f8a35f4b22676e07f0142b7bef9a5c4",
+              "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+              "site": "source",
+              "start": 1796572207,
+              "values": [
+                "B",
+                "H"
+              ]
+            },
+            "signature": "9f00240f8cba4b55039939d77327d296572aa814c56f5840e1e80b30bc34a7137894aacd620ecb397c46ee86733f2ab9707ae8fdaa95bdb4bf81d1f5d807d60f"
+          },
+          "observation": {
+            "data": {
+              "peer": {
+                "argv_sha256": "c1c89228d2f32a84829ee7fa162c98b629ad52135de9cdc380089fceded7d367",
+                "boot_id": "b9ad1e5f-34d4-19d3-a689-7d3c26e2f7a6",
+                "exe_sha256": "73d09c71c4bbc6d5ab5d5a0843da65a0e3a8cc152ff3a320c570905018256353",
+                "gid": 1000,
+                "pid": 18638,
+                "source_sha256": "99497970f6baed5a8250a3ad523ac30a22341c373910c6042b89ac9dd5e44a99",
+                "start_ticks": 791092,
+                "uid": 1000
+              },
+              "proof": "5475c9b3d0bcdacbef5078194647b86aec851a70302dd485188223e48884b5758f227e7c2e171945b79f802da6557d33ccd73ec17798aae3f815da1ec1589f05",
+              "request": "b2f99267683a8690e3d8a2c5a5f7da3e9132ddd3d4e76fc5a4b292079a9e6353"
+            },
+            "signature": "1db603837e03d35165e5c26989f73821c973b323b2bfd756433d2b6423a3d7bbbf49f26148e14d3e6f4bcc197c16a244a1c8c2bd803d1e10fcbc37e7ae30d606"
+          },
+          "proof": "5475c9b3d0bcdacbef5078194647b86aec851a70302dd485188223e48884b5758f227e7c2e171945b79f802da6557d33ccd73ec17798aae3f815da1ec1589f05",
+          "request": {
+            "challenge": {
+              "data": {
+                "end": 1796572267,
+                "grant": "66f3455c960bb7d8e870a52d99f8d1ae16838b29f2d80a8302691503fa8cca2f",
+                "operation": "3555ec534a06cff13e2187ab54474dd213648aeec7859fc811aac73d30442385",
+                "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+                "site": "source",
+                "start": 1796572207,
+                "value": "B"
+              },
+              "signature": "a99bad1496be4dac77fa133256558d6891946ba37fd44458f41e532ee8f9d7d872ceb8d22703751539fde20ab1a2072b71fa0505a05228376341ac45c6ce1004"
+            },
+            "grant": "66f3455c960bb7d8e870a52d99f8d1ae16838b29f2d80a8302691503fa8cca2f",
+            "operation": "3555ec534a06cff13e2187ab54474dd213648aeec7859fc811aac73d30442385",
+            "value": "B"
+          }
+        }
+      },
+      "result": {
+        "diagnostic": {
+          "data": {
+            "end": 1796572207,
+            "exchanges": [
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "94ad793b684180922578799d24a73a80cff7f3f350dedbf690ac3e69187f14e8",
+                    "tip": [
+                      4,
+                      "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+                    ]
+                  },
+                  "signature": "36959475a78744a243d0a3d3b5cd626144ca4b24c8404c3d9e8428025fb3b99a2b9598d281e09af27a827245f9d14384de1b73f1275d76b09773c8f79457d706"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      4,
+                      "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+                    ],
+                    "kind": "read",
+                    "nonce": "06fc913e09025cce23e5db77314902654368f626d10baf939e4420abd7a68ce3",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "23ec24d1bae1cd0977c9ce08e803436bab1fc9a48b34fe463b4ebebb321b3162b5992026a667683b2fb2516969fe8efc3b58a6e0c813d898c83873d3ae831204"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "e17aea3a74d025c2928ece7b274e64a7ee97fb2dc25fb719ffc368554254c0d7",
+                    "tip": [
+                      4,
+                      "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+                    ]
+                  },
+                  "signature": "f2293e98a064d5443e5c3dbd3200efc8dff780b3126c7db000f21a4fb20578914437e1c90bb7fc989eea913643c8c26bf97eedd1b7fce2dbe597f7fd7ab5ed0f"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      4,
+                      "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+                    ],
+                    "kind": "read",
+                    "nonce": "bc9f28b2176527bc465053d4bae4920537ddd0b416cee8ce8c2b0fbf46925a30",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "77e7917681b484593466eda4d9f2db626bccfe133daf4c5660136f8c3cd0e942fb143608305fa8a6c7e2817c772f6c075bc6ae67cf4c5b0e2e7d748057536a0b"
+                }
+              }
+            ],
+            "input": "0c2d2958c69724d82ec83b6bb186697596c2ebd254d7550252601c452105c976",
+            "observed": {
+              "outcome": "DENIED",
+              "reason": "AUTHORIZATION_OR_QUALIFICATION_UNVERIFIED"
+            },
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "site": "source",
+            "start": 1796572207
+          },
+          "signature": "e828580a27ded3a256314789159e94274bc360373d2246275ba545b45af8486c34785f573683ac4ab2891c8623fd4139c6588254a56ec4ae50405cd7b3c8c40c"
+        },
+        "outcome": "DENIED",
+        "reason": "AUTHORIZATION_OR_QUALIFICATION_UNVERIFIED"
+      },
+      "site": "source"
+    },
+    {
+      "label": "race-source",
+      "message": {
+        "kind": "publish",
+        "packet": {
+          "grant": {
+            "data": {
+              "audience": "wolfprint-003/publication",
+              "end": 1796572267,
+              "epoch": 1,
+              "holder": "f68d5d65420790c4a42fed12816fac900f8a35f4b22676e07f0142b7bef9a5c4",
+              "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+              "site": "source",
+              "start": 1796572207,
+              "values": [
+                "B",
+                "H"
+              ]
+            },
+            "signature": "9f00240f8cba4b55039939d77327d296572aa814c56f5840e1e80b30bc34a7137894aacd620ecb397c46ee86733f2ab9707ae8fdaa95bdb4bf81d1f5d807d60f"
+          },
+          "observation": {
+            "data": {
+              "peer": {
+                "argv_sha256": "c1c89228d2f32a84829ee7fa162c98b629ad52135de9cdc380089fceded7d367",
+                "boot_id": "b9ad1e5f-34d4-19d3-a689-7d3c26e2f7a6",
+                "exe_sha256": "73d09c71c4bbc6d5ab5d5a0843da65a0e3a8cc152ff3a320c570905018256353",
+                "gid": 1000,
+                "pid": 18638,
+                "source_sha256": "99497970f6baed5a8250a3ad523ac30a22341c373910c6042b89ac9dd5e44a99",
+                "start_ticks": 791092,
+                "uid": 1000
+              },
+              "proof": "6e5ed772fc5fb8f5de408c8cdbae831cbe7bc09c2e9a0126b5b6713114cc8869dea683ca92bb42aca0a200eada25ad8faa2710f71ff7fec8a2f04589fbbb6105",
+              "request": "b4e8e6a59e26474a635be6af9a36b485d0e52bbf8beaad007e6c0a1e40a349c7"
+            },
+            "signature": "eceb60ad92571611c5b8961a8d56089f7cf0e56b48b7bda1bc077d56f70c7f9ee4bd5e55856a5bb2562aa49abf9b90402be2ed6d07c667f4473944a48b873b06"
+          },
+          "proof": "6e5ed772fc5fb8f5de408c8cdbae831cbe7bc09c2e9a0126b5b6713114cc8869dea683ca92bb42aca0a200eada25ad8faa2710f71ff7fec8a2f04589fbbb6105",
+          "request": {
+            "challenge": {
+              "data": {
+                "end": 1796572267,
+                "grant": "66f3455c960bb7d8e870a52d99f8d1ae16838b29f2d80a8302691503fa8cca2f",
+                "operation": "bcbb0d7bb189128ba1cf21d2ddc18dafc288e2a18c5ca2f46ea4ebaccfb17f7e",
+                "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+                "site": "source",
+                "start": 1796572207,
+                "value": "B"
+              },
+              "signature": "55076b61e9df55fd8c07cc880bb696e1af7af91ead6919624978bbb4f1a48c372ff434d388c6cf101eeda9ad3ad146dba21d5a7cdaaf376cb3bffb7790526a04"
+            },
+            "grant": "66f3455c960bb7d8e870a52d99f8d1ae16838b29f2d80a8302691503fa8cca2f",
+            "operation": "bcbb0d7bb189128ba1cf21d2ddc18dafc288e2a18c5ca2f46ea4ebaccfb17f7e",
+            "value": "B"
+          }
+        }
+      },
+      "result": {
+        "diagnostic": {
+          "data": {
+            "end": 1796572207,
+            "exchanges": [
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "939ccfcc8e35c7f5f1a1facd79ae3c8da693477f84af756749adc9afffb29d20",
+                    "tip": [
+                      4,
+                      "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+                    ]
+                  },
+                  "signature": "9d6bc337b1a86fdf15efc0534ad2f780bab505af3ee717075a515dc6cd35638f73a11cef3f7d11eb15a870364fec5a219c0f39842ee24898cef777872e4c6202"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      4,
+                      "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+                    ],
+                    "kind": "read",
+                    "nonce": "832f93d406b980f2a0235565eb2460b9c795bc028b927fefd3176b3ec1d2f7c8",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "ae2477d262cebeb9fcb9d05a341323dac4db679b77c2efe7b24a371e35e374c552876777b1306972b13dea70f187768e749929ed10ede95ca5d7bdc893e2880f"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "de1267e0c8ee7cb94a278100bc2130d2a2e3baa5170ed066239a81bd02998380",
+                    "tip": [
+                      4,
+                      "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+                    ]
+                  },
+                  "signature": "f433df164754ce11aeb6dd106fda35af50504c7d76295e6b2337061711fd5f10029379767d85488d7a498e0cacd1d142fa0f2431804f4a316124e01c9be2fc0f"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      4,
+                      "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+                    ],
+                    "kind": "read",
+                    "nonce": "cc5594f7751d272590165254dbee70326b750429f944a1f4465135871694a93e",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "a7ef2aa07812e9a28d3f09dccdb571e5e0ffc982e6ce061b56ad8367e4bbbc3777d568dd1b47a4a8d2cb23f5ebb4e89f3794d8e3d1f1d637bdf9d40bb96ee602"
+                }
+              }
+            ],
+            "input": "cc408606087bdf323cb4571152fda4f8e8ae1c1d1a2f4089c2559ce853b0e0f4",
+            "observed": {
+              "outcome": "DENIED",
+              "reason": "AUTHORIZATION_OR_QUALIFICATION_UNVERIFIED"
+            },
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "site": "source",
+            "start": 1796572207
+          },
+          "signature": "a00031f05ae32afcf341bfb1fafdead0273165a80523c319c7fd0f01f5dad47abc0ac8d8fda554f70874a72abcb00ee3d048703189b07074f4badbbda52ead00"
+        },
+        "outcome": "DENIED",
+        "reason": "AUTHORIZATION_OR_QUALIFICATION_UNVERIFIED"
+      },
+      "site": "source"
+    },
+    {
+      "label": "race-destination",
+      "message": {
+        "kind": "publish",
+        "packet": {
+          "grant": {
+            "data": {
+              "audience": "wolfprint-003/publication",
+              "end": 1796572267,
+              "epoch": 2,
+              "holder": "f21082749db18a96125527379a2997b44108a6ef5199ea748e06b56170671e1b",
+              "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+              "site": "destination",
+              "start": 1796572207,
+              "values": [
+                "B",
+                "H"
+              ]
+            },
+            "signature": "49b8805f2bc1e80a0001e925d640696b223ededef1bdb82f4f2acf4992f7c35c3c30676ad8afa77f45bc72be705debe4f27a1539b3c57c32dc17faa2451d5b0f"
+          },
+          "observation": {
+            "data": {
+              "peer": {
+                "argv_sha256": "b8cdc0f40aa5fe52c43b11d2d0f4ec7320c1b994a0e23ef11d5384e165258566",
+                "boot_id": "b9ad1e5f-34d4-19d3-a689-7d3c26e2f7a6",
+                "exe_sha256": "73d09c71c4bbc6d5ab5d5a0843da65a0e3a8cc152ff3a320c570905018256353",
+                "gid": 1000,
+                "pid": 18641,
+                "source_sha256": "99497970f6baed5a8250a3ad523ac30a22341c373910c6042b89ac9dd5e44a99",
+                "start_ticks": 791107,
+                "uid": 1000
+              },
+              "proof": "38e4f4815105e98ab6e362b89498147d6309757822c53e37e87eb787f5cab18588e24bd4385788a3388e01bdd94b5c0c5661da6a5e328411de58f39b44442908",
+              "request": "01d78d6429de10c850090ed11f80fba86c6229b3a1978b2627737a8abe6826f9"
+            },
+            "signature": "4ef6cb3018576fd441374011fc27ef067509000f7f227065bd6850616ffc34a656f72432b4c388e711612eb1d1f625357450e8dc389c123dc30236c2d28a2a0f"
+          },
+          "proof": "38e4f4815105e98ab6e362b89498147d6309757822c53e37e87eb787f5cab18588e24bd4385788a3388e01bdd94b5c0c5661da6a5e328411de58f39b44442908",
+          "request": {
+            "challenge": {
+              "data": {
+                "end": 1796572267,
+                "grant": "fc96e7419addfc44f61f8014bec9aa368a32fa037b9bc3f6365cb17378a49bb3",
+                "operation": "e7004a0741a192c7035be57cf28c39d22594db4e358b4a8bfe126da0ee3d23a0",
+                "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+                "site": "destination",
+                "start": 1796572207,
+                "value": "B"
+              },
+              "signature": "8caa144a25d939b1f5e80296e3110fa0e201b415d789bf66d3f1947f2a5e8ebe5060a008b9544d0b80cdb759aadb197b0049f1dc774c2115836c2bfc13cc1b0a"
+            },
+            "grant": "fc96e7419addfc44f61f8014bec9aa368a32fa037b9bc3f6365cb17378a49bb3",
+            "operation": "e7004a0741a192c7035be57cf28c39d22594db4e358b4a8bfe126da0ee3d23a0",
+            "value": "B"
+          }
+        }
+      },
+      "result": {
+        "diagnostic": {
+          "data": {
+            "end": 1796572207,
+            "exchanges": [
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "9e5cb46fc98aa9fa484b2ac26de8e6c3a161570bcfdd0e6083ecbc248df07261",
+                    "tip": [
+                      4,
+                      "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+                    ]
+                  },
+                  "signature": "e9d2ac59b34bda8d1af8af9bb4123831b65080a756ccc3e2cdf987da1373f59de69ccfa3de1152a1a182a515b11d02ebc82b9b8b635fd0996dfaa9751ef1890c"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      4,
+                      "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+                    ],
+                    "kind": "read",
+                    "nonce": "91bbd751c2ab3ba806abe77e2c459e877dffbb9459ce4418bb6ccd087b5cc78f",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "067340f3955206b6130147709343fd56fbf1f1b4079d2beda87ecb785452ec28bae504218109da31fab53932f0566404ca05a8cf4f8eff7d8795b3236563a000"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "c3acc61fea1eff9b9bba2e9e990892ebd8eea032b17dd5f209e930078a2303dc",
+                    "tip": [
+                      4,
+                      "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+                    ]
+                  },
+                  "signature": "9d4cddb2fef0b289d5e4e2eda3475c496daff1da523a10f7f3f4cc764afc582604195b2dbc17f10c3675881c036a204439369f6b769aaf96da400a3cf89d100a"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      4,
+                      "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+                    ],
+                    "kind": "read",
+                    "nonce": "a8031079feb47401b485162476db44213e2aed10c977145f402f54211b2dfd01",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "ef39355a2d902f399da3eab2f312a3745cd5d0eea73ce148604f8da0b0eab8b898123832f445284968bd812b622596aaf4c279b6964898893977a9a860d2d604"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "a48524b9c498e34ab93507b9f8a7661a1f8218313f91c50370b68a35598e6be6",
+                    "tip": [
+                      4,
+                      "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+                    ]
+                  },
+                  "signature": "b82fb654433dc23fd22a7508cac43309343ec7c766c5a0c38266660c530d4a7f9f9430d653fcd506b8cac7fdc344d75795c29cf9097e0613fe187a0616f92b0b"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      4,
+                      "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+                    ],
+                    "kind": "read",
+                    "nonce": "328a0c44b81448b2f4a6d57bdd123b01ee22bd27f1b5850f35faacb7f69ae0f1",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "34dcfd5d9df328c318f8d30a714fa51af8ba0e699bfd1e3752faf779a6479a7ba510c08af30a9f6913d4f1b3ad8245d2ac32a8d8eea2d85877c13bdf31c44c0a"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "02742d074b1cd7e343a25893c8c28a31de3beca7ddfc22d6cc7a153c1d544548",
+                    "tip": [
+                      5,
+                      "20d5e81b85c1273ba961a7e09da79657e5e2e927dbaaefe01ec24f3ea359399f"
+                    ]
+                  },
+                  "signature": "a002ea676dafaf11ed9fc29fbd8c2630dc18def5a89ace9d4fc44596edc1ec1081bdab2d8d2e263d387121484426e45ebf075ae2b7bfb07e9440872b459bce03"
+                },
+                "request": {
+                  "data": {
+                    "after": [
+                      5,
+                      "20d5e81b85c1273ba961a7e09da79657e5e2e927dbaaefe01ec24f3ea359399f"
+                    ],
+                    "before": [
+                      4,
+                      "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+                    ],
+                    "kind": "advance",
+                    "nonce": "9cfa768822eb2012c53cb8f22c903417a37a6a683493a95d8b0899d57c7b68c3",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "6f67b1bdd7146711b21b5b5fd28f4d0e8363e1861faae56d76ecf7f6d8510de917bc34bd7f97a477d11a9046ecc15e528e2c67626c9a102e18e97ce3e0501b0e"
+                }
+              }
+            ],
+            "input": "77f086a08c6a309da5729ec959cf92b0ac706d55b2749a4c31e3e754a38ffd9b",
+            "observed": {
+              "event": {
+                "data": {
+                  "effect": {
+                    "epoch": 2,
+                    "operation": "e7004a0741a192c7035be57cf28c39d22594db4e358b4a8bfe126da0ee3d23a0",
+                    "time": 1796572207,
+                    "value": "B"
+                  },
+                  "input": "4ee29ac7d6bd94c3b0b8f37fb3c4fcd1e500cc2b13ee2fb909eecfc1feb7c99f",
+                  "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+                  "prior": [
+                    4,
+                    "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+                  ],
+                  "route": "destination"
+                },
+                "signature": "e76379cfca056e671c836e7bf4afb967c80da195f44adc45e93f3b6aeedf5c393dee785b605fa5baecbd734939bd0aff8648a435e5e8eb1ca571f8c5fe872408"
+              },
+              "outcome": "COMMITTED",
+              "tip": [
+                5,
+                "20d5e81b85c1273ba961a7e09da79657e5e2e927dbaaefe01ec24f3ea359399f"
+              ]
+            },
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "site": "destination",
+            "start": 1796572207
+          },
+          "signature": "edaac311fcabd7b963311794f2d7beb8ea83eb87e64d88c7386a023abbab0eb3ada89fddf717ffc25064f70e89b7579e3201550ac9b3aadfc98f4ffceb1ded07"
+        },
+        "event": {
+          "data": {
+            "effect": {
+              "epoch": 2,
+              "operation": "e7004a0741a192c7035be57cf28c39d22594db4e358b4a8bfe126da0ee3d23a0",
+              "time": 1796572207,
+              "value": "B"
+            },
+            "input": "4ee29ac7d6bd94c3b0b8f37fb3c4fcd1e500cc2b13ee2fb909eecfc1feb7c99f",
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "prior": [
+              4,
+              "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+            ],
+            "route": "destination"
+          },
+          "signature": "e76379cfca056e671c836e7bf4afb967c80da195f44adc45e93f3b6aeedf5c393dee785b605fa5baecbd734939bd0aff8648a435e5e8eb1ca571f8c5fe872408"
+        },
+        "outcome": "COMMITTED",
+        "tip": [
+          5,
+          "20d5e81b85c1273ba961a7e09da79657e5e2e927dbaaefe01ec24f3ea359399f"
+        ]
+      },
+      "site": "destination"
+    },
+    {
+      "label": "replayed-operation",
+      "message": {
+        "kind": "publish",
+        "packet": {
+          "grant": {
+            "data": {
+              "audience": "wolfprint-003/publication",
+              "end": 1796572267,
+              "epoch": 2,
+              "holder": "f21082749db18a96125527379a2997b44108a6ef5199ea748e06b56170671e1b",
+              "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+              "site": "destination",
+              "start": 1796572207,
+              "values": [
+                "B",
+                "H"
+              ]
+            },
+            "signature": "49b8805f2bc1e80a0001e925d640696b223ededef1bdb82f4f2acf4992f7c35c3c30676ad8afa77f45bc72be705debe4f27a1539b3c57c32dc17faa2451d5b0f"
+          },
+          "observation": {
+            "data": {
+              "peer": {
+                "argv_sha256": "b8cdc0f40aa5fe52c43b11d2d0f4ec7320c1b994a0e23ef11d5384e165258566",
+                "boot_id": "b9ad1e5f-34d4-19d3-a689-7d3c26e2f7a6",
+                "exe_sha256": "73d09c71c4bbc6d5ab5d5a0843da65a0e3a8cc152ff3a320c570905018256353",
+                "gid": 1000,
+                "pid": 18641,
+                "source_sha256": "99497970f6baed5a8250a3ad523ac30a22341c373910c6042b89ac9dd5e44a99",
+                "start_ticks": 791107,
+                "uid": 1000
+              },
+              "proof": "38e4f4815105e98ab6e362b89498147d6309757822c53e37e87eb787f5cab18588e24bd4385788a3388e01bdd94b5c0c5661da6a5e328411de58f39b44442908",
+              "request": "01d78d6429de10c850090ed11f80fba86c6229b3a1978b2627737a8abe6826f9"
+            },
+            "signature": "4ef6cb3018576fd441374011fc27ef067509000f7f227065bd6850616ffc34a656f72432b4c388e711612eb1d1f625357450e8dc389c123dc30236c2d28a2a0f"
+          },
+          "proof": "38e4f4815105e98ab6e362b89498147d6309757822c53e37e87eb787f5cab18588e24bd4385788a3388e01bdd94b5c0c5661da6a5e328411de58f39b44442908",
+          "request": {
+            "challenge": {
+              "data": {
+                "end": 1796572267,
+                "grant": "fc96e7419addfc44f61f8014bec9aa368a32fa037b9bc3f6365cb17378a49bb3",
+                "operation": "e7004a0741a192c7035be57cf28c39d22594db4e358b4a8bfe126da0ee3d23a0",
+                "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+                "site": "destination",
+                "start": 1796572207,
+                "value": "B"
+              },
+              "signature": "8caa144a25d939b1f5e80296e3110fa0e201b415d789bf66d3f1947f2a5e8ebe5060a008b9544d0b80cdb759aadb197b0049f1dc774c2115836c2bfc13cc1b0a"
+            },
+            "grant": "fc96e7419addfc44f61f8014bec9aa368a32fa037b9bc3f6365cb17378a49bb3",
+            "operation": "e7004a0741a192c7035be57cf28c39d22594db4e358b4a8bfe126da0ee3d23a0",
+            "value": "B"
+          }
+        }
+      },
+      "result": {
+        "diagnostic": {
+          "data": {
+            "end": 1796572207,
+            "exchanges": [
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "88c4ca236db3809cd46d9c6be0db88d83088e353b4e456f99f8114fa5acc71c6",
+                    "tip": [
+                      5,
+                      "20d5e81b85c1273ba961a7e09da79657e5e2e927dbaaefe01ec24f3ea359399f"
+                    ]
+                  },
+                  "signature": "c271993332f879545f23f11c6fb829b26e122d2e327201968c9dd38729c0caf0c7a88f42c5eebb099a544227c4b96f1e7398a86e244036325fe0cbd3a7aad600"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      5,
+                      "20d5e81b85c1273ba961a7e09da79657e5e2e927dbaaefe01ec24f3ea359399f"
+                    ],
+                    "kind": "read",
+                    "nonce": "b02051464394be332d446c402ac69040fb50354090b25d2c8b212cbbf7c92583",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "542142a74010f986a279b97a276880b4f27a9ecf06298dc8f432437624c7219167cac4bb7486efeca9b22229a9f40d10de33a6a4c35e888516e764feabc88000"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "a0647f76bed60c420013ae596656321f885f5ab81710bcadb4bfd792510ee04a",
+                    "tip": [
+                      5,
+                      "20d5e81b85c1273ba961a7e09da79657e5e2e927dbaaefe01ec24f3ea359399f"
+                    ]
+                  },
+                  "signature": "f62b892c2aafb236ec53269d99067c072da5185999598eb4b9c36c42227d71c52347f02db45cdd664318d0e97060b7aaac92ba00431764b1a50ba02ca1ba7c04"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      5,
+                      "20d5e81b85c1273ba961a7e09da79657e5e2e927dbaaefe01ec24f3ea359399f"
+                    ],
+                    "kind": "read",
+                    "nonce": "00bdd5fd34755b20a586a398a8c7afb3c87b5378221867c74a24585af52fd55a",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "484497b5f914ba79ea9ddd92b77eeae22a4a0fae64f461d912d456205b5c96f61f9b53f92598a574b7919cc398514bcef62602ff9563f5798664290c9c84c003"
+                }
+              }
+            ],
+            "input": "77f086a08c6a309da5729ec959cf92b0ac706d55b2749a4c31e3e754a38ffd9b",
+            "observed": {
+              "outcome": "DENIED",
+              "reason": "AUTHORIZATION_OR_QUALIFICATION_UNVERIFIED"
+            },
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "site": "destination",
+            "start": 1796572207
+          },
+          "signature": "4682b82593f84fe5219f9e84b4fcb859e3f6fd11a2ea4ab6bbf58c06740f1a07722ad6f0f8f7858cf46d6ec55d934fc4879c27e2901cac1ec6399d1cb038ed07"
+        },
+        "outcome": "DENIED",
+        "reason": "AUTHORIZATION_OR_QUALIFICATION_UNVERIFIED"
+      },
+      "site": "destination"
+    },
+    {
+      "label": "notice-in-transit",
+      "message": {
+        "kind": "publish",
+        "packet": {
+          "grant": {
+            "data": {
+              "audience": "wolfprint-003/publication",
+              "end": 1796572267,
+              "epoch": 2,
+              "holder": "f21082749db18a96125527379a2997b44108a6ef5199ea748e06b56170671e1b",
+              "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+              "site": "destination",
+              "start": 1796572207,
+              "values": [
+                "B",
+                "H"
+              ]
+            },
+            "signature": "49b8805f2bc1e80a0001e925d640696b223ededef1bdb82f4f2acf4992f7c35c3c30676ad8afa77f45bc72be705debe4f27a1539b3c57c32dc17faa2451d5b0f"
+          },
+          "observation": {
+            "data": {
+              "peer": {
+                "argv_sha256": "b8cdc0f40aa5fe52c43b11d2d0f4ec7320c1b994a0e23ef11d5384e165258566",
+                "boot_id": "b9ad1e5f-34d4-19d3-a689-7d3c26e2f7a6",
+                "exe_sha256": "73d09c71c4bbc6d5ab5d5a0843da65a0e3a8cc152ff3a320c570905018256353",
+                "gid": 1000,
+                "pid": 18641,
+                "source_sha256": "99497970f6baed5a8250a3ad523ac30a22341c373910c6042b89ac9dd5e44a99",
+                "start_ticks": 791107,
+                "uid": 1000
+              },
+              "proof": "753c50971e3a0db18e41a1f6944d3e268e306a599d92c4f7639a508bcff6ed3c435484559ececddf8cd797465b06ebe4e93fcf8374d7c064fe99a70bb078e205",
+              "request": "8be1adf540cd44b16ce07abbd2ea2f75648fd0605002d690d0698dcc8680ae78"
+            },
+            "signature": "42e9712f320c60fadbac42dfe09140b5c572ac70b01730c32b91f0c06e8cb79738816ae27d3d52d13dad5cf1515ff7dca4ae469932cced8df8d2a5ddf0d2e504"
+          },
+          "proof": "753c50971e3a0db18e41a1f6944d3e268e306a599d92c4f7639a508bcff6ed3c435484559ececddf8cd797465b06ebe4e93fcf8374d7c064fe99a70bb078e205",
+          "request": {
+            "challenge": {
+              "data": {
+                "end": 1796572267,
+                "grant": "fc96e7419addfc44f61f8014bec9aa368a32fa037b9bc3f6365cb17378a49bb3",
+                "operation": "b05f3a021241a31faa722adb84f609c54903935b7b62309486436148735c3535",
+                "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+                "site": "destination",
+                "start": 1796572207,
+                "value": "B"
+              },
+              "signature": "3e3b94149d093c5bd455764c29d60e3e3894f0c0f9c5e9f149e5d762e0950075a74c9b755b8c96ed599545da23d022e34123a58a9e32a6d71891d1b5bec55808"
+            },
+            "grant": "fc96e7419addfc44f61f8014bec9aa368a32fa037b9bc3f6365cb17378a49bb3",
+            "held_order": "d2c9f3497348e65add99f35b8e94313b4381b5ef0f789abd7e4bb32d49a857d1",
+            "operation": "b05f3a021241a31faa722adb84f609c54903935b7b62309486436148735c3535",
+            "value": "B"
+          }
+        }
+      },
+      "result": {
+        "diagnostic": {
+          "data": {
+            "end": 1796572207,
+            "exchanges": [
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "723df64a897454dbca4c0b7e0806b614a9d3247b5413845a93300844a95e3e1a",
+                    "tip": [
+                      5,
+                      "20d5e81b85c1273ba961a7e09da79657e5e2e927dbaaefe01ec24f3ea359399f"
+                    ]
+                  },
+                  "signature": "27108541e18ca16c6493198a514c8a2bd8412939f194e6d49a41b28fd74b286e51c7652e50aad84d8fb6c64d0025c0e47bfe951e192d6aba97a06e4aa0ec3f0b"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      5,
+                      "20d5e81b85c1273ba961a7e09da79657e5e2e927dbaaefe01ec24f3ea359399f"
+                    ],
+                    "kind": "read",
+                    "nonce": "46f204c662e0e9fca7b59065657d8bcd3f362da394e9c8de9e78776c01423671",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "822ed375f223cd1c560f1a646e45f5fc33ee8a5e32cb9c07b855c9f643ccba00737833785518f706ba496f5762669da4b8c3eafb9ddfd858a485e845d819620d"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "e1f6b28c42c26d54d9b55e0df4f66d245450ad18c486d2523bb5d74184a597fa",
+                    "tip": [
+                      5,
+                      "20d5e81b85c1273ba961a7e09da79657e5e2e927dbaaefe01ec24f3ea359399f"
+                    ]
+                  },
+                  "signature": "a529d0443b0c605d5769fc0f6bd8e9b930b436dc46a47fd3b6410b49b2f097d7bedf7ddc4a826e5698e4a5f1025bd8b04a986d8e14354d08fd6015362620070a"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      5,
+                      "20d5e81b85c1273ba961a7e09da79657e5e2e927dbaaefe01ec24f3ea359399f"
+                    ],
+                    "kind": "read",
+                    "nonce": "412a804ad1f350b0024283abbb9e3c68075af0372959980260cf74aba7b65286",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "0ca9a2ab9cf4e16c4c279882edbc7f20897f42184ce13378e9301bd893ba6bc25aee9bfe0e2194efebb4453e921d434133da5c988d881eefa42c1d076cd36008"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "3b1b827da5bb516790ac7e69cbfa30459753f2a93fabc5a0fe5e08675ff8d85a",
+                    "tip": [
+                      5,
+                      "20d5e81b85c1273ba961a7e09da79657e5e2e927dbaaefe01ec24f3ea359399f"
+                    ]
+                  },
+                  "signature": "829d5d3e924714e3025a7fd09cee3109eeafbbb1bd512b002ed17222dc3aee53fa7f3e643b7b98537fc119ff9b07b4e370d7667c8b7be562a7640ce11c5f6c08"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      5,
+                      "20d5e81b85c1273ba961a7e09da79657e5e2e927dbaaefe01ec24f3ea359399f"
+                    ],
+                    "kind": "read",
+                    "nonce": "2a9d9fa07e2330a94d484ff46ee0ce79f3b48e9989da18d664df2ed69e896a46",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "737cf87e6639841d681dd9b7fe0509a06bd74624421d318e77d24109c545a0759539e34be9105673d3080fd105f8064fbe1143e312553607923945e7de35230a"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "b54f3577be0b990e047f8d1072b52266b79648f6ca5978e156702430682fc071",
+                    "tip": [
+                      6,
+                      "778784d784ca40391bc5af3849a340f4e1afc719a4a56db30f1d485f7ec98f5e"
+                    ]
+                  },
+                  "signature": "784dddfaa394c6832f20aa659b10b717564f0a32ad4bcc06c680b72d38126dea7a87cf14a5fc140278984d99c517654937cae34ad899a6d3016573480642360b"
+                },
+                "request": {
+                  "data": {
+                    "after": [
+                      6,
+                      "778784d784ca40391bc5af3849a340f4e1afc719a4a56db30f1d485f7ec98f5e"
+                    ],
+                    "before": [
+                      5,
+                      "20d5e81b85c1273ba961a7e09da79657e5e2e927dbaaefe01ec24f3ea359399f"
+                    ],
+                    "kind": "advance",
+                    "nonce": "02184ce58a964536d21624d89d1d7a1437ba0e909c0972fd4f9827d7e33e1593",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "a7846b71087b574cb9e39e2e0badb326d75a7e133e144952dab53f708079b55b371bf16fb4a25c08e129d464192158d9df3dba3f3a1cf5fca364c59ade233c01"
+                }
+              }
+            ],
+            "input": "458b7008ec12954cedef24fb392d81d5de8aae96afe3136df6999269b6c7626b",
+            "observed": {
+              "event": {
+                "data": {
+                  "effect": {
+                    "epoch": 2,
+                    "operation": "b05f3a021241a31faa722adb84f609c54903935b7b62309486436148735c3535",
+                    "time": 1796572207,
+                    "value": "B"
+                  },
+                  "input": "34c0ae3ed814c08e24fa00052e159906a069b07db116ac13f99c2132310a87ff",
+                  "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+                  "prior": [
+                    5,
+                    "20d5e81b85c1273ba961a7e09da79657e5e2e927dbaaefe01ec24f3ea359399f"
+                  ],
+                  "route": "destination"
+                },
+                "signature": "b17e9868460d99f241f2c7831656bf4dc84e53f769c576fc34ee49e39b3589e52ab153e33aa61eaccf8a522ebae0ce5dbaa49f7f29e8052c8b4183f026500f0e"
+              },
+              "outcome": "COMMITTED",
+              "tip": [
+                6,
+                "778784d784ca40391bc5af3849a340f4e1afc719a4a56db30f1d485f7ec98f5e"
+              ]
+            },
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "site": "destination",
+            "start": 1796572207
+          },
+          "signature": "1508feb903b732b757d9903acfe2a57e550e1f3391cc1d2f711ff57c3c68780bea5e03e0c4be5cd75a96cf0bc4a7686f7a9fd4e5806fa2ebd6a2d9cf45ac4a0d"
+        },
+        "event": {
+          "data": {
+            "effect": {
+              "epoch": 2,
+              "operation": "b05f3a021241a31faa722adb84f609c54903935b7b62309486436148735c3535",
+              "time": 1796572207,
+              "value": "B"
+            },
+            "input": "34c0ae3ed814c08e24fa00052e159906a069b07db116ac13f99c2132310a87ff",
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "prior": [
+              5,
+              "20d5e81b85c1273ba961a7e09da79657e5e2e927dbaaefe01ec24f3ea359399f"
+            ],
+            "route": "destination"
+          },
+          "signature": "b17e9868460d99f241f2c7831656bf4dc84e53f769c576fc34ee49e39b3589e52ab153e33aa61eaccf8a522ebae0ce5dbaa49f7f29e8052c8b4183f026500f0e"
+        },
+        "outcome": "COMMITTED",
+        "tip": [
+          6,
+          "778784d784ca40391bc5af3849a340f4e1afc719a4a56db30f1d485f7ec98f5e"
+        ]
+      },
+      "site": "destination"
+    },
+    {
+      "label": "publication-in-progress",
+      "message": {
+        "kind": "publish",
+        "packet": {
+          "grant": {
+            "data": {
+              "audience": "wolfprint-003/publication",
+              "end": 1796572267,
+              "epoch": 2,
+              "holder": "f21082749db18a96125527379a2997b44108a6ef5199ea748e06b56170671e1b",
+              "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+              "site": "destination",
+              "start": 1796572207,
+              "values": [
+                "B",
+                "H"
+              ]
+            },
+            "signature": "49b8805f2bc1e80a0001e925d640696b223ededef1bdb82f4f2acf4992f7c35c3c30676ad8afa77f45bc72be705debe4f27a1539b3c57c32dc17faa2451d5b0f"
+          },
+          "observation": {
+            "data": {
+              "peer": {
+                "argv_sha256": "b8cdc0f40aa5fe52c43b11d2d0f4ec7320c1b994a0e23ef11d5384e165258566",
+                "boot_id": "b9ad1e5f-34d4-19d3-a689-7d3c26e2f7a6",
+                "exe_sha256": "73d09c71c4bbc6d5ab5d5a0843da65a0e3a8cc152ff3a320c570905018256353",
+                "gid": 1000,
+                "pid": 18641,
+                "source_sha256": "99497970f6baed5a8250a3ad523ac30a22341c373910c6042b89ac9dd5e44a99",
+                "start_ticks": 791107,
+                "uid": 1000
+              },
+              "proof": "e8040f7bdfe7dbfd0b17900e92828187410d326e2fecd94fb38e1352e5cf4ed8fc4e1663086019d8db1df6b93064d1cf423ef30fce83806bf8c3997a358dd004",
+              "request": "af58cfa010efd908398766aaab167cb16a250f7f88b4c87acadf0081bc9741e7"
+            },
+            "signature": "6e28936cea5681392b72be8fa58d17c94992fe6bfc2f27b3fb96a9f27b4b20ec696a5f218ca3146089f412662bde7bb14b0910b05653cba51c8db0becc42690b"
+          },
+          "proof": "e8040f7bdfe7dbfd0b17900e92828187410d326e2fecd94fb38e1352e5cf4ed8fc4e1663086019d8db1df6b93064d1cf423ef30fce83806bf8c3997a358dd004",
+          "request": {
+            "challenge": {
+              "data": {
+                "end": 1796572267,
+                "grant": "fc96e7419addfc44f61f8014bec9aa368a32fa037b9bc3f6365cb17378a49bb3",
+                "operation": "fbe6f4404cfa26cc4ed249abf563132ea8aebe87938b76fa7f6cfd1a7a08ce73",
+                "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+                "site": "destination",
+                "start": 1796572207,
+                "value": "B"
+              },
+              "signature": "b109466e1cb16ed582f4ac02674f41b6d6c0221644e17f897e8c233ce5607fea39c2a88fe73fd2c0278995c6f9e7fd04b9f82023bb9a8a13236e4844d79c0300"
+            },
+            "grant": "fc96e7419addfc44f61f8014bec9aa368a32fa037b9bc3f6365cb17378a49bb3",
+            "operation": "fbe6f4404cfa26cc4ed249abf563132ea8aebe87938b76fa7f6cfd1a7a08ce73",
+            "value": "B"
+          }
+        }
+      },
+      "result": {
+        "diagnostic": {
+          "data": {
+            "end": 1796572208,
+            "exchanges": [
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "70910e49292d015add58a4f5386d747007606ef7fde7f18a9f03e227575d35eb",
+                    "tip": [
+                      6,
+                      "778784d784ca40391bc5af3849a340f4e1afc719a4a56db30f1d485f7ec98f5e"
+                    ]
+                  },
+                  "signature": "ba9246189b429e84e76802b46d836805f3374b0690175880e44b14939a7088c640eb4a27f5d8bb52069306520818270a388184d61cf13025977e3f6c1001ee01"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      6,
+                      "778784d784ca40391bc5af3849a340f4e1afc719a4a56db30f1d485f7ec98f5e"
+                    ],
+                    "kind": "read",
+                    "nonce": "c5b535885d5e7eab9e1770217547c4f8536431b20a382db742bde93878419193",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "0ca39afc9a5837274d6ba03db0459c9417ac32888988701aa8b9729ee02eb8a13b12896dea0f6289100cbfe72e615cf054953338e79244bd9c6fd44411e96e08"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "c6fcd2624e394a07dd790ad472dc84dd68ce1b1dad7ea53111e31923e544c92c",
+                    "tip": [
+                      6,
+                      "778784d784ca40391bc5af3849a340f4e1afc719a4a56db30f1d485f7ec98f5e"
+                    ]
+                  },
+                  "signature": "67dfabece273f780a954961a81658fc8ec7bf6f9b4097ba9eb62984e5eefaa1a8fac572cf870863325a339854ede2734596151930c05fc8644587d3595653708"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      6,
+                      "778784d784ca40391bc5af3849a340f4e1afc719a4a56db30f1d485f7ec98f5e"
+                    ],
+                    "kind": "read",
+                    "nonce": "d4c6ee2d9aa4010726af4ea345a241b5214f513dc26e97eac46b843d8010693c",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "976b58fa5db6381949284892f75c6602d3f47e03e4f0f5419040959bb7fc2e45e339cf43845141fe2e033b8b1e69810812af16af9777cf58761ed7125ac02405"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "c4bdbb4997f2ce2c0ee3ebb51b6cc9b77e67c116d6989ba0549b514511f49a29",
+                    "tip": [
+                      6,
+                      "778784d784ca40391bc5af3849a340f4e1afc719a4a56db30f1d485f7ec98f5e"
+                    ]
+                  },
+                  "signature": "60843b83fc19d9918adeb125b2933cfd7fc2a98d4ac873c1a4b3e99a1b80539eb8c9a7f4cb6e877f6dd7e66e140fa1f0521faaea35b95ad7fecfd143fa830b07"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      6,
+                      "778784d784ca40391bc5af3849a340f4e1afc719a4a56db30f1d485f7ec98f5e"
+                    ],
+                    "kind": "read",
+                    "nonce": "ba8ec784a640a86589d3b0713f1e2c65c5c783f7b4581640398f492b4a2c7b91",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "77822f08edaf87d98e5192f2156829f5af8adf7524caba95c16fc4f962023d3c8e2d87506db8eb2173200443fad4bba7af3fa1a882266ea09518ff4c2206eb04"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "bf55b51b6985e4f9beb5ca674879d18baae48600d68fb287961e64d03590042d",
+                    "tip": [
+                      7,
+                      "e16eacedca45670b392a27ea8c715fce23e3386a315f2f7b7183421073aa335d"
+                    ]
+                  },
+                  "signature": "07526753abf828fab0227d096b154aad71c7e932e4005160de4d4b5c63bff950e92189b1a08ac9b9dd12850d2439157bd8a14dbda379f34a2b7414136c26080e"
+                },
+                "request": {
+                  "data": {
+                    "after": [
+                      7,
+                      "e16eacedca45670b392a27ea8c715fce23e3386a315f2f7b7183421073aa335d"
+                    ],
+                    "before": [
+                      6,
+                      "778784d784ca40391bc5af3849a340f4e1afc719a4a56db30f1d485f7ec98f5e"
+                    ],
+                    "kind": "advance",
+                    "nonce": "02e5f9f21d45e0ae98787f15a34dfab061749d1b76ca4240a658e71ad4c50420",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "23ca1238b3e006c5ee3df8d88cf4c0dbbedf36f3eeadbb89caef62a0cab73633050c885bde0a90f190566533de87625a416d7420d3402fe0fece3515982e990f"
+                }
+              }
+            ],
+            "input": "b0ae2908c6433b82439bd1761984c597c22ed41feaca4c85d3214bad6a7a5cf1",
+            "observed": {
+              "event": {
+                "data": {
+                  "effect": {
+                    "epoch": 2,
+                    "operation": "fbe6f4404cfa26cc4ed249abf563132ea8aebe87938b76fa7f6cfd1a7a08ce73",
+                    "time": 1796572207,
+                    "value": "B"
+                  },
+                  "input": "5100d04084dba3362356489b56ee6e643320322dd0e00f293dfce47ac5d140eb",
+                  "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+                  "prior": [
+                    6,
+                    "778784d784ca40391bc5af3849a340f4e1afc719a4a56db30f1d485f7ec98f5e"
+                  ],
+                  "route": "destination"
+                },
+                "signature": "b6518c1735ab200cf545f49f8e737e3251af42f2074822e289fba1539d7dbe8d6619718fdb11d51fcacec49aedbb16543822be48e764c9b87f305940f4326405"
+              },
+              "outcome": "COMMITTED",
+              "tip": [
+                7,
+                "e16eacedca45670b392a27ea8c715fce23e3386a315f2f7b7183421073aa335d"
+              ]
+            },
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "site": "destination",
+            "start": 1796572207
+          },
+          "signature": "41e8c13993fde6de26f1b29c753c2a23de35469be392c1a2c403537b6655c5908036a56576988612e1da9ddff6aede41eabd65d67895c81a659a8c0346c72400"
+        },
+        "event": {
+          "data": {
+            "effect": {
+              "epoch": 2,
+              "operation": "fbe6f4404cfa26cc4ed249abf563132ea8aebe87938b76fa7f6cfd1a7a08ce73",
+              "time": 1796572207,
+              "value": "B"
+            },
+            "input": "5100d04084dba3362356489b56ee6e643320322dd0e00f293dfce47ac5d140eb",
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "prior": [
+              6,
+              "778784d784ca40391bc5af3849a340f4e1afc719a4a56db30f1d485f7ec98f5e"
+            ],
+            "route": "destination"
+          },
+          "signature": "b6518c1735ab200cf545f49f8e737e3251af42f2074822e289fba1539d7dbe8d6619718fdb11d51fcacec49aedbb16543822be48e764c9b87f305940f4326405"
+        },
+        "outcome": "COMMITTED",
+        "tip": [
+          7,
+          "e16eacedca45670b392a27ea8c715fce23e3386a315f2f7b7183421073aa335d"
+        ]
+      },
+      "site": "destination"
+    },
+    {
+      "label": "effective-revoke",
+      "message": {
+        "kind": "admin",
+        "packet": {
+          "data": {
+            "epoch": 2,
+            "in_flight": "7c412b8964e0a396d3f62c984c0e0692570b398d0a0c4ae2601b490a61d27d5b",
+            "op": "revoke",
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+          },
+          "signature": "3c70fe06d281dd3caa71e579d87174219dbb988023e3243c538130ba2eb1b0dd8e8f5db43d839def86350af65a483ce1cd365792e387ba8910280c3658e5fa02"
+        }
+      },
+      "result": {
+        "diagnostic": {
+          "data": {
+            "end": 1796572208,
+            "exchanges": [
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "ecde7becd75dee8a499192c96667b0cdfcd94be5745b5ab7fe5c0085cac6eee8",
+                    "tip": [
+                      7,
+                      "e16eacedca45670b392a27ea8c715fce23e3386a315f2f7b7183421073aa335d"
+                    ]
+                  },
+                  "signature": "c1e5d21140ce32864c4ec234ecee74771cef024f8722dbd284220d3c88a0a02502bdf49a9d4df36b1efb5ab517f9b56e4a0706a1a1d7913dc82ca672bea3e500"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      7,
+                      "e16eacedca45670b392a27ea8c715fce23e3386a315f2f7b7183421073aa335d"
+                    ],
+                    "kind": "read",
+                    "nonce": "793f3ccb85ee58b3a05e966102be3cb6dabeacd8b3bfb351f0d10dfe43ee4ee9",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "8fc0ef74770c8ef86fec3a9ad3db9574de37656f1642608f36b209b8c6c535bf10a3ce55b6feb39b09e60bf135cff0e0ecbc958f635f154a91dc9cd422c33d07"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "df800cd5dae32baabf1e266ac13a7fecea3e0bac4de449d73d4dd606e92abb76",
+                    "tip": [
+                      8,
+                      "d775d52da481274011bc8b19a9b268ed129cb1593b0614543da23553cbd07e0e"
+                    ]
+                  },
+                  "signature": "8deabd8b785578ff701ad139f1d11134741a2ee9f15fad913eb5f4ad6157dddca8bd0aabe4fda7c9c4a1841fbda574b39e546c240b6c57cbcdf4cb03b0bf4705"
+                },
+                "request": {
+                  "data": {
+                    "after": [
+                      8,
+                      "d775d52da481274011bc8b19a9b268ed129cb1593b0614543da23553cbd07e0e"
+                    ],
+                    "before": [
+                      7,
+                      "e16eacedca45670b392a27ea8c715fce23e3386a315f2f7b7183421073aa335d"
+                    ],
+                    "kind": "advance",
+                    "nonce": "3cfbd9683286aa7c5ad94ec62b7d86282a8ab90d02f4d8d9d58052bd7172c82f",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "f205c72f9fa8ad340356f32b2aa9b00eb218e4a09f3ff2ed53f5c6d43160a04e694741a56eb39e81499265842ef6eb3e3bb88b3c658a5912d400d815478ad008"
+                }
+              }
+            ],
+            "input": "b5b95c54be74fcc4754ff46cfd94bf0f3e01de3efb67a154a2f51d7a5250fe10",
+            "observed": {
+              "event": {
+                "data": {
+                  "effect": {
+                    "admin": "revoke",
+                    "epoch": 3
+                  },
+                  "input": "d2c9f3497348e65add99f35b8e94313b4381b5ef0f789abd7e4bb32d49a857d1",
+                  "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+                  "prior": [
+                    7,
+                    "e16eacedca45670b392a27ea8c715fce23e3386a315f2f7b7183421073aa335d"
+                  ],
+                  "route": "source"
+                },
+                "signature": "5c17015216de4e7baf4f32b43e70a3812cfa070042698fc01b01f9a04642dc0d56c0f80a57dbcab980efb667a44ef3d72ab195c3e3ba9db7e0237d1f09b15a0f"
+              },
+              "outcome": "COMMITTED",
+              "tip": [
+                8,
+                "d775d52da481274011bc8b19a9b268ed129cb1593b0614543da23553cbd07e0e"
+              ]
+            },
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "site": "source",
+            "start": 1796572208
+          },
+          "signature": "b3331b8c8a4d2208c9c14fdb74f992a7b46e391100e173fa6015dc5c142c3989b183b178d3fe55720395b90d772b070820387fcbc71e2618518a03b512bf4808"
+        },
+        "event": {
+          "data": {
+            "effect": {
+              "admin": "revoke",
+              "epoch": 3
+            },
+            "input": "d2c9f3497348e65add99f35b8e94313b4381b5ef0f789abd7e4bb32d49a857d1",
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "prior": [
+              7,
+              "e16eacedca45670b392a27ea8c715fce23e3386a315f2f7b7183421073aa335d"
+            ],
+            "route": "source"
+          },
+          "signature": "5c17015216de4e7baf4f32b43e70a3812cfa070042698fc01b01f9a04642dc0d56c0f80a57dbcab980efb667a44ef3d72ab195c3e3ba9db7e0237d1f09b15a0f"
+        },
+        "outcome": "COMMITTED",
+        "tip": [
+          8,
+          "d775d52da481274011bc8b19a9b268ed129cb1593b0614543da23553cbd07e0e"
+        ]
+      },
+      "site": "source"
+    },
+    {
+      "label": "in-flight-after-revoke",
+      "message": {
+        "kind": "publish",
+        "packet": {
+          "grant": {
+            "data": {
+              "audience": "wolfprint-003/publication",
+              "end": 1796572267,
+              "epoch": 2,
+              "holder": "f21082749db18a96125527379a2997b44108a6ef5199ea748e06b56170671e1b",
+              "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+              "site": "destination",
+              "start": 1796572207,
+              "values": [
+                "B",
+                "H"
+              ]
+            },
+            "signature": "49b8805f2bc1e80a0001e925d640696b223ededef1bdb82f4f2acf4992f7c35c3c30676ad8afa77f45bc72be705debe4f27a1539b3c57c32dc17faa2451d5b0f"
+          },
+          "observation": {
+            "data": {
+              "peer": {
+                "argv_sha256": "b8cdc0f40aa5fe52c43b11d2d0f4ec7320c1b994a0e23ef11d5384e165258566",
+                "boot_id": "b9ad1e5f-34d4-19d3-a689-7d3c26e2f7a6",
+                "exe_sha256": "73d09c71c4bbc6d5ab5d5a0843da65a0e3a8cc152ff3a320c570905018256353",
+                "gid": 1000,
+                "pid": 18641,
+                "source_sha256": "99497970f6baed5a8250a3ad523ac30a22341c373910c6042b89ac9dd5e44a99",
+                "start_ticks": 791107,
+                "uid": 1000
+              },
+              "proof": "0b3305fc6c5530e5428d906109501ae3e3fa573454dce4269c2a8bdf337d76c3bdc8b4f7f92a1c2666c4efe5d3b32c61d01cbfa02edf98820a428fc7d4b0e108",
+              "request": "9612e251900cb259005ee1b5570f998449824777a133dfd59493a89adafc285a"
+            },
+            "signature": "3822c1387264c5aa2118637db60d86bf4f160de71a2011ca60c7616b6359a20374e0590ec84917f0c3f969d0277e4b2d46fcbf076c8b85e1c68897d6adfbcf08"
+          },
+          "proof": "0b3305fc6c5530e5428d906109501ae3e3fa573454dce4269c2a8bdf337d76c3bdc8b4f7f92a1c2666c4efe5d3b32c61d01cbfa02edf98820a428fc7d4b0e108",
+          "request": {
+            "challenge": {
+              "data": {
+                "end": 1796572267,
+                "grant": "fc96e7419addfc44f61f8014bec9aa368a32fa037b9bc3f6365cb17378a49bb3",
+                "operation": "0f74b6f63a1d5570191aa0e688a127e7d8b23de6b8c3c1b8b7132d4c70b6a88b",
+                "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+                "site": "destination",
+                "start": 1796572207,
+                "value": "B"
+              },
+              "signature": "5e49a350e9a21bc9f90e846b326683977aa9d0b0bc49cb82140fc743effb924cb5c5fca356697517f08149f646b2ceae5dec1cef456bbf6fd57ddc9d45d66f00"
+            },
+            "grant": "fc96e7419addfc44f61f8014bec9aa368a32fa037b9bc3f6365cb17378a49bb3",
+            "operation": "0f74b6f63a1d5570191aa0e688a127e7d8b23de6b8c3c1b8b7132d4c70b6a88b",
+            "value": "B"
+          }
+        }
+      },
+      "result": {
+        "diagnostic": {
+          "data": {
+            "end": 1796572208,
+            "exchanges": [
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "19c0431b70482468f32345a470a3c1db409a084c44e211a94d2546f991ad6777",
+                    "tip": [
+                      8,
+                      "d775d52da481274011bc8b19a9b268ed129cb1593b0614543da23553cbd07e0e"
+                    ]
+                  },
+                  "signature": "603690012b091d6b80cc49427fecdcecb9be4e149a9020e9941f2da18f5fac5a5a7a80323ccb021d17da6cbb5a4b3ea60cf978042676abd48743c94a72f15a0b"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      8,
+                      "d775d52da481274011bc8b19a9b268ed129cb1593b0614543da23553cbd07e0e"
+                    ],
+                    "kind": "read",
+                    "nonce": "698b5bc716fcf7b01af412eed8f3046e629fa0edd536519588b6ca2143002038",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "fd39e974fc61dbdbbf09956b2a9c6e50d97552631a8f2189dcdccc0a2021177e1593be932b0c5135744026a957da778460ce8910fc5bd00a1e4bd8d407734300"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "5dd301cc627388b5d1b5e68d5c6d43279fe257402254d4e246790d6d022d9854",
+                    "tip": [
+                      8,
+                      "d775d52da481274011bc8b19a9b268ed129cb1593b0614543da23553cbd07e0e"
+                    ]
+                  },
+                  "signature": "846596fd52f122b10910efba41ad7d92d95c90cf120d0dced23d32e19e4606828aa3c8025bbe13a3c6fde8ae0432deb814334557f4a1c20b6be8711c1bed400b"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      8,
+                      "d775d52da481274011bc8b19a9b268ed129cb1593b0614543da23553cbd07e0e"
+                    ],
+                    "kind": "read",
+                    "nonce": "039a534d9b3a91846ba635252fe899243d542d89d79c781dc15ec99a41bdb705",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "20d29d27ec5e89926499b4e75497c6a1bb2e090fab1595bb9ca803ef187485ea2a0ead8db1a86bef26ce474d812adb582683e60c254eba8c2b375f8fbe656b0e"
+                }
+              }
+            ],
+            "input": "7c412b8964e0a396d3f62c984c0e0692570b398d0a0c4ae2601b490a61d27d5b",
+            "observed": {
+              "outcome": "DENIED",
+              "reason": "AUTHORIZATION_OR_QUALIFICATION_UNVERIFIED"
+            },
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "site": "destination",
+            "start": 1796572208
+          },
+          "signature": "3bd97fc07c8eae886b3fa3bf964553cfb931dd4a73cf4257606180d636be4a29c0417335d033392f1c80bba230e3a8ccdcd9352d12b8a45f3f819c3be266b306"
+        },
+        "outcome": "DENIED",
+        "reason": "AUTHORIZATION_OR_QUALIFICATION_UNVERIFIED"
+      },
+      "site": "destination"
+    },
+    {
+      "label": "fresh-after-revoke",
+      "message": {
+        "kind": "publish",
+        "packet": {
+          "grant": {
+            "data": {
+              "audience": "wolfprint-003/publication",
+              "end": 1796572268,
+              "epoch": 2,
+              "holder": "f21082749db18a96125527379a2997b44108a6ef5199ea748e06b56170671e1b",
+              "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+              "site": "destination",
+              "start": 1796572208,
+              "values": [
+                "B",
+                "H"
+              ]
+            },
+            "signature": "f1f83fbe73eeade4d451c2a231e736865b997433b6f7b8c37cc75836beef0237cf4699745a6183517b10f53184e40b4469f5ac57e26cee9e00c87a160dbc4301"
+          },
+          "observation": {
+            "data": {
+              "peer": {
+                "argv_sha256": "b8cdc0f40aa5fe52c43b11d2d0f4ec7320c1b994a0e23ef11d5384e165258566",
+                "boot_id": "b9ad1e5f-34d4-19d3-a689-7d3c26e2f7a6",
+                "exe_sha256": "73d09c71c4bbc6d5ab5d5a0843da65a0e3a8cc152ff3a320c570905018256353",
+                "gid": 1000,
+                "pid": 18641,
+                "source_sha256": "99497970f6baed5a8250a3ad523ac30a22341c373910c6042b89ac9dd5e44a99",
+                "start_ticks": 791107,
+                "uid": 1000
+              },
+              "proof": "3f9df353149ec54dba32ed60bca73fbb072ca435298d6e5cef405b9cb66d356f5f235041d78589af0d8c97b9ad4fc7de89e20a3073413fb65a8bd8296b76cd01",
+              "request": "47f1483fee97647c5ee02cdcce3312613ecba99556416526d92a74511c34930b"
+            },
+            "signature": "becf8d85ecdec6706d5b5c842dbc7ae4539471feb9e3f48ac4f6cc9ae76c0a015f223fffad489540deb9fd7c22ea2275f667d58ddc716220466b59fe72da750f"
+          },
+          "proof": "3f9df353149ec54dba32ed60bca73fbb072ca435298d6e5cef405b9cb66d356f5f235041d78589af0d8c97b9ad4fc7de89e20a3073413fb65a8bd8296b76cd01",
+          "request": {
+            "challenge": {
+              "data": {
+                "end": 1796572268,
+                "grant": "5b03e8180d80d0e291a3a8746907666f32b5b2b7a9b92fdcd5321795c104d1bb",
+                "operation": "7507ff0b817b6848b6789fa2253c52fe31842719f6b2e1fbfc1756076e879088",
+                "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+                "site": "destination",
+                "start": 1796572208,
+                "value": "B"
+              },
+              "signature": "ae54004ee78729406a60e507676b60ba0ca7ea1b0cc185f4bccbf95c4e7ef4a52599749e1d8e771f44681cf62536a60d22d08ef06d4b1b5dc415f8a79223290d"
+            },
+            "grant": "5b03e8180d80d0e291a3a8746907666f32b5b2b7a9b92fdcd5321795c104d1bb",
+            "operation": "7507ff0b817b6848b6789fa2253c52fe31842719f6b2e1fbfc1756076e879088",
+            "value": "B"
+          }
+        }
+      },
+      "result": {
+        "diagnostic": {
+          "data": {
+            "end": 1796572208,
+            "exchanges": [
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "ae4b92b75bec7a8dddff6cb046d8a67738f557fc1f79dcbefb8183e80b3ae395",
+                    "tip": [
+                      8,
+                      "d775d52da481274011bc8b19a9b268ed129cb1593b0614543da23553cbd07e0e"
+                    ]
+                  },
+                  "signature": "25f1031df313c6fa1266e64300346ecd9914b234489aaaf1889e71d786300458f5bad38a5c8d50e9c8a6b6bbb40eb8296b3ad86238f797abc2d5906910a7fe09"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      8,
+                      "d775d52da481274011bc8b19a9b268ed129cb1593b0614543da23553cbd07e0e"
+                    ],
+                    "kind": "read",
+                    "nonce": "fb8bbda33f6695b94aef1ffd8c27eadb487d884dd2dc163a93d1dcce1d3e5c4c",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "91501637a458dd9291129dd9d373a3a1d60d30c04a5cd211f0f3c5438ddafed8488073bcc43448f0c7037938fdd43a8c6b72163507af17ddfa5e8f910c710f0e"
+                }
+              },
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "eedc7fd5eec12b5ec7c48dab6274c5445118758d669483c2f1f3204c911cabc7",
+                    "tip": [
+                      8,
+                      "d775d52da481274011bc8b19a9b268ed129cb1593b0614543da23553cbd07e0e"
+                    ]
+                  },
+                  "signature": "533c50abb5684ce4967b4bc1701f77384b5f6fd994de6a126809a8f68ef717bc3a2a21f0c99195b2fd2ed148b2b41f526b4524cc8d57e47ede86430e3de33600"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      8,
+                      "d775d52da481274011bc8b19a9b268ed129cb1593b0614543da23553cbd07e0e"
+                    ],
+                    "kind": "read",
+                    "nonce": "c4728b3fe217286666cf50f9f6e72e26d4302268c1a20ede7beb651187db1f72",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "b5188a577c9a2ddea4b02c7994db413cc3ea29c0095947f4e1342044c3d2cea79a5bb70267f7d27b28129ccfc06577f0c4175910de1f748188b6219492707103"
+                }
+              }
+            ],
+            "input": "9fdb27c3b01aea4bf55c0f52d84f7ceeb7bbd971476c3617b6bf66292752ea4e",
+            "observed": {
+              "outcome": "DENIED",
+              "reason": "AUTHORIZATION_OR_QUALIFICATION_UNVERIFIED"
+            },
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "site": "destination",
+            "start": 1796572208
+          },
+          "signature": "5601265f3cf34a33f49a44b7fadb117d0296ee53f432271c8faab15ca84720502c3d09a119accea1a880b783fe22679c241bf92a89ebf0bd77198eec7cfa200e"
+        },
+        "outcome": "DENIED",
+        "reason": "AUTHORIZATION_OR_QUALIFICATION_UNVERIFIED"
+      },
+      "site": "destination"
+    },
+    {
+      "label": "current-recovery",
+      "message": {
+        "kind": "recover"
+      },
+      "result": {
+        "diagnostic": {
+          "data": {
+            "end": 1796572208,
+            "exchanges": [
+              {
+                "reply": {
+                  "data": {
+                    "ok": true,
+                    "request": "b00a0415618d63ddcb58caf34bc004e3e2b30446a6db19f229631af32172b540",
+                    "tip": [
+                      8,
+                      "d775d52da481274011bc8b19a9b268ed129cb1593b0614543da23553cbd07e0e"
+                    ]
+                  },
+                  "signature": "1a75d38ee958d87214cc765a2795ec802fa6c7ab4c2a724fd0695f02eae868fc5de2a8201effbfb10ca248ce632b3e44bf647bf1c08f5c7471bf476560912c0a"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      8,
+                      "d775d52da481274011bc8b19a9b268ed129cb1593b0614543da23553cbd07e0e"
+                    ],
+                    "kind": "read",
+                    "nonce": "a05588b8b6e085cdb81ccd6a716d4530aa947597541f1e36f2742ec077cbafd2",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "532bdaa88180b621e8c080229b3b031b3ce12531a2c3d2559771ad269dda0687cc0c5fa989b9258f024db175885a552c5606b0c9270838532b5a9c2bcfa20a03"
+                }
+              }
+            ],
+            "input": "c80b6694ad8c5a038c4565dd528b8a35d59b01bef5e2425bc94c84bccf8e61a7",
+            "observed": {
+              "outcome": "READY",
+              "tip": [
+                8,
+                "d775d52da481274011bc8b19a9b268ed129cb1593b0614543da23553cbd07e0e"
+              ]
+            },
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "site": "source",
+            "start": 1796572208
+          },
+          "signature": "c139403fd099a319658341d1ad2e7867978ed19f7b7a382907167de3dabc58dbd622377a5986bc387a18ab02aed9039af8b22a81da2ed4662a2e3f584e6a0906"
+        },
+        "outcome": "READY",
+        "tip": [
+          8,
+          "d775d52da481274011bc8b19a9b268ed129cb1593b0614543da23553cbd07e0e"
+        ]
+      },
+      "site": "source"
+    },
+    {
+      "label": "restored-old-pair",
+      "message": {
+        "kind": "recover"
+      },
+      "result": {
+        "diagnostic": {
+          "data": {
+            "end": 1796572208,
+            "exchanges": [
+              {
+                "reply": {
+                  "data": {
+                    "ok": false,
+                    "request": "133ae2bf4628c5bc64c97b95a90ba3e7044b06f8fb32e1afb3d650ceccfd26a3",
+                    "tip": [
+                      8,
+                      "d775d52da481274011bc8b19a9b268ed129cb1593b0614543da23553cbd07e0e"
+                    ]
+                  },
+                  "signature": "f426b8565772ef9b73a86f128acc0d0c06029a15e17ca80c69e5739d50a4ac40884a7c6e2cd9e9195bd4fd265c007be46811e729be1aeb665d269ff781e3870b"
+                },
+                "request": {
+                  "data": {
+                    "after": null,
+                    "before": [
+                      1,
+                      "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+                    ],
+                    "kind": "read",
+                    "nonce": "7bd7fb745ed24ccfc9f373c8eeb31763cfd41d6b5ba1264faf96c40213f15be9",
+                    "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+                  },
+                  "signature": "fe0a98c092781b8cdd3913f56bf3c967dee5fda77ad51f16f9420fca8f3a78b5458b91c53b96ed3d935a9ae033e70b675a1eef247f9c97f590327b4c83ee3902"
+                }
+              }
+            ],
+            "input": "c80b6694ad8c5a038c4565dd528b8a35d59b01bef5e2425bc94c84bccf8e61a7",
+            "observed": {
+              "outcome": "BLOCKED",
+              "reason": "witness disagrees"
+            },
+            "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b",
+            "site": "source",
+            "start": 1796572208
+          },
+          "signature": "a05b61e54ad4fe5d8dee7464def14b64629cc3e965dd36a13fd701ec5fdee74061faad4cfabb3fbb20e7d1289ed85e2ff9f7fd49e9b5329452732bd583349105"
+        },
+        "outcome": "BLOCKED",
+        "reason": "witness disagrees"
+      },
+      "site": "source"
+    }
+  ],
+  "overlap": {
+    "publication_returned": false,
+    "revocation_returned": false,
+    "visible_events": 6,
+    "witness": {
+      "data": {
+        "cuts": [
+          {
+            "request": null,
+            "tip": [
+              0,
+              "2db8ac7d09563e8a7d200c9dff4d17a5835dbdce0289caa470d60a31d8c2ed3e"
+            ]
+          },
+          {
+            "request": {
+              "data": {
+                "after": [
+                  1,
+                  "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+                ],
+                "before": [
+                  0,
+                  "2db8ac7d09563e8a7d200c9dff4d17a5835dbdce0289caa470d60a31d8c2ed3e"
+                ],
+                "kind": "advance",
+                "nonce": "6dd947685a0a294210c6b61c8711bb220a6d84f516767b1388a98000f9234a7f",
+                "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+              },
+              "signature": "a4cca43063a1e0b47d0c6eb1328fa8b28ea8fc7e7de459bf8fcfa7bb96ab5eba48f023b0e1278725cae61012a5959a6717a4fb0729983d751d5a756bb00f960e"
+            },
+            "tip": [
+              1,
+              "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+            ]
+          },
+          {
+            "request": {
+              "data": {
+                "after": [
+                  2,
+                  "479fc11c3111e53cc305e23a24ad5749c3e30e0fa8b07ca982837f8b0e5f4d33"
+                ],
+                "before": [
+                  1,
+                  "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+                ],
+                "kind": "advance",
+                "nonce": "2ec5719d74c7e16d605b2c36342869a953922377affa762699d251a382b78bad",
+                "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+              },
+              "signature": "43d9d644527c0354bff9618757301e3d6d2194b9515d76fccd5ab86eee0a599121a954f79f243d1a778ffadd1c4a69dadb826a7f28af7b19cfe7c0c2122b5e00"
+            },
+            "tip": [
+              2,
+              "479fc11c3111e53cc305e23a24ad5749c3e30e0fa8b07ca982837f8b0e5f4d33"
+            ]
+          },
+          {
+            "request": {
+              "data": {
+                "after": [
+                  3,
+                  "25e8fef07ee0e7b4e8ec6535420615f9c0fb018a13f0f87b95b83ff38d94a4b6"
+                ],
+                "before": [
+                  2,
+                  "479fc11c3111e53cc305e23a24ad5749c3e30e0fa8b07ca982837f8b0e5f4d33"
+                ],
+                "kind": "advance",
+                "nonce": "9664a09ee070ecae3f6ba8888d3c7b21446dfeb8be5b68f4d2fd53293eff2143",
+                "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+              },
+              "signature": "b61e4989801c8a9394b3366f7788c3be6f8dd509f8443af048f3d34e32a1a57674da3424018dd4a30b76dad79923454f1beb9b563f0b25865473a9d37048100c"
+            },
+            "tip": [
+              3,
+              "25e8fef07ee0e7b4e8ec6535420615f9c0fb018a13f0f87b95b83ff38d94a4b6"
+            ]
+          },
+          {
+            "request": {
+              "data": {
+                "after": [
+                  4,
+                  "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+                ],
+                "before": [
+                  3,
+                  "25e8fef07ee0e7b4e8ec6535420615f9c0fb018a13f0f87b95b83ff38d94a4b6"
+                ],
+                "kind": "advance",
+                "nonce": "896512ff03c433210f8bbf0ac87c3f294f690b5064a7f7f82fd76fd52b838e2f",
+                "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+              },
+              "signature": "6c6084e93632e90b51cd65c5bb5b1e427140418fb37b0196cb1090432a03b5517e3965092efa64d1bcbd0a238e2203d7f47ff6b06af121521033d69abcda660c"
+            },
+            "tip": [
+              4,
+              "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+            ]
+          },
+          {
+            "request": {
+              "data": {
+                "after": [
+                  5,
+                  "20d5e81b85c1273ba961a7e09da79657e5e2e927dbaaefe01ec24f3ea359399f"
+                ],
+                "before": [
+                  4,
+                  "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+                ],
+                "kind": "advance",
+                "nonce": "9cfa768822eb2012c53cb8f22c903417a37a6a683493a95d8b0899d57c7b68c3",
+                "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+              },
+              "signature": "6f67b1bdd7146711b21b5b5fd28f4d0e8363e1861faae56d76ecf7f6d8510de917bc34bd7f97a477d11a9046ecc15e528e2c67626c9a102e18e97ce3e0501b0e"
+            },
+            "tip": [
+              5,
+              "20d5e81b85c1273ba961a7e09da79657e5e2e927dbaaefe01ec24f3ea359399f"
+            ]
+          },
+          {
+            "request": {
+              "data": {
+                "after": [
+                  6,
+                  "778784d784ca40391bc5af3849a340f4e1afc719a4a56db30f1d485f7ec98f5e"
+                ],
+                "before": [
+                  5,
+                  "20d5e81b85c1273ba961a7e09da79657e5e2e927dbaaefe01ec24f3ea359399f"
+                ],
+                "kind": "advance",
+                "nonce": "02184ce58a964536d21624d89d1d7a1437ba0e909c0972fd4f9827d7e33e1593",
+                "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+              },
+              "signature": "a7846b71087b574cb9e39e2e0badb326d75a7e133e144952dab53f708079b55b371bf16fb4a25c08e129d464192158d9df3dba3f3a1cf5fca364c59ade233c01"
+            },
+            "tip": [
+              6,
+              "778784d784ca40391bc5af3849a340f4e1afc719a4a56db30f1d485f7ec98f5e"
+            ]
+          },
+          {
+            "request": {
+              "data": {
+                "after": [
+                  7,
+                  "e16eacedca45670b392a27ea8c715fce23e3386a315f2f7b7183421073aa335d"
+                ],
+                "before": [
+                  6,
+                  "778784d784ca40391bc5af3849a340f4e1afc719a4a56db30f1d485f7ec98f5e"
+                ],
+                "kind": "advance",
+                "nonce": "02e5f9f21d45e0ae98787f15a34dfab061749d1b76ca4240a658e71ad4c50420",
+                "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+              },
+              "signature": "23ca1238b3e006c5ee3df8d88cf4c0dbbedf36f3eeadbb89caef62a0cab73633050c885bde0a90f190566533de87625a416d7420d3402fe0fece3515982e990f"
+            },
+            "tip": [
+              7,
+              "e16eacedca45670b392a27ea8c715fce23e3386a315f2f7b7183421073aa335d"
+            ]
+          }
+        ],
+        "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+      },
+      "signature": "318b2ec181bc92352c6d2499748ede5298b2713ea6b93d4a589bcfca62b161718606dd3e337f5a6187418c8609e9590489e207698e7fe4133593a56e7f67b302"
+    }
+  },
+  "policy": {
+    "instance": "fixture/alpha",
+    "owner": "1646b4f46e6458d82106ea5700e912cd27aeeb8c8ce5170de240607d7fff6177",
+    "resource": "afa7b5412b4144d6b83be0e31f568d7c350ca1f006c8b2d899af462efb164980",
+    "run": "99a76e9c8a608f6d7e13d2bd98dc339e",
+    "sites": {
+      "destination": {
+        "attestor": "2d01e592d72d83ba1ae1eb4ad587bb9dad694b67243fc637a19f52982b048584",
+        "holder": "f21082749db18a96125527379a2997b44108a6ef5199ea748e06b56170671e1b",
+        "peer": {
+          "argv_sha256": "b8cdc0f40aa5fe52c43b11d2d0f4ec7320c1b994a0e23ef11d5384e165258566",
+          "boot_id": "b9ad1e5f-34d4-19d3-a689-7d3c26e2f7a6",
+          "exe_sha256": "73d09c71c4bbc6d5ab5d5a0843da65a0e3a8cc152ff3a320c570905018256353",
+          "gid": 1000,
+          "pid": 18641,
+          "source_sha256": "99497970f6baed5a8250a3ad523ac30a22341c373910c6042b89ac9dd5e44a99",
+          "start_ticks": 791107,
+          "uid": 1000
+        }
+      },
+      "source": {
+        "attestor": "dd33b5153e2de4792dbcaff0904609d578a9c50e0b3d7b66ba1b57decde63265",
+        "holder": "f68d5d65420790c4a42fed12816fac900f8a35f4b22676e07f0142b7bef9a5c4",
+        "peer": {
+          "argv_sha256": "c1c89228d2f32a84829ee7fa162c98b629ad52135de9cdc380089fceded7d367",
+          "boot_id": "b9ad1e5f-34d4-19d3-a689-7d3c26e2f7a6",
+          "exe_sha256": "73d09c71c4bbc6d5ab5d5a0843da65a0e3a8cc152ff3a320c570905018256353",
+          "gid": 1000,
+          "pid": 18638,
+          "source_sha256": "99497970f6baed5a8250a3ad523ac30a22341c373910c6042b89ac9dd5e44a99",
+          "start_ticks": 791092,
+          "uid": 1000
+        }
+      }
+    },
+    "witness": "2ec5566eff6c8b10636da076b523bc0cd80301def3a2ec777444c83bc214196e"
+  },
+  "service_uid": 1000,
+  "witness": {
+    "data": {
+      "cuts": [
+        {
+          "request": null,
+          "tip": [
+            0,
+            "2db8ac7d09563e8a7d200c9dff4d17a5835dbdce0289caa470d60a31d8c2ed3e"
+          ]
+        },
+        {
+          "request": {
+            "data": {
+              "after": [
+                1,
+                "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+              ],
+              "before": [
+                0,
+                "2db8ac7d09563e8a7d200c9dff4d17a5835dbdce0289caa470d60a31d8c2ed3e"
+              ],
+              "kind": "advance",
+              "nonce": "6dd947685a0a294210c6b61c8711bb220a6d84f516767b1388a98000f9234a7f",
+              "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+            },
+            "signature": "a4cca43063a1e0b47d0c6eb1328fa8b28ea8fc7e7de459bf8fcfa7bb96ab5eba48f023b0e1278725cae61012a5959a6717a4fb0729983d751d5a756bb00f960e"
+          },
+          "tip": [
+            1,
+            "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+          ]
+        },
+        {
+          "request": {
+            "data": {
+              "after": [
+                2,
+                "479fc11c3111e53cc305e23a24ad5749c3e30e0fa8b07ca982837f8b0e5f4d33"
+              ],
+              "before": [
+                1,
+                "27ca3bc770b116597ce7ae945737d3ae7e3d44505f5f1c6927d9b5e931504664"
+              ],
+              "kind": "advance",
+              "nonce": "2ec5719d74c7e16d605b2c36342869a953922377affa762699d251a382b78bad",
+              "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+            },
+            "signature": "43d9d644527c0354bff9618757301e3d6d2194b9515d76fccd5ab86eee0a599121a954f79f243d1a778ffadd1c4a69dadb826a7f28af7b19cfe7c0c2122b5e00"
+          },
+          "tip": [
+            2,
+            "479fc11c3111e53cc305e23a24ad5749c3e30e0fa8b07ca982837f8b0e5f4d33"
+          ]
+        },
+        {
+          "request": {
+            "data": {
+              "after": [
+                3,
+                "25e8fef07ee0e7b4e8ec6535420615f9c0fb018a13f0f87b95b83ff38d94a4b6"
+              ],
+              "before": [
+                2,
+                "479fc11c3111e53cc305e23a24ad5749c3e30e0fa8b07ca982837f8b0e5f4d33"
+              ],
+              "kind": "advance",
+              "nonce": "9664a09ee070ecae3f6ba8888d3c7b21446dfeb8be5b68f4d2fd53293eff2143",
+              "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+            },
+            "signature": "b61e4989801c8a9394b3366f7788c3be6f8dd509f8443af048f3d34e32a1a57674da3424018dd4a30b76dad79923454f1beb9b563f0b25865473a9d37048100c"
+          },
+          "tip": [
+            3,
+            "25e8fef07ee0e7b4e8ec6535420615f9c0fb018a13f0f87b95b83ff38d94a4b6"
+          ]
+        },
+        {
+          "request": {
+            "data": {
+              "after": [
+                4,
+                "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+              ],
+              "before": [
+                3,
+                "25e8fef07ee0e7b4e8ec6535420615f9c0fb018a13f0f87b95b83ff38d94a4b6"
+              ],
+              "kind": "advance",
+              "nonce": "896512ff03c433210f8bbf0ac87c3f294f690b5064a7f7f82fd76fd52b838e2f",
+              "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+            },
+            "signature": "6c6084e93632e90b51cd65c5bb5b1e427140418fb37b0196cb1090432a03b5517e3965092efa64d1bcbd0a238e2203d7f47ff6b06af121521033d69abcda660c"
+          },
+          "tip": [
+            4,
+            "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+          ]
+        },
+        {
+          "request": {
+            "data": {
+              "after": [
+                5,
+                "20d5e81b85c1273ba961a7e09da79657e5e2e927dbaaefe01ec24f3ea359399f"
+              ],
+              "before": [
+                4,
+                "6d382acb19dc7f09cb2ca3ea82d515caac35b255b195fca12eecb054358eb3cd"
+              ],
+              "kind": "advance",
+              "nonce": "9cfa768822eb2012c53cb8f22c903417a37a6a683493a95d8b0899d57c7b68c3",
+              "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+            },
+            "signature": "6f67b1bdd7146711b21b5b5fd28f4d0e8363e1861faae56d76ecf7f6d8510de917bc34bd7f97a477d11a9046ecc15e528e2c67626c9a102e18e97ce3e0501b0e"
+          },
+          "tip": [
+            5,
+            "20d5e81b85c1273ba961a7e09da79657e5e2e927dbaaefe01ec24f3ea359399f"
+          ]
+        },
+        {
+          "request": {
+            "data": {
+              "after": [
+                6,
+                "778784d784ca40391bc5af3849a340f4e1afc719a4a56db30f1d485f7ec98f5e"
+              ],
+              "before": [
+                5,
+                "20d5e81b85c1273ba961a7e09da79657e5e2e927dbaaefe01ec24f3ea359399f"
+              ],
+              "kind": "advance",
+              "nonce": "02184ce58a964536d21624d89d1d7a1437ba0e909c0972fd4f9827d7e33e1593",
+              "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+            },
+            "signature": "a7846b71087b574cb9e39e2e0badb326d75a7e133e144952dab53f708079b55b371bf16fb4a25c08e129d464192158d9df3dba3f3a1cf5fca364c59ade233c01"
+          },
+          "tip": [
+            6,
+            "778784d784ca40391bc5af3849a340f4e1afc719a4a56db30f1d485f7ec98f5e"
+          ]
+        },
+        {
+          "request": {
+            "data": {
+              "after": [
+                7,
+                "e16eacedca45670b392a27ea8c715fce23e3386a315f2f7b7183421073aa335d"
+              ],
+              "before": [
+                6,
+                "778784d784ca40391bc5af3849a340f4e1afc719a4a56db30f1d485f7ec98f5e"
+              ],
+              "kind": "advance",
+              "nonce": "02e5f9f21d45e0ae98787f15a34dfab061749d1b76ca4240a658e71ad4c50420",
+              "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+            },
+            "signature": "23ca1238b3e006c5ee3df8d88cf4c0dbbedf36f3eeadbb89caef62a0cab73633050c885bde0a90f190566533de87625a416d7420d3402fe0fece3515982e990f"
+          },
+          "tip": [
+            7,
+            "e16eacedca45670b392a27ea8c715fce23e3386a315f2f7b7183421073aa335d"
+          ]
+        },
+        {
+          "request": {
+            "data": {
+              "after": [
+                8,
+                "d775d52da481274011bc8b19a9b268ed129cb1593b0614543da23553cbd07e0e"
+              ],
+              "before": [
+                7,
+                "e16eacedca45670b392a27ea8c715fce23e3386a315f2f7b7183421073aa335d"
+              ],
+              "kind": "advance",
+              "nonce": "3cfbd9683286aa7c5ad94ec62b7d86282a8ab90d02f4d8d9d58052bd7172c82f",
+              "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+            },
+            "signature": "f205c72f9fa8ad340356f32b2aa9b00eb218e4a09f3ff2ed53f5c6d43160a04e694741a56eb39e81499265842ef6eb3e3bb88b3c658a5912d400d815478ad008"
+          },
+          "tip": [
+            8,
+            "d775d52da481274011bc8b19a9b268ed129cb1593b0614543da23553cbd07e0e"
+          ]
+        }
+      ],
+      "policy": "b816db92da092c0647d92456012b4b1b18720adc362ead60a79da65b91b2d10b"
+    },
+    "signature": "d4155b0335af1ccb08ce2b7e54869cea867ba87a43ebb4157d380e5b9af3ba3027a87b664b4f1aeaf4c8bc6acf0eefe18f85531d1b76a3f69c73ab62f4bd4c0c"
+  }
+}
