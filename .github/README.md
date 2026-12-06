@@ -51,6 +51,8 @@ H(a,b,c) = ab XOR ac XOR bc
 
 **What does an extra behavioral check buy?** On 128 matched deployments, a probe caught 13 wrong actions and withheld 23 useful ones. An exact output check caught all 25 wrong actions at lower cost. Every policy kept the signed gate active through publication. [Full trial and prices](../experiments/distinction_014j/README.md)
 
+**Can the verifier replace the controller?** VCE retired the old program on two fresh leases and used it as a fallback on two others. It delivered all 104 authorized answers. Building the readout directly did the same work for 13,291,466 fewer ticks. [014K deployment and full-cost comparison](../experiments/distinction_014k/README.md)
+
 VCE is a research prototype for proof-carrying concept discovery and bounded self-improvement. Researchers supplied this search language and promotion mechanism. Independent-family CEI evaluation remains open. [Research guide](../RESEARCH.md) · [Reviewer guide](../REVIEWER_GUIDE.md)
 
 ## Earlier flagship · Program identities that improve search
