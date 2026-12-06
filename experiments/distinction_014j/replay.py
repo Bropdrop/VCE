@@ -6,6 +6,7 @@ from tempfile import TemporaryDirectory
 from experiments.distinction_013a.report import verify_preservation
 from .contract import ARMS, HERE, read, require, save
 from .run import execute, summarize, train
+from .outcomes import score
 from .verify import audit
 
 E = HERE/"evidence"
@@ -25,17 +26,26 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--audit-only", action="store_true")
     args = parser.parse_args()
-    verify_preservation(HERE.parents[1], HERE, "BASELINE.sha256")
+    root = HERE.parents[1]
+    preserved = verify_preservation(root, HERE, "BASELINE.sha256")
+    require(len(preserved)==read(HERE/"preservation.json")["unchanged"]==1770, "baseline inventory")
+    verify_preservation(root, HERE, "FEATURE.sha256")
     verify_preservation(HERE, HERE, "SOURCE.sha256")
-    require(verify_preservation(HERE,HERE,"EVIDENCE.sha256")=={p.name for p in HERE.iterdir() if p.name=="claim_ledger.json"} |
-            {"evidence/"+p.name for p in E.iterdir()}, "manifest scope")
+    records = {"evidence/"+p.name for p in E.iterdir()} | {"claim_ledger.json"}
+    require(verify_preservation(HERE,HERE,"EVIDENCE.sha256")==records, "manifest scope")
     summary = audit(E)
+    comparisons = score(read(E/"reserved.json"),read(E/"calibration.json"),summary)
+    require(comparisons==read(E/"paired.json"), "paired comparison or cold tariff")
     from .controls import controls
     require(controls(E)==read(E/"controls.json"), "negative controls")
     expected = read(HERE/"claim_ledger.json")
-    require(expected["cost_ticks"]=={k:v["total"] for k,v in summary.items()} and
-            expected["primary_success"]==all(summary["learned"]["total"]<v["total"] for k,v in summary.items() if k!="learned"),
-            "economic ledger")
+    require(expected == dict(milestone="DISTINCTION-014J", reserved_per_arm=128, calibration_paid_by_learner=32,
+            primary_success=all(summary["learned"]["total"] < v["total"] for k,v in summary.items() if k!="learned"),
+            cost_ticks={k:v["total"] for k,v in summary.items()}, learned_choices=read(E/"policy.json")["buy"],
+            fresh_authority_sessions=672, distinct_service_prices_in_census=97,
+            wrong_publications={k:v["paired"].get("published_wrong",0) for k,v in comparisons.items()},
+            external_governance="NOT_RUN", independent_family_CEI="NOT_RUN", neural_weight_interventions="NOT_RUN",
+            experimental_model_calls=0, paid_inference_calls=0), "claim ledger")
     if not args.audit_only:
         with TemporaryDirectory() as temp:
             out = Path(temp)

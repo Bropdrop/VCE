@@ -49,6 +49,8 @@ H(a,b,c) = ab XOR ac XOR bc
 
 **Can VCE decide when to replace its own compiled reasoning?** A chooser updating from completed invoices saved 288,026 ticks against its frozen-history control. Always compiling deep saved another 37,576. The issuer rejected stale authorizations, and actual deployments confirmed the earlier two- and three-cohort crossovers. [Version-aware compilation and replay](../experiments/distinction_014i/README.md)
 
+**What does an extra behavioral check buy?** On 128 matched deployments, a probe caught 13 wrong actions and withheld 23 useful ones. An exact output check caught all 25 wrong actions at lower cost. Every policy kept the signed gate active through publication. [Full trial and prices](../experiments/distinction_014j/README.md)
+
 VCE is a research prototype for proof-carrying concept discovery and bounded self-improvement. Researchers supplied this search language and promotion mechanism. Independent-family CEI evaluation remains open. [Research guide](../RESEARCH.md) · [Reviewer guide](../REVIEWER_GUIDE.md)
 
 ## Earlier flagship · Program identities that improve search

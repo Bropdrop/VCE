@@ -30,6 +30,8 @@ Run `python -m vce.flagship` to watch the investigator learn a majority test, pr
 
 [014I · Version-aware reasoning compilation](experiments/distinction_014i/README.md) tests economic choices to compile, replace, renew and retire a single deployed policy. Actual repeats confirmed both 014H crossovers. Using completed receipts beat the frozen chooser but lost to fixed deep under separate local authorization. [Full invoices](experiments/distinction_014i/evidence/report.json) · [Authority controls](experiments/distinction_014i/evidence/controls.json)
 
+[014J · Behavioral checks under signed authorization](experiments/distinction_014j/README.md) compares a priced diagnostic with a direct output check. Calibration selected checking on both channels. It caught 13 of 25 wrong actions, withheld 23 useful ones and lost to the exact validator on total cost. [Paired outcomes](experiments/distinction_014j/evidence/paired.json)
+
 ## Finding and repairing information loss
 
 | Milestone | Verified result |
