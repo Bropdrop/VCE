@@ -1,0 +1,222 @@
+{
+  "milestone": "DISTINCTION-015C",
+  "starting_main": "67c52e42a91aabcba8ec71d0c19ab486790493f2",
+  "protocol": "b5806ff277bb462625582836d9de7db832ab1521",
+  "frozen": "a63da9840694ac126bd780f422afb64bc7524374",
+  "fresh_recall_only_nominations": 0,
+  "historical_recall_escalation": "SUPPORTED_RETROSPECTIVELY_ON_015B_APPROVAL",
+  "purchased_grades": {
+    "governed": 0,
+    "eager": 4
+  },
+  "best_tested_offer_ticks": 8148,
+  "posted_price_ticks": 34816,
+  "safe_default": "VERIFIED_BM25",
+  "final_release": {
+    "arguana": "tfidf",
+    "nfcorpus": "bm25",
+    "scifact": "bm25"
+  },
+  "distinct_final_queries": 48,
+  "distinct_final_documents": 1536,
+  "independent_family_CEI": "NOT_RUN",
+  "released_compact": false,
+  "zero_cost_optimality": "NOT_CLAIMED",
+  "coverage": {
+    "judged_top10": 43,
+    "mean_ndcg10_bounds": [
+      0.05497947587398651,
+      1.0
+    ],
+    "mean_recall100_bounds": [
+      0.0031940128637380316,
+      0.9887269644365716
+    ],
+    "unjudged_top10": 437
+  },
+  "joint_economic_result": "FAILED",
+  "measured_comparisons": {
+    "always-buy": {
+      "delta_quality": {
+        "ndcg10": 0.0,
+        "recall100": 0.0
+      },
+      "delta_ticks": -154938,
+      "paired": {
+        "ndcg10": {
+          "leave_one_query_out": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "mean_delta": 0.0,
+          "ties": 48,
+          "wins": 0
+        },
+        "recall100": {
+          "leave_one_query_out": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "mean_delta": 0.0,
+          "ties": 48,
+          "wins": 0
+        }
+      },
+      "passes": true
+    },
+    "bm25": {
+      "delta_quality": {
+        "ndcg10": -0.011860905040137704,
+        "recall100": 0.0
+      },
+      "delta_ticks": 13071970,
+      "paired": {
+        "ndcg10": {
+          "leave_one_query_out": [
+            -0.020853193074558872,
+            -0.001540520931702375
+          ],
+          "losses": 3,
+          "mean_delta": -0.011860905040137643,
+          "ties": 44,
+          "wins": 1
+        },
+        "recall100": {
+          "leave_one_query_out": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "mean_delta": 0.0,
+          "ties": 48,
+          "wins": 0
+        }
+      },
+      "passes": false
+    },
+    "direct": {
+      "delta_quality": {
+        "ndcg10": -0.011860905040137704,
+        "recall100": 0.0
+      },
+      "delta_ticks": -9616180,
+      "paired": {
+        "ndcg10": {
+          "leave_one_query_out": [
+            -0.020853193074558872,
+            -0.001540520931702375
+          ],
+          "losses": 3,
+          "mean_delta": -0.011860905040137643,
+          "ties": 44,
+          "wins": 1
+        },
+        "recall100": {
+          "leave_one_query_out": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "mean_delta": 0.0,
+          "ties": 48,
+          "wins": 0
+        }
+      },
+      "passes": false
+    },
+    "direct-no-buy": {
+      "delta_quality": {
+        "ndcg10": -0.011860905040137704,
+        "recall100": 0.0
+      },
+      "delta_ticks": -8358535,
+      "paired": {
+        "ndcg10": {
+          "leave_one_query_out": [
+            -0.020853193074558872,
+            -0.001540520931702375
+          ],
+          "losses": 3,
+          "mean_delta": -0.011860905040137643,
+          "ties": 44,
+          "wins": 1
+        },
+        "recall100": {
+          "leave_one_query_out": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "mean_delta": 0.0,
+          "ties": 48,
+          "wins": 0
+        }
+      },
+      "passes": false
+    },
+    "ndcg-only": {
+      "delta_quality": {
+        "ndcg10": 0.0,
+        "recall100": 0.0
+      },
+      "delta_ticks": 0,
+      "paired": {
+        "ndcg10": {
+          "leave_one_query_out": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "mean_delta": 0.0,
+          "ties": 48,
+          "wins": 0
+        },
+        "recall100": {
+          "leave_one_query_out": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "mean_delta": 0.0,
+          "ties": 48,
+          "wins": 0
+        }
+      },
+      "passes": false
+    },
+    "no-buy": {
+      "delta_quality": {
+        "ndcg10": 0.0,
+        "recall100": 0.0
+      },
+      "delta_ticks": 1257645,
+      "paired": {
+        "ndcg10": {
+          "leave_one_query_out": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "mean_delta": 0.0,
+          "ties": 48,
+          "wins": 0
+        },
+        "recall100": {
+          "leave_one_query_out": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "mean_delta": 0.0,
+          "ties": 48,
+          "wins": 0
+        }
+      },
+      "passes": false
+    }
+  },
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0
+}
