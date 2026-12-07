@@ -11,6 +11,7 @@ import tempfile
 from urllib.request import urlopen
 from zipfile import ZipFile
 
+from .feedback import resolve
 from .common import CONTRACT, CORPORA, binding, hashof, need, write
 
 STAGES=CONTRACT["stages"]
@@ -72,8 +73,8 @@ def partition(path,name,phase):
                     qid,did=row["query-id"],row["corpus-id"]
                     if qid in qids and did in docs and qid!=did:
                         rel[qid][did].add(int(row["score"]))
-        clean={q:{i:next(iter(v)) for i,v in pairs.items() if len(v)==1} for q,pairs in rel.items()}
-        conflicts=sum(len(v)>1 for pairs in rel.values() for v in pairs.values())
+        clean,rejected=resolve((q,i,g) for q,pairs in rel.items() for i,grades in pairs.items() for g in grades)
+        conflicts=len(rejected)
         eligible=sorted(((-n if phase==1 else 0,h,qid,text) for h,(qid,n,text) in unique.items()
                          if any(v>0 for v in clean.get(qid,{}).values())))
         queries={qid:text for _,_,qid,text in eligible[:CONTRACT["query_cap_per_corpus_stage"]]}
