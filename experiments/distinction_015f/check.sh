@@ -21,3 +21,4 @@ for ds in arguana nfcorpus scifact; do
     test -s "$cache/$ds.zip" || { echo "Missing $ds.zip; set VCE_015_CACHE or use --acquire." >&2; exit 1; }
 done
 python -B -m experiments.distinction_015f.study replay --cache "$cache" "$@"
+python -B "$d"/checks/ledger.py | cmp - "$d"/claim_ledger.json
