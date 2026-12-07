@@ -1,0 +1,16 @@
+name: Verify DISTINCTION-015A
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  held-out-retrieval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12.14'
+      - run: bash experiments/distinction_015a/reproduce.sh

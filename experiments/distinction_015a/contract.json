@@ -1,0 +1,48 @@
+{
+  "version": "015A-v1",
+  "seed": "VCE-015A/public-partition/v1",
+  "archives": {
+    "arguana": "cfdf79adce27a401b3cd3ea267903134dbfab2c6afeb95d7fe5724a00bf7557b",
+    "scifact": "536e14446a0ba56ed1398ab1055f39fe852686ecad24a6306c80c490fa8e0165",
+    "nfcorpus": "efe5be03f8c5b86a5870102d0599d227c8c6e2484328e68c6522560385671b0b"
+  },
+  "source": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/{name}.zip",
+  "stages": [
+    "source",
+    "update",
+    "reserved"
+  ],
+  "doc_caps": [
+    512,
+    256,
+    768
+  ],
+  "query_cap_per_corpus_stage": 16,
+  "term_caps": {
+    "title": 48,
+    "body": 256,
+    "query": 96
+  },
+  "compact": [
+    "study",
+    "health",
+    "research",
+    "evidence",
+    "people",
+    "data"
+  ],
+  "atoms": [
+    "bm25",
+    "tfidf",
+    "char",
+    "graph",
+    "title",
+    "low"
+  ],
+  "max_candidates": 37,
+  "minimum_ndcg_gain": 0.01,
+  "rrf_k": 60,
+  "tariff": "one tick per source byte read, per compiled/source byte, per persistent byte installed or retired, per document feature occurrence emitted, per verification occurrence, per document-channel score, per document ranked per expression, per feedback row read; shared evaluator overhead charged once per alternative",
+  "experimental_model_calls": 0,
+  "paid_calls": 0
+}
