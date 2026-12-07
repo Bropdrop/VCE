@@ -1,0 +1,51 @@
+{
+  "archived_grade_purchases": {
+    "bm25": 0,
+    "contrast": 0,
+    "direct": 0,
+    "eager": 3,
+    "no-buy": 0,
+    "wide-direct": 2
+  },
+  "corpora": 3,
+  "empirical_purchase_benefit_observed": false,
+  "experimental_model_calls": 0,
+  "frozen_choice_commit": "5138b416bce56981ba05ca1b0d052c039bdeaf9f",
+  "held_out_queries": 24,
+  "historical_requests": 0,
+  "identical_to_fixed_bm25_full_order_hashes_and_top100": [
+    "bm25",
+    "contrast",
+    "direct",
+    "eager",
+    "no-buy"
+  ],
+  "independently_held_out_family": "NOT_RUN",
+  "milestone": "DISTINCTION-015E",
+  "paid_calls": 0,
+  "passes_joint_gate": false,
+  "primary_comparisons": {
+    "bm25": false,
+    "direct": true,
+    "wide-direct": true
+  },
+  "protocol_commit": "125cc6a684a3e4a937bff7aef725bbfd95c0d101",
+  "purchases_changing_selected_definition": {
+    "bm25": 0,
+    "contrast": 0,
+    "direct": 0,
+    "eager": 0,
+    "no-buy": 0,
+    "wide-direct": 0
+  },
+  "standalone_ticks": {
+    "bm25": 49044886,
+    "contrast": 99864543,
+    "direct": 99868815,
+    "eager": 99970323,
+    "no-buy": 99859865,
+    "wide-direct": 126670185
+  },
+  "starting_main": "6b2f85d0c9f3bfa994a5b457f623637feecd7cd4",
+  "verified_arms": 6
+}

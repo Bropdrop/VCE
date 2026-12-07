@@ -22,3 +22,4 @@ for ds in arguana nfcorpus scifact; do
 done
 bash experiments/distinction_015d/check.sh > /dev/null
 python -B -m experiments.distinction_015e.study replay --cache "$cache" "$@"
+python -B "$d"/checks/reconcile.py | cmp - "$d"/claim_ledger.json
