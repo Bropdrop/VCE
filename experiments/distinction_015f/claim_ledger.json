@@ -1,0 +1,144 @@
+{
+  "experimental_model_calls": 0,
+  "external_family": "NOT_RUN",
+  "fit_queries": 24,
+  "frozen_fit": "b47b8364171b296f96f631180239159a16df839c",
+  "held_out_queries": 24,
+  "milestone": "DISTINCTION-015F",
+  "new_assessor_orders": 0,
+  "paid_inference_calls": 0,
+  "passes_primary": false,
+  "prespecified_dedicated_control": "d589c03ddceecb9266ef6eb34c5296ac3d7b04c3",
+  "primary_contract": 4000000,
+  "protocol": "2579b2cb1c9cf48ddeb3bb88874d974e8073633e",
+  "reused_documents_per_corpus": 512,
+  "starting_main": "cb08dad979897ca3e15a06e2c4a28ffde76cb32c",
+  "tiers": {
+    "1000000": {
+      "arms": {
+        "always": {
+          "ndcg10": 0.599251642622445,
+          "openings": 3,
+          "recall100": 0.7630208333333334,
+          "supplements": 3,
+          "ticks": 84171871
+        },
+        "certified": {
+          "ndcg10": 0.5913857451870549,
+          "openings": 1,
+          "recall100": 0.7560763888888888,
+          "supplements": 1,
+          "ticks": 66340901
+        },
+        "direct": {
+          "ndcg10": 0.5913857451870549,
+          "openings": 1,
+          "recall100": 0.7560763888888888,
+          "supplements": 1,
+          "ticks": 66338512
+        },
+        "fees": {
+          "ndcg10": 0.6049617034163832,
+          "openings": 2,
+          "recall100": 0.7560763888888888,
+          "supplements": 2,
+          "ticks": 74453329
+        },
+        "fixed": {
+          "ndcg10": 0.5891521881186044,
+          "openings": 0,
+          "recall100": 0.7560763888888888,
+          "supplements": 0,
+          "ticks": 58821526
+        }
+      },
+      "passes": false,
+      "proof_premium_vs_direct": 2389,
+      "saving_vs_always": 17830970
+    },
+    "250000": {
+      "arms": {
+        "always": {
+          "ndcg10": 0.599251642622445,
+          "openings": 3,
+          "recall100": 0.7630208333333334,
+          "supplements": 3,
+          "ticks": 84171865
+        },
+        "certified": {
+          "ndcg10": 0.5891521881186044,
+          "openings": 0,
+          "recall100": 0.7560763888888888,
+          "supplements": 0,
+          "ticks": 58826628
+        },
+        "direct": {
+          "ndcg10": 0.5891521881186044,
+          "openings": 0,
+          "recall100": 0.7560763888888888,
+          "supplements": 0,
+          "ticks": 58824241
+        },
+        "fees": {
+          "ndcg10": 0.5891521881186044,
+          "openings": 0,
+          "recall100": 0.7560763888888888,
+          "supplements": 0,
+          "ticks": 58824220
+        },
+        "fixed": {
+          "ndcg10": 0.5891521881186044,
+          "openings": 0,
+          "recall100": 0.7560763888888888,
+          "supplements": 0,
+          "ticks": 58821522
+        }
+      },
+      "passes": false,
+      "proof_premium_vs_direct": 2387,
+      "saving_vs_always": 25345237
+    },
+    "4000000": {
+      "arms": {
+        "always": {
+          "ndcg10": 0.599251642622445,
+          "openings": 3,
+          "recall100": 0.7630208333333334,
+          "supplements": 3,
+          "ticks": 84171871
+        },
+        "certified": {
+          "ndcg10": 0.599251642622445,
+          "openings": 3,
+          "recall100": 0.7630208333333334,
+          "supplements": 3,
+          "ticks": 84174271
+        },
+        "direct": {
+          "ndcg10": 0.599251642622445,
+          "openings": 3,
+          "recall100": 0.7630208333333334,
+          "supplements": 3,
+          "ticks": 84171886
+        },
+        "fees": {
+          "ndcg10": 0.599251642622445,
+          "openings": 3,
+          "recall100": 0.7630208333333334,
+          "supplements": 3,
+          "ticks": 84171865
+        },
+        "fixed": {
+          "ndcg10": 0.5891521881186044,
+          "openings": 0,
+          "recall100": 0.7560763888888888,
+          "supplements": 0,
+          "ticks": 58821526
+        }
+      },
+      "passes": false,
+      "proof_premium_vs_direct": 2385,
+      "saving_vs_always": -2400
+    }
+  }
+}
