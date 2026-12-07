@@ -1,0 +1,44 @@
+{
+  "milestone": "DISTINCTION-015B",
+  "starting_main": "e379c71a17199317e2196005cdabbec81ef987d6",
+  "protocol": "fc6b2375905dd91490bd895563d86cdf4cef16f6",
+  "freeze": "a7896b2dcd92c8a8591095831bde398b2034fa47",
+  "public_proof_route": "NO_WITNESS_OBSERVED",
+  "public_performance_releases": [
+    "arguana",
+    "scifact"
+  ],
+  "retained_after_fit": [
+    "nfcorpus"
+  ],
+  "additional_requests": 2,
+  "additional_grades": 2,
+  "incremental_grade_and_request_tariff": 69632,
+  "primary_economic_result": "FAILED_JOINT_QUALITY_AND_COST_GATE",
+  "comparisons": {
+    "bm25": {
+      "cost": false,
+      "delta_ticks": 3781596,
+      "quality": false
+    },
+    "direct": {
+      "cost": true,
+      "delta_ticks": -20765941,
+      "quality": false
+    },
+    "direct-no-buy": {
+      "cost": true,
+      "delta_ticks": -20604602,
+      "quality": false
+    }
+  },
+  "public_final": {
+    "corpora": 3,
+    "queries": 48,
+    "documents": 1536
+  },
+  "synthetic_proof_repair": "VERIFIED_FIXTURE_ONLY",
+  "independent_family_CEI": "NOT_RUN",
+  "experimental_model_calls": 0,
+  "paid_inference_calls": 0
+}
