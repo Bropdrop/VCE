@@ -24,4 +24,4 @@ jobs:
           cmp /tmp/015c-freeze/records/develop.json.gz "$d/evidence/develop.json.gz"
       - name: Replay final indexes, sealed rankings, judgments and complete tariffs
         if: ${{ hashFiles('experiments/distinction_015c/EVIDENCE.sha256') != '' }}
-        run: bash experiments/distinction_015c/reproduce.sh
+        run: bash experiments/distinction_015c/check.sh
