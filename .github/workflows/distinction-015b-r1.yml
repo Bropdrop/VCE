@@ -1,0 +1,17 @@
+name: Verify DISTINCTION-015B-R1
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  independent-fit-and-approval-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12.14'
+      - name: Replay pinned panels, scientific controls and standalone audit invoices
+        run: bash experiments/distinction_015b_r1/check.sh --acquire
