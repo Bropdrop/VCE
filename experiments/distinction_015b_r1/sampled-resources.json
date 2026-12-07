@@ -1,0 +1,512 @@
+{
+  "bm25": {
+    "all": {
+      "cpu_ns": 6057388,
+      "process_peak_rss_KiB": 14592,
+      "wall_ns": 6055628
+    },
+    "arguana": {
+      "overall": {
+        "cpu_ns": 645909,
+        "process_peak_rss_KiB": 14592,
+        "wall_ns": 645810
+      },
+      "phases": {
+        "binding": {
+          "cpu_ns": 35876,
+          "process_peak_rss_KiB": 14592,
+          "wall_ns": 35973
+        },
+        "inputs": {
+          "cpu_ns": 2093,
+          "process_peak_rss_KiB": 14592,
+          "wall_ns": 2086
+        },
+        "storage": {
+          "cpu_ns": 588226,
+          "process_peak_rss_KiB": 14592,
+          "wall_ns": 588933
+        }
+      }
+    },
+    "common": {
+      "cpu_ns": 4284774,
+      "process_peak_rss_KiB": 14592,
+      "wall_ns": 4283752
+    },
+    "nfcorpus": {
+      "overall": {
+        "cpu_ns": 258022,
+        "process_peak_rss_KiB": 14592,
+        "wall_ns": 257971
+      },
+      "phases": {
+        "binding": {
+          "cpu_ns": 28187,
+          "process_peak_rss_KiB": 14592,
+          "wall_ns": 28271
+        },
+        "inputs": {
+          "cpu_ns": 1912,
+          "process_peak_rss_KiB": 14592,
+          "wall_ns": 1896
+        },
+        "storage": {
+          "cpu_ns": 213504,
+          "process_peak_rss_KiB": 14592,
+          "wall_ns": 213980
+        }
+      }
+    },
+    "scifact": {
+      "overall": {
+        "cpu_ns": 365038,
+        "process_peak_rss_KiB": 14592,
+        "wall_ns": 365014
+      },
+      "phases": {
+        "binding": {
+          "cpu_ns": 21099,
+          "process_peak_rss_KiB": 14592,
+          "wall_ns": 21142
+        },
+        "inputs": {
+          "cpu_ns": 1427,
+          "process_peak_rss_KiB": 14592,
+          "wall_ns": 1409
+        },
+        "storage": {
+          "cpu_ns": 326442,
+          "process_peak_rss_KiB": 14592,
+          "wall_ns": 326698
+        }
+      }
+    }
+  },
+  "compact": {
+    "all": {
+      "cpu_ns": 5209678,
+      "process_peak_rss_KiB": 14592,
+      "wall_ns": 5208127
+    },
+    "arguana": {
+      "overall": {
+        "cpu_ns": 423087,
+        "process_peak_rss_KiB": 14592,
+        "wall_ns": 422981
+      },
+      "phases": {
+        "binding": {
+          "cpu_ns": 34665,
+          "process_peak_rss_KiB": 14592,
+          "wall_ns": 34755
+        },
+        "inputs": {
+          "cpu_ns": 2199,
+          "process_peak_rss_KiB": 14592,
+          "wall_ns": 2143
+        },
+        "storage": {
+          "cpu_ns": 368254,
+          "process_peak_rss_KiB": 14592,
+          "wall_ns": 368567
+        }
+      }
+    },
+    "common": {
+      "cpu_ns": 3533002,
+      "process_peak_rss_KiB": 14592,
+      "wall_ns": 3532539
+    },
+    "nfcorpus": {
+      "overall": {
+        "cpu_ns": 264639,
+        "process_peak_rss_KiB": 14592,
+        "wall_ns": 264648
+      },
+      "phases": {
+        "binding": {
+          "cpu_ns": 21994,
+          "process_peak_rss_KiB": 14592,
+          "wall_ns": 22066
+        },
+        "inputs": {
+          "cpu_ns": 2088,
+          "process_peak_rss_KiB": 14592,
+          "wall_ns": 2056
+        },
+        "storage": {
+          "cpu_ns": 227907,
+          "process_peak_rss_KiB": 14592,
+          "wall_ns": 228055
+        }
+      }
+    },
+    "scifact": {
+      "overall": {
+        "cpu_ns": 610535,
+        "process_peak_rss_KiB": 14592,
+        "wall_ns": 610497
+      },
+      "phases": {
+        "binding": {
+          "cpu_ns": 20046,
+          "process_peak_rss_KiB": 14592,
+          "wall_ns": 20063
+        },
+        "inputs": {
+          "cpu_ns": 1435,
+          "process_peak_rss_KiB": 14592,
+          "wall_ns": 1424
+        },
+        "storage": {
+          "cpu_ns": 576366,
+          "process_peak_rss_KiB": 14592,
+          "wall_ns": 577008
+        }
+      }
+    }
+  },
+  "direct": {
+    "all": {
+      "cpu_ns": 4217396948,
+      "process_peak_rss_KiB": 65400,
+      "wall_ns": 4219139156
+    },
+    "arguana": {
+      "overall": {
+        "cpu_ns": 1382915349,
+        "process_peak_rss_KiB": 45312,
+        "wall_ns": 1382945968
+      },
+      "phases": {
+        "approval": {
+          "cpu_ns": 98199549,
+          "process_peak_rss_KiB": 45312,
+          "wall_ns": 98197515
+        },
+        "binding": {
+          "cpu_ns": 4683011,
+          "process_peak_rss_KiB": 40532,
+          "wall_ns": 4685163
+        },
+        "fit": {
+          "cpu_ns": 1018143425,
+          "process_peak_rss_KiB": 45312,
+          "wall_ns": 1018196965
+        },
+        "inputs": {
+          "cpu_ns": 257257932,
+          "process_peak_rss_KiB": 40532,
+          "wall_ns": 257247953
+        },
+        "storage": {
+          "cpu_ns": 4552076,
+          "process_peak_rss_KiB": 45312,
+          "wall_ns": 4553146
+        }
+      }
+    },
+    "common": {
+      "cpu_ns": 5547249,
+      "process_peak_rss_KiB": 15104,
+      "wall_ns": 5546582
+    },
+    "nfcorpus": {
+      "overall": {
+        "cpu_ns": 1478416790,
+        "process_peak_rss_KiB": 55676,
+        "wall_ns": 1480084284
+      },
+      "phases": {
+        "approval": {
+          "cpu_ns": 320671813,
+          "process_peak_rss_KiB": 55676,
+          "wall_ns": 321131948
+        },
+        "binding": {
+          "cpu_ns": 4357433,
+          "process_peak_rss_KiB": 55676,
+          "wall_ns": 4358899
+        },
+        "fit": {
+          "cpu_ns": 833796968,
+          "process_peak_rss_KiB": 55676,
+          "wall_ns": 835009762
+        },
+        "inputs": {
+          "cpu_ns": 308618598,
+          "process_peak_rss_KiB": 55676,
+          "wall_ns": 308620482
+        },
+        "storage": {
+          "cpu_ns": 10902408,
+          "process_peak_rss_KiB": 55676,
+          "wall_ns": 10903796
+        }
+      }
+    },
+    "scifact": {
+      "overall": {
+        "cpu_ns": 1349814157,
+        "process_peak_rss_KiB": 65400,
+        "wall_ns": 1349859206
+      },
+      "phases": {
+        "approval": {
+          "cpu_ns": 339355989,
+          "process_peak_rss_KiB": 65400,
+          "wall_ns": 339353002
+        },
+        "binding": {
+          "cpu_ns": 4262591,
+          "process_peak_rss_KiB": 65400,
+          "wall_ns": 4264132
+        },
+        "fit": {
+          "cpu_ns": 853529342,
+          "process_peak_rss_KiB": 65400,
+          "wall_ns": 853580044
+        },
+        "inputs": {
+          "cpu_ns": 147040271,
+          "process_peak_rss_KiB": 65400,
+          "wall_ns": 147044907
+        },
+        "storage": {
+          "cpu_ns": 5558095,
+          "process_peak_rss_KiB": 65400,
+          "wall_ns": 5559270
+        }
+      }
+    }
+  },
+  "direct-no-buy": {
+    "all": {
+      "cpu_ns": 4084663230,
+      "process_peak_rss_KiB": 65240,
+      "wall_ns": 4088243231
+    },
+    "arguana": {
+      "overall": {
+        "cpu_ns": 1191879073,
+        "process_peak_rss_KiB": 45324,
+        "wall_ns": 1192010597
+      },
+      "phases": {
+        "approval": {
+          "cpu_ns": 97846988,
+          "process_peak_rss_KiB": 45324,
+          "wall_ns": 97844097
+        },
+        "binding": {
+          "cpu_ns": 3650791,
+          "process_peak_rss_KiB": 40532,
+          "wall_ns": 3652072
+        },
+        "fit": {
+          "cpu_ns": 909528075,
+          "process_peak_rss_KiB": 45324,
+          "wall_ns": 909675411
+        },
+        "inputs": {
+          "cpu_ns": 176659872,
+          "process_peak_rss_KiB": 40532,
+          "wall_ns": 176653474
+        },
+        "storage": {
+          "cpu_ns": 4118184,
+          "process_peak_rss_KiB": 45324,
+          "wall_ns": 4118995
+        }
+      }
+    },
+    "common": {
+      "cpu_ns": 6546415,
+      "process_peak_rss_KiB": 15104,
+      "wall_ns": 6544904
+    },
+    "nfcorpus": {
+      "overall": {
+        "cpu_ns": 1460072540,
+        "process_peak_rss_KiB": 55668,
+        "wall_ns": 1461677509
+      },
+      "phases": {
+        "approval": {
+          "cpu_ns": 342823782,
+          "process_peak_rss_KiB": 55668,
+          "wall_ns": 342809342
+        },
+        "binding": {
+          "cpu_ns": 4281449,
+          "process_peak_rss_KiB": 55668,
+          "wall_ns": 4283105
+        },
+        "fit": {
+          "cpu_ns": 810985798,
+          "process_peak_rss_KiB": 55668,
+          "wall_ns": 812610748
+        },
+        "inputs": {
+          "cpu_ns": 296710278,
+          "process_peak_rss_KiB": 55668,
+          "wall_ns": 296712252
+        },
+        "storage": {
+          "cpu_ns": 5199630,
+          "process_peak_rss_KiB": 55668,
+          "wall_ns": 5201120
+        }
+      }
+    },
+    "scifact": {
+      "overall": {
+        "cpu_ns": 1425117720,
+        "process_peak_rss_KiB": 65240,
+        "wall_ns": 1426962782
+      },
+      "phases": {
+        "approval": {
+          "cpu_ns": 362270309,
+          "process_peak_rss_KiB": 65240,
+          "wall_ns": 364130866
+        },
+        "binding": {
+          "cpu_ns": 5511000,
+          "process_peak_rss_KiB": 65240,
+          "wall_ns": 5512681
+        },
+        "fit": {
+          "cpu_ns": 927292900,
+          "process_peak_rss_KiB": 65240,
+          "wall_ns": 927288770
+        },
+        "inputs": {
+          "cpu_ns": 124208673,
+          "process_peak_rss_KiB": 65240,
+          "wall_ns": 124205337
+        },
+        "storage": {
+          "cpu_ns": 5765480,
+          "process_peak_rss_KiB": 65240,
+          "wall_ns": 5766352
+        }
+      }
+    }
+  },
+  "dual": {
+    "all": {
+      "cpu_ns": 1192295765,
+      "process_peak_rss_KiB": 51584,
+      "wall_ns": 1192309682
+    },
+    "arguana": {
+      "overall": {
+        "cpu_ns": 438273305,
+        "process_peak_rss_KiB": 40532,
+        "wall_ns": 438273288
+      },
+      "phases": {
+        "approval": {
+          "cpu_ns": 97373308,
+          "process_peak_rss_KiB": 40532,
+          "wall_ns": 97370905
+        },
+        "binding": {
+          "cpu_ns": 3443826,
+          "process_peak_rss_KiB": 40532,
+          "wall_ns": 3445545
+        },
+        "fit": {
+          "cpu_ns": 178094422,
+          "process_peak_rss_KiB": 40532,
+          "wall_ns": 178095161
+        },
+        "inputs": {
+          "cpu_ns": 157712751,
+          "process_peak_rss_KiB": 40532,
+          "wall_ns": 157721386
+        },
+        "storage": {
+          "cpu_ns": 1577142,
+          "process_peak_rss_KiB": 40532,
+          "wall_ns": 1578013
+        }
+      }
+    },
+    "common": {
+      "cpu_ns": 5874017,
+      "process_peak_rss_KiB": 15104,
+      "wall_ns": 5874309
+    },
+    "nfcorpus": {
+      "overall": {
+        "cpu_ns": 414519776,
+        "process_peak_rss_KiB": 46848,
+        "wall_ns": 414536613
+      },
+      "phases": {
+        "approval": {
+          "cpu_ns": 87970,
+          "process_peak_rss_KiB": 46848,
+          "wall_ns": 88162
+        },
+        "binding": {
+          "cpu_ns": 4300726,
+          "process_peak_rss_KiB": 46336,
+          "wall_ns": 4302533
+        },
+        "fit": {
+          "cpu_ns": 143844272,
+          "process_peak_rss_KiB": 46848,
+          "wall_ns": 143858774
+        },
+        "inputs": {
+          "cpu_ns": 265598285,
+          "process_peak_rss_KiB": 46336,
+          "wall_ns": 265606162
+        },
+        "storage": {
+          "cpu_ns": 634660,
+          "process_peak_rss_KiB": 46848,
+          "wall_ns": 635422
+        }
+      }
+    },
+    "scifact": {
+      "overall": {
+        "cpu_ns": 333063637,
+        "process_peak_rss_KiB": 51584,
+        "wall_ns": 333061748
+      },
+      "phases": {
+        "approval": {
+          "cpu_ns": 79832980,
+          "process_peak_rss_KiB": 51584,
+          "wall_ns": 79846933
+        },
+        "binding": {
+          "cpu_ns": 3928464,
+          "process_peak_rss_KiB": 51328,
+          "wall_ns": 3929906
+        },
+        "fit": {
+          "cpu_ns": 141626877,
+          "process_peak_rss_KiB": 51584,
+          "wall_ns": 141622694
+        },
+        "inputs": {
+          "cpu_ns": 106242588,
+          "process_peak_rss_KiB": 51328,
+          "wall_ns": 106240163
+        },
+        "storage": {
+          "cpu_ns": 1366631,
+          "process_peak_rss_KiB": 51584,
+          "wall_ns": 1367354
+        }
+      }
+    }
+  }
+}
