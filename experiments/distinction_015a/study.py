@@ -178,6 +178,28 @@ def evaluate(root,cache):
             for k in ("docs","queries"):
                 need(not (final[k]["records"].keys() & parts[k]["records"].keys()),"duplicate held-out ID")
                 need(not (set(final[k]["records"].values()) & set(parts[k]["records"].values())),"duplicate held-out text")
+    # Check cross-role and cross-corpus normalized text overlap after all rankings have been sealed.
+    import re
+    audit_start=meter()
+    text_sets=[]
+    bytes_checked=0
+    for phases in (("source","update"),("reserved",)):
+        normalized=set()
+        for stage in phases:
+            for ds in CORPORA:
+                directory=root/"delivery"/stage/ds
+                for kind in ("docs","queries"):
+                    file=directory/(kind+".json")
+                    bytes_checked+=file.stat().st_size
+                    for raw in read(file).values():
+                        text=(raw[1] or raw[0]) if kind=="docs" else raw
+                        normalized.add(hashof(" ".join(re.findall(r"[a-z0-9]+",text.lower()))))
+        text_sets.append(normalized)
+    overlaps=text_sets[0]&text_sets[1]
+    write(root/"records/separation.json",dict(development_texts=len(text_sets[0]),reserved_texts=len(text_sets[1]),
+                                               cross_role_and_corpus_intersection=sorted(overlaps)))
+    need(not overlaps,"held-out text previously available")
+    write(root/"meter/separation.json",dict(**elapsed(audit_start),tariff=bytes_checked))
     common_records={p.stem:read(p) for p in sorted((root/"meter").glob("*.json"))}
     shared=sum(x["tariff"] for x in common_records.values())
     shared+=sum((HERE/f).stat().st_size for f in ("steward.py","study.py","report.py","controls.py"))

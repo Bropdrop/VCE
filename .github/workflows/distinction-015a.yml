@@ -13,4 +13,7 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
           python-version: '3.12.14'
-      - run: bash experiments/distinction_015a/reproduce.sh
+      - name: Reproduce the freeze before evaluation
+        run: |
+          python -m experiments.distinction_015a.study develop --work "$RUNNER_TEMP/development"
+          cmp "$RUNNER_TEMP/development/proposed-freeze.json" experiments/distinction_015a/freeze.json
