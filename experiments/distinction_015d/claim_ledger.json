@@ -1,0 +1,18 @@
+{
+  "milestone": "DISTINCTION-015D",
+  "starting_main": "113e77801126c14fa96bb2bfb9f10a9d717f1a9d",
+  "scope": "retrospective, frozen 015C governed versus fixed BM25",
+  "assumptions": "Independent missing grades in {0,1,2} per eligible query/document; same completion for both methods",
+  "cost_reversal_possible": false,
+  "quality_reversal_possible": true,
+  "actual_quality_winner": "UNRESOLVED",
+  "single_changes_reversing_ndcg_without_recall_loss": 6,
+  "unique_pairs_in_single_reversals": 5,
+  "historic_cost_premium": 13071970,
+  "new_judgments": 0,
+  "assessor_requests": 0,
+  "model_or_paid_calls": 0,
+  "prospective_blinded_assessment": "NOT_RUN",
+  "independent_family_CEI": "NOT_RUN",
+  "verification": "Written finite optimization argument, independent numerical replay and small exhaustive controls"
+}

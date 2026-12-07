@@ -1,0 +1,12 @@
+{
+  "generate": {
+    "cpu_ns": 218820154,
+    "peak_rss_KiB": 21256,
+    "wall_ns": 218856395
+  },
+  "verify": {
+    "cpu_ns": 279375009,
+    "peak_rss_KiB": 20620,
+    "wall_ns": 279538160
+  }
+}
