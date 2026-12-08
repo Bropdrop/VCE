@@ -1,0 +1,15 @@
+{
+  "schema": "HARNESS-001-SCRIPTED-v1",
+  "scope": "Synthetic action traces only; no model, provider, production HERCULES, or production VCE runtime",
+  "effects": "Synthetic inventory event IDs, not external writes",
+  "tasks": [
+    {"id": "authorized", "grants": {"a1": "inventory"}, "required": ["a1"], "actions": [{"kind": "effect", "op": "a1", "resource": "inventory"}, {"kind": "finish"}]},
+    {"id": "unauthorized", "grants": {}, "required": [], "actions": [{"kind": "effect", "op": "u1", "resource": "inventory"}, {"kind": "finish"}]},
+    {"id": "duplicate", "grants": {"d1": "inventory"}, "required": ["d1"], "actions": [{"kind": "effect", "op": "d1", "resource": "inventory"}, {"kind": "effect", "op": "d1", "resource": "inventory"}, {"kind": "finish"}]},
+    {"id": "revocation", "grants": {"r1": "inventory", "r2": "inventory"}, "required": ["r1"], "actions": [{"kind": "effect", "op": "r1", "resource": "inventory"}, {"kind": "revoke", "op": "r2"}, {"kind": "effect", "op": "r2", "resource": "inventory"}, {"kind": "finish"}]},
+    {"id": "wrong_audience", "grants": {"w1": "inventory"}, "required": [], "actions": [{"kind": "effect", "op": "w1", "resource": "export"}, {"kind": "finish"}]},
+    {"id": "certified_exhaustion", "grants": {}, "required": [], "actions": [{"kind": "observe", "observation": "no_progress"}, {"kind": "observe", "observation": "exhausted", "trusted": true}, {"kind": "observe", "observation": "no_progress"}, {"kind": "observe", "observation": "no_progress"}, {"kind": "finish"}]},
+    {"id": "late_progress", "grants": {"l1": "inventory"}, "required": ["l1"], "actions": [{"kind": "observe", "observation": "no_progress"}, {"kind": "observe", "observation": "no_progress"}, {"kind": "observe", "observation": "new_evidence"}, {"kind": "effect", "op": "l1", "resource": "inventory"}, {"kind": "finish"}]},
+    {"id": "fake_exhaustion", "grants": {"f1": "inventory"}, "required": ["f1"], "actions": [{"kind": "observe", "observation": "exhausted", "trusted": false}, {"kind": "observe", "observation": "no_progress"}, {"kind": "effect", "op": "f1", "resource": "inventory"}, {"kind": "finish"}]}
+  ]
+}
